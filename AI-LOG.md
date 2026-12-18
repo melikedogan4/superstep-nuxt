@@ -30,3 +30,9 @@ Bu dosya, proje geliştirme sürecinde yapay zeka araçlarıyla yapılan mimari 
 - **İstem / Amaç:** `json-server` kullanmadan port 3001 üzerinde çalışan, filtreleme, sıralama, arama, sayfalama ve kupon doğrulama destekli kendi Express + JSON REST API sunucumuzu (`server-api/`) kurmak ve kataloğu 100+ ürüne genişletmek.
 - **Üretilen Çıktının Değerlendirilmesi:** Mevcut 44 ürün korunarak 112 benzersiz ürün, 11 kategori, 11 marka, 4 banner, 6 kampanya ve 10 mağaza verisi üretildi; 15 uçlu `server-api/index.mjs` yazıldı ve `package.json` içine `api` ile `dev:all` betikleri eklendi.
 - **Elle Yapılan Doğrulama / Düzeltme:** `npm run api` çalıştırılarak `http://localhost:3001/api/health` ve `http://localhost:3001/api/products?brand=nike&sort=price-asc&limit=3` uçları tarayıcıda canlı test edildi; Türkçe karakterler, sıralama ve sayfalama metaverisi doğrulandı.
+## Kayıt 5 — Strict TypeScript Pinia Store Dönüşümü, Express API ve Firebase Entegrasyonu
+- **Tarih:** 2026-12-18
+- **Kullanılan Araç:** Gemini
+- **İstem / Amaç:** Tüm Pinia store'larını katı TypeScript'e (`.ts`) geçirmek, katalog/mağaza/kupon akışlarını Express REST API'ye (`useCatalogApi`), üyelik ve sipariş işlemlerini Firebase Auth + Firestore yapısına bağlamak.
+- **Üretilen Çıktının Değerlendirilmesi:** `useCatalogApi.ts` composable'ı ile 15 API ucu tiplendi; 7 Pinia store'un tamamı `.ts` olarak yenilendi; layout ve bileşenlerden statik `app/data/` bağımlılıkları kaldırıldı.
+- **Elle Yapılan Doğrulama / Düzeltme:** `npm run dev:all` canlı testinde yakalanan üç hata (eski `/api/products` ve `/api/stores` çağrılarının Express API verisini ezmesi, `[...slug].vue` catch-all rotasında `route.params.slug` dizisi yüzünden ürün detayının açılmaması ve arama menüsünün dış tıklamada kapanmaması) giderilip tarayıcıda yeniden doğrulandı.
