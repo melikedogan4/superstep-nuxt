@@ -1,0 +1,3 @@
+<template>
+  <section class="mx-auto flex min-h-[55vh] max-w-3xl flex-col items-center justify-center px-5 text-center"><p class="text-xs font-bold uppercase tracking-wider text-neutral-500">404 · Sayfa bulunamadı</p><h1 class="mt-3 text-4xl font-black uppercase">Bu sayfa burada yok</h1><p class="mt-3 text-sm text-neutral-600">Adres değişmiş veya aradığın sayfa artık mevcut olmayabilir.</p><RouterLink to="/" class="mt-7 bg-black px-6 py-3 text-xs font-bold uppercase text-white">Anasayfaya Dön</RouterLink></section>
+</template>
