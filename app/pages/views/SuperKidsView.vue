@@ -1,8 +1,8 @@
 <script setup>
 import { computed, inject, ref } from 'vue'
 import { ArrowRight, Check, RotateCcw, ShieldCheck } from 'lucide-vue-next'
-import { useCartStore } from '../../stores/cartStore.js'
-import { useFavoritesStore } from '../../stores/favoritesStore.js'
+import { useCartStore } from '../../stores/cartStore'
+import { useFavoritesStore } from '../../stores/favoritesStore'
 import { useProductStore } from '../../stores/productsStore'
 import SuperKidsProductCard from '../../components/molecules/SuperKidsProductCard.vue'
 

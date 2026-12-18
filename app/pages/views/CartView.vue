@@ -1,8 +1,8 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { useCartStore } from '../../stores/cartStore.js'
-import { useFavoritesStore } from '../../stores/favoritesStore.js'
+import { useCartStore } from '../../stores/cartStore'
+import { useFavoritesStore } from '../../stores/favoritesStore'
 import { products } from '../../data/products.js'
 import CartItemRow from '../../components/molecules/CartItemRow.vue'
 import EmptyState from '../../components/atoms/EmptyState.vue'

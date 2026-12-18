@@ -1,7 +1,7 @@
 <script setup>
 import { provide, ref } from 'vue'
-import { useCartStore } from '../stores/cartStore.js'
-import { useFavoritesStore } from '../stores/favoritesStore.js'
+import { useCartStore } from '../stores/cartStore'
+import { useFavoritesStore } from '../stores/favoritesStore'
 import AppHeader from '../components/organisms/AppHeader.vue'
 import AppFooter from '../components/organisms/AppFooter.vue'
 import CartDrawer from '../components/organisms/CartDrawer.vue'

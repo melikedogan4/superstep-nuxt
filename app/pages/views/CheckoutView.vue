@@ -1,7 +1,7 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { stores } from '../../data/stores.js'
-import { useCartStore } from '../../stores/cartStore.js'
+import { useCartStore } from '../../stores/cartStore'
 import { useAuthStore } from '../../stores/authStore.js'
 import { useOrdersStore } from '../../stores/ordersStore.js'
 import BaseButton from '../../components/atoms/BaseButton.vue'

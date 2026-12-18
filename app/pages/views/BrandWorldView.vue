@@ -1,8 +1,8 @@
 <script setup>
 import { computed, inject } from 'vue'
 import { useRoute } from 'vue-router'
-import { useCartStore } from '../../stores/cartStore.js'
-import { useFavoritesStore } from '../../stores/favoritesStore.js'
+import { useCartStore } from '../../stores/cartStore'
+import { useFavoritesStore } from '../../stores/favoritesStore'
 import { useProductStore } from '../../stores/productsStore'
 import ProductGrid from '../../components/organisms/ProductGrid.vue'
 
