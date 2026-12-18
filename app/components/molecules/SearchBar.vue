@@ -1,30 +1,69 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
-import { useRouter } from 'vue-router'
+import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
+import { useRoute, useRouter } from 'vue-router'
 import { Search } from 'lucide-vue-next'
 import { useProductStore } from '../../stores/productsStore'
 import type { Product } from '~/types'
 
+const route = useRoute()
 const router = useRouter()
 const productStore = useProductStore()
+
+const containerRef = ref<HTMLElement | null>(null)
 const query = ref('')
 const isOpen = ref(false)
-const popularSearches = ['adidas', 'New Balance 9060', 'Puma Speedcat', 'Nike P-6000', 'Converse']
+const popularSearches = ['adidas', 'New Balance 9060', 'Salomon', 'Ultraboost', 'Nike P-6000', 'Converse']
+
+function normalizeText(value: string): string {
+  return value
+    .replace(/İ/g, 'i')
+    .replace(/I/g, 'i')
+    .toLowerCase()
+    .replace(/ğ/g, 'g')
+    .replace(/ü/g, 'u')
+    .replace(/ş/g, 's')
+    .replace(/ı/g, 'i')
+    .replace(/ö/g, 'o')
+    .replace(/ç/g, 'c')
+}
 
 const suggestions = computed<Product[]>(() => {
-  const term = query.value.trim().toLocaleLowerCase('tr-TR')
+  const term = normalizeText(query.value.trim())
   if (!term) return []
   return productStore.products
     .filter((product) =>
-      `${product.brand} ${product.name} ${product.category}`.toLocaleLowerCase('tr-TR').includes(term)
+      normalizeText(`${product.brand} ${product.name} ${product.category} ${product.tags?.join(' ') ?? ''}`).includes(term)
     )
     .slice(0, 6)
 })
 
+function handleOutsideClick(event: PointerEvent): void {
+  const target = event.target as Node | null
+  if (containerRef.value && target && !containerRef.value.contains(target)) {
+    isOpen.value = false
+  }
+}
+
+onMounted(() => {
+  document.addEventListener('pointerdown', handleOutsideClick)
+})
+
+onUnmounted(() => {
+  document.removeEventListener('pointerdown', handleOutsideClick)
+})
+
+watch(
+  () => route.fullPath,
+  () => {
+    isOpen.value = false
+  }
+)
+
 function search(): void {
-  if (!query.value.trim()) return
+  const clean = query.value.trim()
+  if (!clean) return
   isOpen.value = false
-  router.push({ path: '/arama', query: { q: query.value.trim() } })
+  router.push({ path: '/arama', query: { q: clean } })
 }
 
 function openProduct(product: Product): void {
@@ -39,7 +78,7 @@ function searchPopular(term: string): void {
 </script>
 
 <template>
-  <div class="relative w-full">
+  <div ref="containerRef" class="relative w-full">
     <form class="flex h-11 border-b border-neutral-400" role="search" @submit.prevent="search">
       <input v-model="query" class="min-w-0 flex-1 bg-transparent px-2 text-sm outline-none placeholder:text-neutral-500" placeholder="Kategori, Ürün, Marka veya Sayfa Ara" aria-label="Kategori, Ürün, Marka veya Sayfa Ara" @focus="isOpen = true" @keydown.esc="isOpen = false" />
       <button class="grid w-10 place-items-center" type="submit" aria-label="Ara"><Search :size="19" :stroke-width="1.8" /></button>

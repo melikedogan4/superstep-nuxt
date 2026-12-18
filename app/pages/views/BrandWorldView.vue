@@ -1,29 +1,54 @@
-<script setup>
+<script setup lang="ts">
 import { computed, inject } from 'vue'
 import { useRoute } from 'vue-router'
 import { useCartStore } from '../../stores/cartStore'
 import { useFavoritesStore } from '../../stores/favoritesStore'
 import { useProductStore } from '../../stores/productsStore'
+import type { Product } from '~/types'
 import ProductGrid from '../../components/organisms/ProductGrid.vue'
 
-const props = defineProps({ world: { type: String, required: true } })
+const props = defineProps<{ world: string }>()
 const route = useRoute()
 const cart = useCartStore()
 const favorites = useFavoritesStore()
 const productStore = useProductStore()
-await useAsyncData('brand-world-products', () => $fetch('/api/products').then((data) => { productStore.products = data; return data }))
-const favoriteIds = computed(() => favorites.favorites.map((favorite) => typeof favorite === 'object' ? favorite.id : favorite))
-const openCartDrawer = inject('openCartDrawer')
-const content = computed(() => props.world === 'house'
-  ? { title: 'House of SuperStep', eyebrow: 'Premium streetwear & sneaker', subtitle: 'Limitli seçkiler, güçlü silüetler ve şehir stilinin rafine hali.', color: 'bg-neutral-950', accent: 'text-amber-300', image: 'photo-1529139574466-a303027c1d8b', category: 'Sneaker' }
-  : { title: 'HeartBeat', eyebrow: 'Spor & aktif yaşam', subtitle: 'Koşu, antrenman ve gün boyu hareket için ritmini bul.', color: 'bg-emerald-800', accent: 'text-lime-200', image: 'photo-1552674605-db6ffd4facb5', category: 'Sneaker' })
-const worldProducts = computed(() => {
+
+await useAsyncData('brand-world-products', () => productStore.loadProducts())
+
+const favoriteIds = computed<string[]>(() => favorites.favoriteIds)
+const openCartDrawer = inject<(() => void) | undefined>('openCartDrawer')
+
+const content = computed(() =>
+  props.world === 'house'
+    ? {
+        title: 'House of SuperStep',
+        eyebrow: 'Premium streetwear & sneaker',
+        subtitle: 'Limitli seçkiler, güçlü silüetler ve şehir stilinin rafine hali.',
+        color: 'bg-neutral-950',
+        accent: 'text-amber-300',
+        image: 'photo-1529139574466-a303027c1d8b',
+        category: 'Sneaker',
+      }
+    : {
+        title: 'HeartBeat',
+        eyebrow: 'Spor & aktif yaşam',
+        subtitle: 'Koşu, antrenman ve gün boyu hareket için ritmini bul.',
+        color: 'bg-emerald-800',
+        accent: 'text-lime-200',
+        image: 'photo-1552674605-db6ffd4facb5',
+        category: 'Sneaker',
+      }
+)
+
+const worldProducts = computed<Product[]>(() => {
   const category = String(route.query.category || content.value.category)
-  const selected = productStore.products.filter((product) => product.category.toLocaleLowerCase('tr-TR') === category.toLocaleLowerCase('tr-TR'))
+  const selected = productStore.products.filter(
+    (product) => product.category.toLocaleLowerCase('tr-TR') === category.toLocaleLowerCase('tr-TR')
+  )
   return selected.slice(0, 8)
 })
 
-function addToCart(product) {
+function addToCart(product: Product): void {
   const size = product.sizes.find((entry) => entry.stock > 0)?.size
   if (size === undefined) return
   cart.addItem(product, size)

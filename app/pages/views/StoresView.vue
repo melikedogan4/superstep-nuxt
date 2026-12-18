@@ -1,18 +1,32 @@
-<script setup>
+<script setup lang="ts">
 import { computed, ref } from 'vue'
 import { storeToRefs } from 'pinia'
 import { MapPin, Phone, Clock3 } from 'lucide-vue-next'
 import { useStoresStore } from '../../stores/storesStore'
+import type { StoreLocation } from '~/types'
 
 const storesStore = useStoresStore()
 const { stores } = storeToRefs(storesStore)
-await useAsyncData('stores', () => $fetch('/api/stores').then((data) => { stores.value = data; return data }))
+
+await useAsyncData('stores', () => storesStore.loadStores())
+
 const city = ref('Tümü')
 const concept = ref('Tümü')
 const search = ref('')
-const cities = computed(() => ['Tümü', ...new Set(stores.value.map((store) => store.city))])
+
+const cities = computed<string[]>(() => ['Tümü', ...new Set(stores.value.map((store) => store.city))])
 const concepts = ['Tümü', 'SuperStep', 'House of SuperStep', 'SuperKids']
-const visibleStores = computed(() => stores.value.filter((store) => (city.value === 'Tümü' || store.city === city.value) && (concept.value === 'Tümü' || store.concept === concept.value) && `${store.name} ${store.city} ${store.district} ${store.address}`.toLocaleLowerCase('tr-TR').includes(search.value.trim().toLocaleLowerCase('tr-TR'))))
+
+const visibleStores = computed<StoreLocation[]>(() =>
+  stores.value.filter(
+    (store) =>
+      (city.value === 'Tümü' || store.city === city.value) &&
+      (concept.value === 'Tümü' || store.concept === concept.value) &&
+      `${store.name} ${store.city} ${store.district} ${store.address}`
+        .toLocaleLowerCase('tr-TR')
+        .includes(search.value.trim().toLocaleLowerCase('tr-TR'))
+  )
+)
 </script>
 
 <template>
