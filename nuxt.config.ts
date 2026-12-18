@@ -39,7 +39,7 @@ export default defineNuxtConfig({
   hooks: {
     'pages:extend'(pages) {
       for (let index = pages.length - 1; index >= 0; index -= 1) {
-        if (pages[index].file?.includes('/pages/views/')) pages.splice(index, 1)
+       if (pages[index]?.file?.includes('/pages/views/')) pages.splice(index, 1)
       }
     }
   },
