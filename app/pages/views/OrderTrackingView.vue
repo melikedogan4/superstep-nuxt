@@ -1,6 +1,6 @@
 <script setup>
 import { computed, ref } from 'vue'
-import { useAuthStore } from '../../stores/authStore.js'
+import { useAuthStore } from '../../stores/authStore'
 import BaseInput from '../../components/atoms/BaseInput.vue'
 import BaseButton from '../../components/atoms/BaseButton.vue'
 import { Check, Package, Truck } from 'lucide-vue-next'

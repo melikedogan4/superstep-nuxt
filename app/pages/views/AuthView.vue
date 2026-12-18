@@ -1,7 +1,7 @@
 <script setup>
 import { computed, ref } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
-import { useAuthStore } from '../../stores/authStore.js'
+import { useAuthStore } from '../../stores/authStore'
 import BaseButton from '../../components/atoms/BaseButton.vue'
 import BaseInput from '../../components/atoms/BaseInput.vue'
 import { BadgePercent, Clock3, PackageCheck } from 'lucide-vue-next'

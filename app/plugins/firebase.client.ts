@@ -1,4 +1,5 @@
 import { initFirebase, initializeAnalytics } from '../utils/firebase'
+import { useAuthStore } from '../stores/authStore'
 
 export default defineNuxtPlugin(async () => {
   const config = useRuntimeConfig().public
@@ -14,6 +15,8 @@ export default defineNuxtPlugin(async () => {
   })
 
   if (app) {
+    const authStore = useAuthStore()
+    authStore.initAuth()
     await initializeAnalytics()
   }
 })
