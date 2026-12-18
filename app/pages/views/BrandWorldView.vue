@@ -3,7 +3,7 @@ import { computed, inject } from 'vue'
 import { useRoute } from 'vue-router'
 import { useCartStore } from '../../stores/cartStore.js'
 import { useFavoritesStore } from '../../stores/favoritesStore.js'
-import { useProductStore } from '../../stores/productsStore.js'
+import { useProductStore } from '../../stores/productsStore'
 import ProductGrid from '../../components/organisms/ProductGrid.vue'
 
 const props = defineProps({ world: { type: String, required: true } })

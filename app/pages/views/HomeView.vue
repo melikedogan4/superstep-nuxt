@@ -1,6 +1,6 @@
 <script setup>
 import { computed, inject } from 'vue'
-import { useProductStore } from '../../stores/productsStore.js'
+import { useProductStore } from '../../stores/productsStore'
 import { useCartStore } from '../../stores/cartStore.js'
 import { useFavoritesStore } from '../../stores/favoritesStore.js'
 import HeroSlider from '../../components/organisms/HeroSlider.vue'

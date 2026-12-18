@@ -2,7 +2,7 @@
 import { computed, ref } from 'vue'
 import { storeToRefs } from 'pinia'
 import { MapPin, Phone, Clock3 } from 'lucide-vue-next'
-import { useStoresStore } from '../../stores/storesStore.js'
+import { useStoresStore } from '../../stores/storesStore'
 
 const storesStore = useStoresStore()
 const { stores } = storeToRefs(storesStore)
