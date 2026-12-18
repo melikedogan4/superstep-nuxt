@@ -1,30 +1,41 @@
-<script setup>
+<script setup lang="ts">
 import { computed } from 'vue'
 import { X, Truck } from 'lucide-vue-next'
 import { useRouter } from 'vue-router'
-import { products } from '../../data/products.js'
+import { useProductStore } from '../../stores/productsStore'
+import type { StoreCartItem, useCartStore } from '../../stores/cartStore'
+import type { useFavoritesStore } from '../../stores/favoritesStore'
 import BaseButton from '../atoms/BaseButton.vue'
 import EmptyState from '../atoms/EmptyState.vue'
 import CartItemRow from '../molecules/CartItemRow.vue'
 
-const props = defineProps({ modelValue: { type: Boolean, default: false }, cart: { type: Object, required: true }, favorites: { type: Object, required: true } })
-const emit = defineEmits(['update:modelValue'])
-const router = useRouter()
-const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 })
-const progress = computed(() => Math.min(100, (props.cart.subtotal / 2500) * 100))
+const props = defineProps<{
+  modelValue: boolean
+  cart: ReturnType<typeof useCartStore>
+  favorites: ReturnType<typeof useFavoritesStore>
+}>()
 
-function navigate(path) {
+const emit = defineEmits<{
+  'update:modelValue': [value: boolean]
+}>()
+
+const router = useRouter()
+const productStore = useProductStore()
+const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 })
+const progress = computed<number>(() => Math.min(100, (props.cart.subtotal / 2500) * 100))
+
+function navigate(path: string): void {
   emit('update:modelValue', false)
   router.push(path)
 }
 
-function moveToFavorites(item) {
-  const product = products.find((entry) => entry.id === item.productId)
+function moveToFavorites(item: StoreCartItem): void {
+  const product = productStore.getProductById(item.productId)
   if (product) props.favorites.addFavorite(product)
   props.cart.removeItem(item.productId, item.size)
 }
 
-function updateItemQuantity(item, quantity) {
+function updateItemQuantity(item: StoreCartItem, quantity: number): void {
   props.cart.updateQuantity(item.productId, item.size, quantity)
 }
 </script>

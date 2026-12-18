@@ -1,31 +1,38 @@
-<script setup>
+<script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
 import { Search } from 'lucide-vue-next'
-import { products } from '../../data/products.js'
+import { useProductStore } from '../../stores/productsStore'
+import type { Product } from '~/types'
 
 const router = useRouter()
+const productStore = useProductStore()
 const query = ref('')
 const isOpen = ref(false)
 const popularSearches = ['adidas', 'New Balance 9060', 'Puma Speedcat', 'Nike P-6000', 'Converse']
-const suggestions = computed(() => {
+
+const suggestions = computed<Product[]>(() => {
   const term = query.value.trim().toLocaleLowerCase('tr-TR')
   if (!term) return []
-  return products.filter((product) => `${product.brand} ${product.name}`.toLocaleLowerCase('tr-TR').includes(term)).slice(0, 5)
+  return productStore.products
+    .filter((product) =>
+      `${product.brand} ${product.name} ${product.category}`.toLocaleLowerCase('tr-TR').includes(term)
+    )
+    .slice(0, 6)
 })
 
-function search() {
+function search(): void {
   if (!query.value.trim()) return
   isOpen.value = false
   router.push({ path: '/arama', query: { q: query.value.trim() } })
 }
 
-function openProduct(product) {
+function openProduct(product: Product): void {
   isOpen.value = false
   router.push(`/urun/${product.slug}`)
 }
 
-function searchPopular(term) {
+function searchPopular(term: string): void {
   query.value = term
   search()
 }
@@ -41,8 +48,8 @@ function searchPopular(term) {
       <template v-if="query.trim() && suggestions.length">
         <p class="px-3 pt-3 text-[10px] font-bold uppercase text-neutral-500">Ürün Önerileri</p>
         <button v-for="product in suggestions" :key="product.id" type="button" class="flex w-full items-center gap-3 px-3 py-2 text-left hover:bg-neutral-100" @mousedown.prevent="openProduct(product)">
-        <img :src="product.images[0].url" :alt="''" class="size-12 object-cover" />
-        <span class="min-w-0"><span class="block text-xs font-bold uppercase">{{ product.brand }}</span><span class="block truncate text-sm">{{ product.name }}</span></span>
+          <img :src="product.images[0]?.url || ''" :alt="''" class="size-12 object-cover" />
+          <span class="min-w-0"><span class="block text-xs font-bold uppercase">{{ product.brand }}</span><span class="block truncate text-sm">{{ product.name }}</span></span>
         </button>
       </template>
       <template v-else-if="!query.trim()">

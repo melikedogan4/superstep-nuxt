@@ -1,31 +1,33 @@
-<script setup>
+<script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useRouter } from 'vue-router'
-import { useCartStore } from '../../stores/cartStore'
+import { useCartStore, type StoreCartItem } from '../../stores/cartStore'
 import { useFavoritesStore } from '../../stores/favoritesStore'
-import { products } from '../../data/products.js'
+import { useProductStore } from '../../stores/productsStore'
 import CartItemRow from '../../components/molecules/CartItemRow.vue'
 import EmptyState from '../../components/atoms/EmptyState.vue'
 import BaseButton from '../../components/atoms/BaseButton.vue'
 
 const cart = useCartStore()
 const favorites = useFavoritesStore()
+const productStore = useProductStore()
 const router = useRouter()
 const couponInput = ref('')
 const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 })
-const progress = computed(() => cart.shippingProgress)
+const progress = computed<number>(() => cart.shippingProgress)
 
-function moveToFavorites(item) {
-  const product = products.find((entry) => entry.id === item.productId)
+function moveToFavorites(item: StoreCartItem): void {
+  const product = productStore.getProductById(item.productId)
   if (product) favorites.addFavorite(product)
   cart.removeItem(item.productId, item.size)
 }
 
-function applyCoupon() {
-  if (cart.applyCoupon(couponInput.value)) couponInput.value = ''
+async function applyCoupon(): Promise<void> {
+  const applied = await cart.applyCoupon(couponInput.value)
+  if (applied) couponInput.value = ''
 }
 
-function updateItemQuantity(item, quantity) {
+function updateItemQuantity(item: StoreCartItem, quantity: number): void {
   cart.updateQuantity(item.productId, item.size, quantity)
 }
 </script>
@@ -46,7 +48,7 @@ function updateItemQuantity(item, quantity) {
       </section>
       <aside class="border border-neutral-200 bg-white p-5 lg:sticky lg:top-6">
         <h2 class="text-lg font-black uppercase">Sipariş Özeti</h2>
-        <form class="mt-5 border-b border-neutral-200 pb-5" @submit.prevent="applyCoupon"><label for="coupon" class="text-xs font-bold uppercase">İndirim Kodu</label><div class="mt-2 flex gap-2"><input id="coupon" v-model="couponInput" class="h-11 min-w-0 flex-1 border border-neutral-300 px-3 text-sm uppercase outline-none focus:border-black" placeholder="APP15 veya SUPER10" /><BaseButton type="submit" size="sm">Uygula</BaseButton></div><p v-if="cart.couponError" class="mt-2 text-xs text-rose-600" role="alert">{{ cart.couponError }}</p><p v-if="cart.couponSuccess" class="mt-2 text-xs text-emerald-700" role="status">{{ cart.couponSuccess }}</p><button v-if="cart.couponCode" type="button" class="mt-2 text-xs underline" @click="cart.clearCoupon">{{ cart.couponCode }} kuponunu kaldır</button></form>
+        <form class="mt-5 border-b border-neutral-200 pb-5" @submit.prevent="applyCoupon"><label for="coupon" class="text-xs font-bold uppercase">İndirim Kodu</label><div class="mt-2 flex gap-2"><input id="coupon" v-model="couponInput" class="h-11 min-w-0 flex-1 border border-neutral-300 px-3 text-sm uppercase outline-none focus:border-black" placeholder="SUPER10, KIS15, APP15" /><BaseButton type="submit" size="sm" :disabled="cart.couponLoading">{{ cart.couponLoading ? '...' : 'Uygula' }}</BaseButton></div><p v-if="cart.couponError" class="mt-2 text-xs text-rose-600" role="alert">{{ cart.couponError }}</p><p v-if="cart.couponSuccess" class="mt-2 text-xs text-emerald-700" role="status">{{ cart.couponSuccess }}</p><button v-if="cart.couponCode" type="button" class="mt-2 text-xs underline" @click="cart.clearCoupon">{{ cart.couponCode }} kuponunu kaldır</button></form>
         <dl class="space-y-3 py-5 text-sm"><div class="flex justify-between"><dt>Ara toplam</dt><dd>{{ currency.format(cart.subtotal) }}</dd></div><div v-if="cart.discount" class="flex justify-between text-emerald-700"><dt>İndirim ({{ cart.couponCode }})</dt><dd>-{{ currency.format(cart.discount) }}</dd></div><div class="flex justify-between"><dt>Kargo</dt><dd>{{ cart.shipping ? currency.format(cart.shipping) : 'Ücretsiz' }}</dd></div><div class="flex justify-between border-t border-neutral-200 pt-4 text-base font-black"><dt>Genel Toplam</dt><dd>{{ currency.format(cart.total) }}</dd></div></dl>
         <BaseButton class="w-full" size="lg" @click="router.push('/odeme')">Alışverişi Tamamla</BaseButton><RouterLink to="/trend-modeller" class="mt-4 block text-center text-xs font-bold uppercase underline underline-offset-4">Alışverişe Devam Et</RouterLink>
       </aside>
