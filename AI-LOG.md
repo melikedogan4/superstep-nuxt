@@ -17,3 +17,16 @@ Bu dosya, proje geliştirme sürecinde yapay zeka araçlarıyla yapılan mimari 
 - **İstem / Amaç:** `app/utils/firebase.ts` içinde açık yazılı Firebase yapılandırma anahtarlarını gizlilik kurallarına uygun olarak `.env` ve `nuxt.config.ts` (`runtimeConfig`) üzerinden okunacak şekilde yeniden düzenlemek, `.env.example` oluşturmak ve `typescript.strict: true` ayarını açmak.
 - **Üretilen Çıktının Değerlendirilmesi:** `firebase.client.ts` üzerinden `useRuntimeConfig().public` okuyup `firebaseApp`, `firestore` ve `firebaseAuth` örneklerini başlatan temiz bir yapı önerildi; gerçek anahtarlar yapay zeka bağlamıyla paylaşılmadı.
 - **Elle Yapılan Doğrulama / Düzeltme:** `.env` dosyası yerel ortamda gerçek anahtarlarla elle oluşturuldu, `.gitignore` kontrol edildi, `npm run dev` ile uygulama ayağa kaldırılarak tarayıcı konsolunda kırmızı hata ve hidrasyon uyuşmazlığı olmadığı doğrulandı.
+## Kayıt 3 — Merkezi Strict TypeScript Tip Sisteminin Kurulması
+- **Tarih:** 2026-12-18
+- **Kullanılan Araç:** Gemini
+- **İstem / Amaç:** Mevcut veri şemalarına uyumlu, `strict: true` altında açık `any` içermeyen merkezi TypeScript arayüzlerini (`app/types/`) oluşturmak.
+- **Üretilen Çıktının Değerlendirilmesi:** `api.ts`, `catalog.ts`, `commerce.ts`, `user.ts` ve `index.ts` olmak üzere 5 dosyada toplam 33 arayüz ve tip tanımı üretildi.
+- **Elle Yapılan Doğrulama / Düzeltme:** `nuxt.config.ts` içindeki `pages:extend` hook'unda strict modun yakaladığı olası `undefined` hatası optional chaining (`?.`) ile giderildi; VS Code Problems panelinin sıfır hata verdiği doğrulandı.
+
+## Kayıt 4 — 112 Ürünlük JSON Kataloğu ve Yerel Express REST API Sunucusu
+- **Tarih:** 2026-12-18
+- **Kullanılan Araç:** Gemini
+- **İstem / Amaç:** `json-server` kullanmadan port 3001 üzerinde çalışan, filtreleme, sıralama, arama, sayfalama ve kupon doğrulama destekli kendi Express + JSON REST API sunucumuzu (`server-api/`) kurmak ve kataloğu 100+ ürüne genişletmek.
+- **Üretilen Çıktının Değerlendirilmesi:** Mevcut 44 ürün korunarak 112 benzersiz ürün, 11 kategori, 11 marka, 4 banner, 6 kampanya ve 10 mağaza verisi üretildi; 15 uçlu `server-api/index.mjs` yazıldı ve `package.json` içine `api` ile `dev:all` betikleri eklendi.
+- **Elle Yapılan Doğrulama / Düzeltme:** `npm run api` çalıştırılarak `http://localhost:3001/api/health` ve `http://localhost:3001/api/products?brand=nike&sort=price-asc&limit=3` uçları tarayıcıda canlı test edildi; Türkçe karakterler, sıralama ve sayfalama metaverisi doğrulandı.
