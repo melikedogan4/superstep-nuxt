@@ -1,0 +1,112 @@
+[
+  {
+    "id": "nike",
+    "name": "Nike",
+    "slug": "nike",
+    "logo": "NIKE",
+    "bannerImage": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1600&q=85",
+    "description": "İkonik sneaker mirasını yenilikçi taban teknolojileriyle buluşturan küresel spor markası.",
+    "origin": "ABD",
+    "featured": true
+  },
+  {
+    "id": "adidas",
+    "name": "adidas",
+    "slug": "adidas",
+    "logo": "adidas",
+    "bannerImage": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1600&q=85",
+    "description": "Üç bant mirasıyla teras kültüründen modern şehir stiline uzanan zamansız koleksiyonlar.",
+    "origin": "Almanya",
+    "featured": true
+  },
+  {
+    "id": "new-balance",
+    "name": "New Balance",
+    "slug": "new-balance",
+    "logo": "NEW BALANCE",
+    "bannerImage": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1600&q=85",
+    "description": "Koşu arşivinden gelen konforu katmanlı retro silüetlerle sunan ikonik marka.",
+    "origin": "ABD",
+    "featured": true
+  },
+  {
+    "id": "vans",
+    "name": "Vans",
+    "slug": "vans",
+    "logo": "VANS",
+    "bannerImage": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1600&q=85",
+    "description": "Kaykay kültürü ve Off The Wall ruhunu waffle tabanlarla yaşatan klasik stil.",
+    "origin": "ABD",
+    "featured": true
+  },
+  {
+    "id": "converse",
+    "name": "Converse",
+    "slug": "converse",
+    "logo": "CONVERSE",
+    "bannerImage": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=1600&q=85",
+    "description": "Chuck Taylor mirasıyla nesiller boyu sokak modasının simgesi.",
+    "origin": "ABD",
+    "featured": true
+  },
+  {
+    "id": "puma",
+    "name": "Puma",
+    "slug": "puma",
+    "logo": "PUMA",
+    "bannerImage": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=1600&q=85",
+    "description": "Motor sporları ve futbol teraslarından ilham alan dinamik tasarımlar.",
+    "origin": "Almanya",
+    "featured": true
+  },
+  {
+    "id": "lacoste",
+    "name": "Lacoste",
+    "slug": "lacoste",
+    "logo": "LACOSTE",
+    "bannerImage": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1600&q=85",
+    "description": "Tenis kortlarından doğan rafine spor şıklığı ve temiz çizgiler.",
+    "origin": "Fransa",
+    "featured": true
+  },
+  {
+    "id": "ugg",
+    "name": "UGG",
+    "slug": "ugg",
+    "logo": "UGG",
+    "bannerImage": "/images/superkids/ugg-hero.jpg",
+    "description": "Yumuşak süet saya ve sıcak astarlı ikonik bot ve terlik koleksiyonları.",
+    "origin": "ABD",
+    "featured": true
+  },
+  {
+    "id": "salomon",
+    "name": "Salomon",
+    "slug": "salomon",
+    "logo": "SALOMON",
+    "bannerImage": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1600&q=85",
+    "description": "Dağ sporlarından şehir sokaklarına taşınan teknik trail sneakerlar.",
+    "origin": "Fransa",
+    "featured": true
+  },
+  {
+    "id": "skechers",
+    "name": "Skechers",
+    "slug": "skechers",
+    "logo": "SKECHERS",
+    "bannerImage": "/images/superkids/brand-skechers.jpg",
+    "description": "Gün boyu hafiflik sunan konfor odaklı yürüyüş ve çocuk ayakkabıları.",
+    "origin": "ABD",
+    "featured": false
+  },
+  {
+    "id": "igor",
+    "name": "Igor",
+    "slug": "igor",
+    "logo": "IGOR",
+    "bannerImage": "/images/superkids/igor-verona-bebek-pembe.jpg",
+    "description": "Çocuklar için renkli ve suya dayanıklı İspanyol bot tasarımları.",
+    "origin": "İspanya",
+    "featured": false
+  }
+]

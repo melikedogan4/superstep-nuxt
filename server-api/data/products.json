@@ -1,0 +1,7793 @@
+[
+  {
+    "id": "sk-ugg-tazz-krem",
+    "slug": "ugg-tazz-cocuk-krem-terlik",
+    "sku": "SS-0001",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Tazz Çocuk Krem Terlik",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 9999,
+    "originalPrice": 9999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 12,
+    "colors": [
+      {
+        "name": "Krem",
+        "hex": "#d7c6a9"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-tazz-krem.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Tazz Çocuk Krem Terlik"
+      }
+    ],
+    "description": "Yumuşak süet saya ve sıcak astarıyla UGG Tazz çocuk terliği.",
+    "material": "Süet / UGGplush Astar",
+    "tags": [
+      "ugg",
+      "terlik",
+      "cocuk",
+      "kiz-cocuk"
+    ]
+  },
+  {
+    "id": "sk-ugg-tazz-kahverengi",
+    "slug": "ugg-tazz-cocuk-kahverengi-terlik",
+    "sku": "SS-0002",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Tazz Çocuk Kahverengi Terlik",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 9999,
+    "originalPrice": 9999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 31,
+    "colors": [
+      {
+        "name": "Kahverengi",
+        "hex": "#80573c"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-tazz-kahverengi.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Tazz Çocuk Kahverengi Terlik"
+      }
+    ],
+    "description": "Süet dokusu ve sıcak astarıyla çocukların günlük stiline konfor katar.",
+    "material": "Süet / Yün Astar",
+    "tags": [
+      "ugg",
+      "terlik",
+      "cocuk",
+      "kiz-cocuk"
+    ]
+  },
+  {
+    "id": "sk-ugg-tasman-siyah",
+    "slug": "ugg-tasman-cocuk-siyah-terlik",
+    "sku": "SS-0003",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Tasman Çocuk Siyah Terlik",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 8999,
+    "originalPrice": 8999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 50,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#151515"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-tasman-siyah.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Tasman Çocuk Siyah Terlik"
+      }
+    ],
+    "description": "Tasman örgü biyeli çocuk terliği, sıcak astarlı yapısıyla rahatlık sunar.",
+    "material": "Süet / EVA Taban",
+    "tags": [
+      "ugg",
+      "terlik",
+      "cocuk",
+      "erkek-cocuk"
+    ]
+  },
+  {
+    "id": "sk-ugg-tasman-kahverengi",
+    "slug": "ugg-tasman-cocuk-kahverengi-terlik",
+    "sku": "SS-0004",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Tasman Çocuk Kahverengi Terlik",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 8999,
+    "originalPrice": 8999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 69,
+    "colors": [
+      {
+        "name": "Kahverengi",
+        "hex": "#8a5c3c"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-tasman-kahverengi.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Tasman Çocuk Kahverengi Terlik"
+      }
+    ],
+    "description": "Klasik Tasman silüeti ve yumuşak astarıyla çocuklar için sıcak konfor.",
+    "material": "Süet / Yün Astar",
+    "tags": [
+      "ugg",
+      "terlik",
+      "cocuk",
+      "erkek-cocuk"
+    ]
+  },
+  {
+    "id": "sk-ugg-classic-bot",
+    "slug": "ugg-classic-cocuk-bot-krem",
+    "sku": "SS-0005",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Classic Çocuk Bot",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 8599,
+    "originalPrice": 8599,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": true,
+    "rating": 4.6,
+    "reviewCount": 88,
+    "colors": [
+      {
+        "name": "Krem",
+        "hex": "#d7c6a9"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-classic-bot-krem.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Classic Çocuk Bot"
+      }
+    ],
+    "description": "Süet dış yüzeyi ve sıcak iç astarıyla UGG Classic çocuk botu.",
+    "material": "Süet / Sıcak Astar",
+    "tags": [
+      "ugg",
+      "bot",
+      "cocuk",
+      "kiz-cocuk",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "sk-converse-eva-high",
+    "slug": "converse-eva-lift-cocuk-siyah-high",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck Taylor All Star EVA Lift Çocuk Siyah Sneaker - High",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2519,
+    "originalPrice": 3599,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/converse-eva-lift-high-siyah.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse EVA Lift High"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "sk-converse-eva-low",
+    "slug": "converse-eva-lift-cocuk-siyah-low",
+    "sku": "SS-0007",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck Taylor All Star Eva Lift Çocuk Siyah Sneaker - Low",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2309,
+    "originalPrice": 3299,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.4,
+    "reviewCount": 126,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/converse-eva-lift-low-siyah.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse EVA Lift Low"
+      }
+    ],
+    "description": "Alçak bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Taban",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "sk-converse-baby-pink",
+    "slug": "converse-chuck-taylor-bebek-pembe-sneaker",
+    "sku": "SS-0008",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck Taylor All Star Bebek Pembe Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2999,
+    "originalPrice": 2999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 145,
+    "colors": [
+      {
+        "name": "Pembe",
+        "hex": "#e8a4b2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 18,
+        "stock": 3
+      },
+      {
+        "size": 19,
+        "stock": 8
+      },
+      {
+        "size": 20,
+        "stock": 8
+      },
+      {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 3
+      },
+      {
+        "size": 24,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/converse-bebek-pembe.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Bebek Pembe"
+      }
+    ],
+    "description": "Kanvas saya ve ikonik yıldız bilek etiketiyle Converse bebek sneaker.",
+    "material": "Kanvas",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk"
+    ]
+  },
+  {
+    "id": "sk-converse-red-high",
+    "slug": "converse-chuck-taylor-cocuk-kirmizi-sneaker",
+    "sku": "SS-0009",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck Taylor All Star Kırmızı Çocuk Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2379,
+    "originalPrice": 3399,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.2,
+    "reviewCount": 19,
+    "colors": [
+      {
+        "name": "Kırmızı",
+        "hex": "#c83d42"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/converse-cocuk-kirmizi.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Kırmızı Çocuk"
+      }
+    ],
+    "description": "Converse Chuck Taylor All Star çocuk sneaker, klasik yüksek bilek tasarımı.",
+    "material": "Kanvas / Kauçuk Taban",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "erkek-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "sk-new-balance-9060",
+    "slug": "new-balance-9060-lifestyle-cocuk-siyah",
+    "sku": "SS-0010",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "9060 Lifestyle Çocuk Siyah Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 6399,
+    "originalPrice": 6399,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 38,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/new-balance-9060-cocuk-siyah.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "New Balance 9060 Çocuk"
+      }
+    ],
+    "description": "New Balance 9060 çocuk spor ayakkabısı.",
+    "material": "File / Süet",
+    "tags": [
+      "new-balance",
+      "sneaker",
+      "cocuk",
+      "erkek-cocuk"
+    ]
+  },
+  {
+    "id": "sk-adidas-campus-lights",
+    "slug": "adidas-campus-00s-led-lights-cocuk-siyah",
+    "sku": "SS-0011",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Campus 00s Led Lights Çocuk Siyah Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4749,
+    "originalPrice": 4749,
+    "discountRate": 0,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 57,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/adidas-campus-cocuk-siyah.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "adidas Campus 00s Çocuk"
+      }
+    ],
+    "description": "Işıklı tabanı ve elastik bağcıklarıyla adidas çocuk sneaker.",
+    "material": "Süet / Kauçuk",
+    "tags": [
+      "adidas",
+      "sneaker",
+      "cocuk",
+      "erkek-cocuk",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "sk-skechers-twisty-glow",
+    "slug": "skechers-twisty-glow-bebek-isikli-pembe",
+    "sku": "SS-0012",
+    "brand": "Skechers",
+    "brandSlug": "skechers",
+    "name": "Twisty Glow Bebek Işıklı Pembe Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2099,
+    "originalPrice": 2624,
+    "discountRate": 20,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.7,
+    "reviewCount": 76,
+    "colors": [
+      {
+        "name": "Pembe",
+        "hex": "#e8a4b2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 20,
+        "stock": 3
+      },
+      {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 8
+      },
+      {
+        "size": 24,
+        "stock": 8
+      },
+      {
+        "size": 25,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/skechers-twisty-glow-bebek-pembe.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Skechers Twisty Glow"
+      }
+    ],
+    "description": "Işıklı detaylarıyla Skechers Twisty Glow bebek sneaker.",
+    "material": "Sentetik File",
+    "tags": [
+      "skechers",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "sk-puma-rebound",
+    "slug": "puma-rebound-v6-low-cocuk-beyaz",
+    "sku": "SS-0013",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Rebound V6 Low Çocuk Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3099,
+    "originalPrice": 3099,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 95,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f5f5f5"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/puma-rebound-cocuk-beyaz.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Rebound V6 Çocuk"
+      }
+    ],
+    "description": "Günlük kullanım için Puma Rebound V6 Low çocuk sneaker.",
+    "material": "Sentetik Deri",
+    "tags": [
+      "puma",
+      "sneaker",
+      "cocuk",
+      "erkek-cocuk"
+    ]
+  },
+  {
+    "id": "sk-vans-old-skool-v",
+    "slug": "vans-uy-old-skool-v-cocuk-siyah",
+    "sku": "SS-0014",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Uy Old Skool V Çocuk Siyah Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1699,
+    "originalPrice": 3399,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": true,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 114,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/vans-old-skool-v-cocuk-siyah.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Old Skool V Çocuk"
+      }
+    ],
+    "description": "Vans çocuk Old Skool V sneaker, pratik cırt cırtlı kapama.",
+    "material": "Kanvas / Süet",
+    "tags": [
+      "vans",
+      "sneaker",
+      "cocuk",
+      "erkek-cocuk",
+      "indirimli",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "sk-igor-verona",
+    "slug": "igor-verona-bebek-pembe-bot",
+    "sku": "SS-0015",
+    "brand": "Igor",
+    "brandSlug": "igor",
+    "name": "Verona Bebek Pembe Bot",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 1999,
+    "originalPrice": 1999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 133,
+    "colors": [
+      {
+        "name": "Pembe",
+        "hex": "#e8a4b2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 20,
+        "stock": 3
+      },
+      {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 8
+      },
+      {
+        "size": 24,
+        "stock": 8
+      },
+      {
+        "size": 25,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/igor-verona-bebek-pembe.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Igor Verona Bebek Bot"
+      }
+    ],
+    "description": "Suya dayanıklı esnek yapısıyla Igor Verona bebek botu.",
+    "material": "PVC Su Geçirmez",
+    "tags": [
+      "igor",
+      "bot",
+      "cocuk",
+      "kiz-cocuk"
+    ]
+  },
+  {
+    "id": "ss-001",
+    "slug": "nike-air-force-1-07",
+    "sku": "SS-0016",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Air Force 1 07",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4999,
+    "originalPrice": 5499,
+    "discountRate": 9,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.3,
+    "reviewCount": 152,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f7f7f5"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Air Force 1 07"
+      },
+      {
+        "url": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Air Force 1 07 Yan"
+      }
+    ],
+    "description": "Günlük stilin ikonik parçası Air Force 1 07, dayanıklı deri görünümü ve yastıklamalı tabanıyla konforu sokak stiline taşır.",
+    "material": "Gerçek ve Sentetik Deri",
+    "tags": [
+      "nike",
+      "sneaker",
+      "unisex",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-002",
+    "slug": "adidas-gazelle-indoor",
+    "sku": "SS-0017",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Gazelle Indoor",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4599,
+    "originalPrice": 4599,
+    "discountRate": 0,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.2,
+    "reviewCount": 26,
+    "colors": [
+      {
+        "name": "Mavi",
+        "hex": "#315b9d"
+      },
+      {
+        "name": "Kırmızı",
+        "hex": "#a82932"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Gazelle Indoor"
+      }
+    ],
+    "description": "Süet üst yüzeyi ve ikonik T burun tasarımıyla Gazelle Indoor, retro mirası modern kombinlere taşır.",
+    "material": "Süet / Kauçuk Taban",
+    "tags": [
+      "adidas",
+      "sneaker",
+      "unisex",
+      "yeni-sezon",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-003",
+    "slug": "new-balance-530",
+    "sku": "SS-0018",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "530",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4299,
+    "originalPrice": 4999,
+    "discountRate": 14,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 45,
+    "colors": [
+      {
+        "name": "Beyaz/Gümüş",
+        "hex": "#d8dce0"
+      },
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 530"
+      }
+    ],
+    "description": "Koşu arşivinden ilham alan 530, ABZORB yastıklama hissi ve katmanlı görünümüyle gün boyu rahatlık sunar.",
+    "material": "Nefes Alan File / Sentetik",
+    "tags": [
+      "new-balance",
+      "sneaker",
+      "kadin",
+      "indirimli",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-004",
+    "slug": "vans-old-skool",
+    "sku": "SS-0019",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Old Skool",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3199,
+    "originalPrice": 3599,
+    "discountRate": 11,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": true,
+    "rating": 4.8,
+    "reviewCount": 64,
+    "colors": [
+      {
+        "name": "Siyah/Beyaz",
+        "hex": "#171717"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans Old Skool"
+      }
+    ],
+    "description": "Yan şerit detayı ve waffle tabanıyla Vans Old Skool, kaykay kültüründen gelen zamansız bir klasiktir.",
+    "material": "Kanvas / Süet",
+    "tags": [
+      "vans",
+      "sneaker",
+      "unisex",
+      "indirimli",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-005",
+    "slug": "converse-chuck-70-high",
+    "sku": "SS-0020",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck 70 High",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3799,
+    "originalPrice": 4199,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 83,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#151515"
+      },
+      {
+        "name": "Krem",
+        "hex": "#e8dfcb"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Converse Chuck 70 High"
+      }
+    ],
+    "description": "Daha yüksek kauçuk tabanı ve klasik kanvas üst yüzeyiyle Chuck 70, ikonik Converse stilini tamamlar.",
+    "material": "Ağır Gramajlı Kanvas",
+    "tags": [
+      "converse",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-006",
+    "slug": "puma-palermo",
+    "sku": "SS-0021",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Palermo",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3499,
+    "originalPrice": 3999,
+    "discountRate": 13,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 102,
+    "colors": [
+      {
+        "name": "Yeşil",
+        "hex": "#42634c"
+      },
+      {
+        "name": "Pembe",
+        "hex": "#d898a3"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Puma Palermo"
+      }
+    ],
+    "description": "Futbol teraslarından ilham alan Palermo, T burun formu ve yumuşak süet dokusuyla öne çıkar.",
+    "material": "Süet / Deri",
+    "tags": [
+      "puma",
+      "sneaker",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-007",
+    "slug": "lacoste-carnaby-pro",
+    "sku": "SS-0022",
+    "brand": "Lacoste",
+    "brandSlug": "lacoste",
+    "name": "Carnaby Pro",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 5299,
+    "originalPrice": 5899,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 121,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      },
+      {
+        "name": "Beyaz/Lacivert",
+        "hex": "#dce1e8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Lacoste Carnaby Pro"
+      }
+    ],
+    "description": "Temiz çizgileri ve timsah logosuyla Carnaby Pro, günlük kombinlere sportif bir dokunuş katar.",
+    "material": "Deri Saya",
+    "tags": [
+      "lacoste",
+      "sneaker",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-008",
+    "slug": "nike-dunk-low-retro",
+    "sku": "SS-0023",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Dunk Low Retro",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4799,
+    "originalPrice": 5299,
+    "discountRate": 9,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.4,
+    "reviewCount": 140,
+    "colors": [
+      {
+        "name": "Beyaz/Siyah",
+        "hex": "#e8e8e8"
+      },
+      {
+        "name": "Beyaz/Yeşil",
+        "hex": "#658b63"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 39,
+        "stock": 3
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 3
+      },
+      {
+        "size": 45,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Dunk Low Retro"
+      }
+    ],
+    "description": "Basketbol sahasından ilham alan Dunk Low Retro, dolgulu bilek yapısı ve klasik renk bloklarıyla günlük kullanıma hazır.",
+    "material": "Deri / Kauçuk Taban",
+    "tags": [
+      "nike",
+      "sneaker",
+      "erkek",
+      "yeni-sezon",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-009",
+    "slug": "adidas-samba-og",
+    "sku": "SS-0024",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Samba OG",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4499,
+    "originalPrice": 4999,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.3,
+    "reviewCount": 14,
+    "colors": [
+      {
+        "name": "Beyaz/Siyah",
+        "hex": "#efeee9"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#77513a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518002171953-a080ee817e1f?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Samba OG"
+      }
+    ],
+    "description": "Futbol mirasından doğan Samba OG; deri üst yüzeyi, süet burun kaplaması ve kauçuk tabanıyla zamansızdır.",
+    "material": "Deri / Süet",
+    "tags": [
+      "adidas",
+      "sneaker",
+      "kadin",
+      "indirimli",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-010",
+    "slug": "new-balance-327",
+    "sku": "SS-0025",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "327",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3999,
+    "originalPrice": 4499,
+    "discountRate": 11,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 33,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      },
+      {
+        "name": "Turuncu",
+        "hex": "#d66c3f"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 327"
+      }
+    ],
+    "description": "70’lerin koşu modellerini çağdaş bir yorumla buluşturan 327, geniş N logosu ve dişli dış tabanıyla dikkat çeker.",
+    "material": "Naylon / Süet",
+    "tags": [
+      "new-balance",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-011",
+    "slug": "vans-sk8-hi",
+    "sku": "SS-0026",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Sk8-Hi",
+    "gender": "Erkek",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 3599,
+    "originalPrice": 3999,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 52,
+    "colors": [
+      {
+        "name": "Siyah/Beyaz",
+        "hex": "#202020"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 39,
+        "stock": 3
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans Sk8-Hi"
+      }
+    ],
+    "description": "Yüksek bilekli kanvas yapısı ve güçlendirilmiş burun bölgesiyle Sk8-Hi, klasik kaykay stilini destekler.",
+    "material": "Kanvas / Süet",
+    "tags": [
+      "vans",
+      "bot",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-013",
+    "slug": "puma-suede-classic",
+    "sku": "SS-0027",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Suede Classic",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2999,
+    "originalPrice": 3499,
+    "discountRate": 14,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 71,
+    "colors": [
+      {
+        "name": "Lacivert",
+        "hex": "#28334e"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 39,
+        "stock": 3
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 3
+      },
+      {
+        "size": 45,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Puma Suede Classic"
+      }
+    ],
+    "description": "Yumuşak süet saya ve ikonik formuyla Suede Classic, spor kültürünün güçlü mirasını taşır.",
+    "material": "Süet",
+    "tags": [
+      "puma",
+      "sneaker",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-014",
+    "slug": "lacoste-croco-slide",
+    "sku": "SS-0028",
+    "brand": "Lacoste",
+    "brandSlug": "lacoste",
+    "name": "Croco Slide",
+    "gender": "Unisex",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 1899,
+    "originalPrice": 2199,
+    "discountRate": 14,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 90,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#151515"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f7f7f7"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Lacoste Croco Slide"
+      }
+    ],
+    "description": "Yumuşak taban yapısı ve kabartmalı timsah logosuyla günlük kullanım için konforlu bir terlik.",
+    "material": "Sentetik EVA",
+    "tags": [
+      "lacoste",
+      "terlik",
+      "unisex",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-015",
+    "slug": "nike-club-fleece-hoodie",
+    "sku": "SS-0029",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Club Fleece Hoodie",
+    "gender": "Kadın",
+    "category": "Giyim",
+    "categorySlug": "giyim",
+    "price": 2799,
+    "originalPrice": 3199,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 109,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#b8b8b8"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#1b1b1b"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Club Fleece Hoodie"
+      }
+    ],
+    "description": "Yumuşak fleece kumaşı ve rahat kesimiyle serin günlerde sıcaklık sağlayan günlük kapüşonlu üst.",
+    "material": "%80 Pamuk, %20 Polyester",
+    "tags": [
+      "nike",
+      "giyim",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-016",
+    "slug": "adidas-trefoil-t-shirt",
+    "sku": "SS-0030",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Trefoil T-Shirt",
+    "gender": "Erkek",
+    "category": "Giyim",
+    "categorySlug": "giyim",
+    "price": 1499,
+    "originalPrice": 1699,
+    "discountRate": 12,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 128,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f8"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#111111"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "size": "XXL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Trefoil T-Shirt"
+      }
+    ],
+    "description": "Pamuklu kumaşı ve ikonik Trefoil baskısıyla günlük stile sportif bir karakter katar.",
+    "material": "%100 Pamuk",
+    "tags": [
+      "adidas",
+      "giyim",
+      "erkek",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-017",
+    "slug": "new-balance-logo-cap",
+    "sku": "SS-0031",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "Logo Cap",
+    "gender": "Unisex",
+    "category": "Aksesuar",
+    "categorySlug": "aksesuar",
+    "price": 1199,
+    "originalPrice": 1399,
+    "discountRate": 14,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 147,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Haki",
+        "hex": "#73735a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance Logo Cap"
+      }
+    ],
+    "description": "Ayarlanabilir arka bandı ve işlemeli logo detayıyla günlük kullanıma uygun pamuklu şapka.",
+    "material": "%100 Pamuk Twill",
+    "tags": [
+      "new-balance",
+      "aksesuar",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-019",
+    "slug": "nike-p-6000",
+    "sku": "SS-0032",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "P-6000",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4999,
+    "originalPrice": 5499,
+    "discountRate": 9,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 21,
+    "colors": [
+      {
+        "name": "Beyaz/Gümüş",
+        "hex": "#d8dce0"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike P-6000"
+      }
+    ],
+    "description": "2000’lerin koşu estetiğinden ilham alan katmanlı P-6000, günlük kullanıma uygun yastıklama sunar.",
+    "material": "File / Sentetik Deri",
+    "tags": [
+      "nike",
+      "sneaker",
+      "kadin",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-020",
+    "slug": "new-balance-9060",
+    "sku": "SS-0033",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "9060",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 7999,
+    "originalPrice": 8499,
+    "discountRate": 6,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.2,
+    "reviewCount": 40,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      },
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 9060"
+      }
+    ],
+    "description": "Klasik 99X serisinin detaylarını çağdaş bir silüetle buluşturan 9060, güçlü bir günlük stil sunar.",
+    "material": "Süet / Nefes Alan File",
+    "tags": [
+      "new-balance",
+      "sneaker",
+      "unisex",
+      "yeni-sezon",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-021",
+    "slug": "puma-speedcat-og",
+    "sku": "SS-0034",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Speedcat OG",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4499,
+    "originalPrice": 4999,
+    "discountRate": 10,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 59,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Kırmızı",
+        "hex": "#a82932"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Puma Speedcat OG"
+      }
+    ],
+    "description": "Yarış pistlerinden ilham alan ince profilli Speedcat OG, ikonik Puma çizgisini sokak stiline taşır.",
+    "material": "Süet / Kauçuk",
+    "tags": [
+      "puma",
+      "sneaker",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-022",
+    "slug": "lacoste-l003-neo",
+    "sku": "SS-0035",
+    "brand": "Lacoste",
+    "brandSlug": "lacoste",
+    "name": "L003 Neo",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 5799,
+    "originalPrice": 6299,
+    "discountRate": 8,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 78,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      },
+      {
+        "name": "Yeşil",
+        "hex": "#42634c"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Lacoste L003 Neo"
+      }
+    ],
+    "description": "Sportif çizgileri ve modern tabanıyla L003 Neo, şehir içi kullanım için tasarlanmıştır.",
+    "material": "Tekstil / Süet",
+    "tags": [
+      "lacoste",
+      "sneaker",
+      "erkek",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-023",
+    "slug": "adidas-originals-samba-og",
+    "sku": "SS-0036",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Originals Samba OG Unisex",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4499,
+    "originalPrice": 4999,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 97,
+    "colors": [
+      {
+        "name": "Beyaz/Siyah",
+        "hex": "#efeee9"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#77513a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Originals Samba OG"
+      }
+    ],
+    "description": "Spor mirasını şehir stiline taşıyan Originals Samba OG, ikonik T burun ve kauçuk taban detaylarına sahiptir.",
+    "material": "Deri / Süet",
+    "tags": [
+      "adidas",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-024",
+    "slug": "nike-windrunner-jacket",
+    "sku": "SS-0037",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Windrunner Ceket",
+    "gender": "Erkek",
+    "category": "Mont",
+    "categorySlug": "mont",
+    "price": 4999,
+    "originalPrice": 5499,
+    "discountRate": 9,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 116,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Windrunner Ceket"
+      }
+    ],
+    "description": "Hafif dokuma kumaşı ve ikonik chevron çizgisiyle Windrunner, değişken hava koşullarında kullanıma uygundur.",
+    "material": "%100 Polyester",
+    "tags": [
+      "nike",
+      "mont",
+      "erkek"
+    ]
+  },
+  {
+    "id": "ss-025",
+    "slug": "adidas-originals-trefoil-sweatshirt",
+    "sku": "SS-0038",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Originals Trefoil Sweatshirt",
+    "gender": "Kadın",
+    "category": "Sweatshirt",
+    "categorySlug": "sweatshirt",
+    "price": 2799,
+    "originalPrice": 3199,
+    "discountRate": 13,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 135,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#b8b8b8"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Originals Trefoil Sweatshirt"
+      }
+    ],
+    "description": "Yumuşak pamuk karışımlı kumaşı ve Trefoil logosuyla günlük kombinlere rahatlık katar.",
+    "material": "%100 Pamuk French Terry",
+    "tags": [
+      "adidas",
+      "sweatshirt",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-026",
+    "slug": "nike-club-fleece-jogger",
+    "sku": "SS-0039",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Club Fleece Eşofman Altı",
+    "gender": "Erkek",
+    "category": "Eşofman Altı",
+    "categorySlug": "esofman-alti",
+    "price": 2499,
+    "originalPrice": 2799,
+    "discountRate": 11,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 154,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      },
+      {
+        "size": "XXL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Club Fleece Eşofman Altı"
+      }
+    ],
+    "description": "Rahat kesimi ve yumuşak fleece kumaşıyla günlük kullanım ve dinlenme anları için tasarlanmıştır.",
+    "material": "%80 Pamuk, %20 Polyester",
+    "tags": [
+      "nike",
+      "esofman-alti",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-027",
+    "slug": "vans-core-beanie",
+    "sku": "SS-0040",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Core Beanie Bere",
+    "gender": "Unisex",
+    "category": "Bere",
+    "categorySlug": "bere",
+    "price": 999,
+    "originalPrice": 1199,
+    "discountRate": 17,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 28,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Kırmızı",
+        "hex": "#a82932"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans Core Beanie Bere"
+      }
+    ],
+    "description": "Örme dokusu ve minimal logo detayıyla soğuk günlerde stilini tamamlar.",
+    "material": "%100 Akrilik",
+    "tags": [
+      "vans",
+      "bere",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-028",
+    "slug": "converse-chuck-70-high-top",
+    "sku": "SS-0041",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck 70 Vintage High Top",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3799,
+    "originalPrice": 4199,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 47,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Krem",
+        "hex": "#e8dfcb"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Converse Chuck 70 Vintage"
+      }
+    ],
+    "description": "Kanvas saya, güçlendirilmiş dikişleri ve vintage görünümlü tabanıyla Chuck 70 klasik Converse stilini yansıtır.",
+    "material": "Kanvas",
+    "tags": [
+      "converse",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-030",
+    "slug": "adidas-originals-windbreaker",
+    "sku": "SS-0042",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Adicolor Classics Windbreaker",
+    "gender": "Kadın",
+    "category": "Mont",
+    "categorySlug": "mont",
+    "price": 3999,
+    "originalPrice": 4499,
+    "discountRate": 11,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 66,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Mavi",
+        "hex": "#315b9d"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Adicolor Windbreaker"
+      }
+    ],
+    "description": "Hafif dokuma kumaşı ve ikonik üç bant detayıyla mevsim geçişlerinde kullanıma uygundur.",
+    "material": "Geri Dönüştürülmüş Naylon",
+    "tags": [
+      "adidas",
+      "mont",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-031",
+    "slug": "nike-club-fleece-crew",
+    "sku": "SS-0043",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Club Fleece Crew Sweatshirt",
+    "gender": "Erkek",
+    "category": "Sweatshirt",
+    "categorySlug": "sweatshirt",
+    "price": 2499,
+    "originalPrice": 2799,
+    "discountRate": 11,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 85,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Club Fleece Crew"
+      }
+    ],
+    "description": "Yumuşak fleece kumaşı ve sade tasarımıyla günlük kullanımda sıcaklık ve rahatlık sağlar.",
+    "material": "%80 Pamuk, %20 Polyester",
+    "tags": [
+      "nike",
+      "sweatshirt",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-032",
+    "slug": "adidas-originals-jogger-pants",
+    "sku": "SS-0044",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Essentials 3-Stripes Jogger",
+    "gender": "Kadın",
+    "category": "Eşofman Altı",
+    "categorySlug": "esofman-alti",
+    "price": 2299,
+    "originalPrice": 2599,
+    "discountRate": 12,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 104,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Essentials Jogger"
+      }
+    ],
+    "description": "Rahat kesimi, yumuşak kumaşı ve üç bant detayıyla hareketli günlere eşlik eder.",
+    "material": "Pamuk Karışımlı Fleece",
+    "tags": [
+      "adidas",
+      "esofman-alti",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-041",
+    "slug": "nike-air-max-90-essential",
+    "sku": "SS-0045",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Air Max 90 Essential",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 5499,
+    "originalPrice": 6299,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": true,
+    "rating": 4.6,
+    "reviewCount": 123,
+    "colors": [
+      {
+        "name": "Beyaz/Gri",
+        "hex": "#e5e7eb"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Air Max 90 Essential"
+      }
+    ],
+    "description": "Görünür Max Air yastıklama birimi ve waffle dış tabanıyla zamansız koşu mirası.",
+    "material": "File / Deri",
+    "tags": [
+      "nike",
+      "sneaker",
+      "erkek",
+      "indirimli",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-042",
+    "slug": "nike-air-max-270",
+    "sku": "SS-0046",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Air Max 270",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 5699,
+    "originalPrice": 6499,
+    "discountRate": 12,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 142,
+    "colors": [
+      {
+        "name": "Pembe",
+        "hex": "#e8a4b2"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Air Max 270"
+      }
+    ],
+    "description": "Yüksek topuklu Air birimi ve esnek iç çorap yapısıyla gün boyu hafif yastıklama.",
+    "material": "Dokuma File",
+    "tags": [
+      "nike",
+      "sneaker",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-043",
+    "slug": "nike-blazer-mid-77-vintage",
+    "sku": "SS-0047",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Blazer Mid 77 Vintage",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4299,
+    "originalPrice": 4899,
+    "discountRate": 12,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 16,
+    "colors": [
+      {
+        "name": "Beyaz/Siyah",
+        "hex": "#f5f5f5"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Blazer Mid 77 Vintage"
+      }
+    ],
+    "description": "70’lerin basketbol stilini açık köpüklü dil detayı ve retro orta tabanla yansıtır.",
+    "material": "Deri / Süet",
+    "tags": [
+      "nike",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-044",
+    "slug": "nike-cortez-textile",
+    "sku": "SS-0048",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Cortez Textile",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3799,
+    "originalPrice": 4199,
+    "discountRate": 10,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 35,
+    "colors": [
+      {
+        "name": "Kırmızı/Beyaz",
+        "hex": "#c83d42"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Cortez Textile"
+      }
+    ],
+    "description": "Daha geniş burun bölgesi ve testere dişli tabanıyla güncellenen klasik Cortez silüeti.",
+    "material": "Naylon / Süet",
+    "tags": [
+      "nike",
+      "sneaker",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-045",
+    "slug": "nike-pegasus-41-kosu-ayakkabisi",
+    "sku": "SS-0049",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Pegasus 41 Koşu Ayakkabısı",
+    "gender": "Erkek",
+    "category": "Koşu Ayakkabısı",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 5899,
+    "originalPrice": 6499,
+    "discountRate": 9,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 54,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Mavi",
+        "hex": "#315b9d"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Pegasus 41 Koşu Ayakkabısı"
+      }
+    ],
+    "description": "ReactX köpük ve çift Air Zoom birimiyle tepkili enerji geri dönüşümü sağlayan yol koşu ayakkabısı.",
+    "material": "Özel File Saya",
+    "tags": [
+      "nike",
+      "kosu-ayakkabisi",
+      "erkek",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-046",
+    "slug": "nike-vomero-5",
+    "sku": "SS-0050",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Vomero 5",
+    "gender": "Kadın",
+    "category": "Koşu Ayakkabısı",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 6299,
+    "originalPrice": 6999,
+    "discountRate": 10,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": true,
+    "rating": 4.9,
+    "reviewCount": 73,
+    "colors": [
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      },
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Vomero 5"
+      }
+    ],
+    "description": "Katmanlı tekno-retro tasarımı ve Zoom Air yastıklamasıyla yüksek konfor.",
+    "material": "File / Sentetik Deri",
+    "tags": [
+      "nike",
+      "kosu-ayakkabisi",
+      "kadin",
+      "yeni-sezon",
+      "indirimli",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-047",
+    "slug": "nike-tech-fleece-fermuarli-hoodie",
+    "sku": "SS-0051",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Tech Fleece Fermuarlı Hoodie",
+    "gender": "Erkek",
+    "category": "Sweatshirt",
+    "categorySlug": "sweatshirt",
+    "price": 4699,
+    "originalPrice": 5299,
+    "discountRate": 11,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 92,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Tech Fleece Fermuarlı Hoodie"
+      }
+    ],
+    "description": "Hafif yapısıyla ağırlık yapmadan yüksek ısı yalıtımı sunan ikonik Tech Fleece üst.",
+    "material": "Pamuk / Polyester Fleece",
+    "tags": [
+      "nike",
+      "sweatshirt",
+      "erkek",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-048",
+    "slug": "nike-heritage-eugene-sirt-cantasi",
+    "sku": "SS-0052",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Heritage Eugene Sırt Çantası",
+    "gender": "Unisex",
+    "category": "Çanta",
+    "categorySlug": "canta",
+    "price": 1899,
+    "originalPrice": 2299,
+    "discountRate": 17,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 111,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Haki",
+        "hex": "#73735a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/category-canta.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Nike Heritage Eugene Sırt Çantası"
+      }
+    ],
+    "description": "15 inç dizüstü bilgisayar bölmeli ve su tutmayan kaplamalı günlük sırt çantası.",
+    "material": "%100 Polyester",
+    "tags": [
+      "nike",
+      "canta",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-049",
+    "slug": "nike-victori-one-slide-terlik",
+    "sku": "SS-0053",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Victori One Slide Terlik",
+    "gender": "Erkek",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 1399,
+    "originalPrice": 1599,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 130,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Victori One Slide Terlik"
+      }
+    ],
+    "description": "Yumuşak köpük tabanı ve kıvrımlı üst bandıyla hafif günlük terlik.",
+    "material": "EVA Köpük",
+    "tags": [
+      "nike",
+      "terlik",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-050",
+    "slug": "nike-everyday-cushioned-3-lu-corap",
+    "sku": "SS-0054",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Everyday Cushioned 3’lü Çorap",
+    "gender": "Unisex",
+    "category": "Aksesuar",
+    "categorySlug": "aksesuar",
+    "price": 649,
+    "originalPrice": 749,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 149,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Everyday Cushioned 3’lü Çorap"
+      }
+    ],
+    "description": "Dri-FIT teknolojili, ekstra taban destekli 3’lü uzun spor çorap seti.",
+    "material": "Pamuk / Polyester",
+    "tags": [
+      "nike",
+      "aksesuar",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-051",
+    "slug": "adidas-campus-00s",
+    "sku": "SS-0055",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Campus 00s",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4799,
+    "originalPrice": 5299,
+    "discountRate": 9,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.4,
+    "reviewCount": 23,
+    "colors": [
+      {
+        "name": "Siyah/Beyaz",
+        "hex": "#171717"
+      },
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Campus 00s"
+      }
+    ],
+    "description": "2000’ler kaykay estetiğini kalın bağcıklar ve dolgulu dil yapısıyla yorumlayan Campus 00s.",
+    "material": "Süet / Kauçuk",
+    "tags": [
+      "adidas",
+      "sneaker",
+      "unisex",
+      "yeni-sezon",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-052",
+    "slug": "adidas-handball-spezial",
+    "sku": "SS-0056",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Handball Spezial",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4699,
+    "originalPrice": 4999,
+    "discountRate": 6,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 42,
+    "colors": [
+      {
+        "name": "Açık Mavi",
+        "hex": "#7ba7d7"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#77513a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1518002171953-a080ee817e1f?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Handball Spezial"
+      }
+    ],
+    "description": "1979’da hentbol sahaları için doğan, bugün sokak stilinin gözdesi süet sneaker.",
+    "material": "Yumuşak Süet",
+    "tags": [
+      "adidas",
+      "sneaker",
+      "kadin",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-053",
+    "slug": "adidas-stan-smith-lux",
+    "sku": "SS-0057",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Stan Smith Lux",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4899,
+    "originalPrice": 5499,
+    "discountRate": 11,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 61,
+    "colors": [
+      {
+        "name": "Beyaz/Yeşil",
+        "hex": "#f8f8f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Stan Smith Lux"
+      }
+    ],
+    "description": "Premium deri üst yüzeyi ve minimalist delikli 3 bant detayıyla zamansız tenis ikonu.",
+    "material": "Premium Deri",
+    "tags": [
+      "adidas",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-054",
+    "slug": "adidas-ultraboost-light-kosu",
+    "sku": "SS-0058",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Ultraboost Light Koşu",
+    "gender": "Erkek",
+    "category": "Koşu Ayakkabısı",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 6799,
+    "originalPrice": 7499,
+    "discountRate": 9,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 80,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Ultraboost Light Koşu"
+      }
+    ],
+    "description": "Light BOOST orta tabanı ve Primeknit üst yüzeyiyle her adımda yüksek enerji geri dönüşümü.",
+    "material": "Primeknit / Continental Kauçuk",
+    "tags": [
+      "adidas",
+      "kosu-ayakkabisi",
+      "erkek",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-055",
+    "slug": "adidas-supernova-rise",
+    "sku": "SS-0059",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Supernova Rise",
+    "gender": "Kadın",
+    "category": "Koşu Ayakkabısı",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4999,
+    "originalPrice": 5699,
+    "discountRate": 12,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 99,
+    "colors": [
+      {
+        "name": "Lila",
+        "hex": "#b69ec9"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Supernova Rise"
+      }
+    ],
+    "description": "Dreamstrike+ köpük desteğiyle günlük koşularda dengeli ve yumuşak adım geçişi.",
+    "material": "Sandwich File",
+    "tags": [
+      "adidas",
+      "kosu-ayakkabisi",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-056",
+    "slug": "adidas-adilette-22-terlik",
+    "sku": "SS-0060",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Adilette 22 Terlik",
+    "gender": "Unisex",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 2199,
+    "originalPrice": 2599,
+    "discountRate": 15,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 118,
+    "colors": [
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      },
+      {
+        "name": "Haki",
+        "hex": "#73735a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Adilette 22 Terlik"
+      }
+    ],
+    "description": "Üç boyutlu topografik hatlardan ilham alan fütüristik tek parça EVA terlik.",
+    "material": "Biyo-bazlı EVA",
+    "tags": [
+      "adidas",
+      "terlik",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-057",
+    "slug": "adidas-adicolor-firebird-esofman-alti",
+    "sku": "SS-0061",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Adicolor Firebird Eşofman Altı",
+    "gender": "Erkek",
+    "category": "Eşofman Altı",
+    "categorySlug": "esofman-alti",
+    "price": 2899,
+    "originalPrice": 3299,
+    "discountRate": 12,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 137,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Adicolor Firebird Eşofman Altı"
+      }
+    ],
+    "description": "Parlak triko kumaşı, fermuarlı cepleri ve ikonik üç bant detayıyla klasik spor stil.",
+    "material": "Geri Dönüştürülmüş Triko",
+    "tags": [
+      "adidas",
+      "esofman-alti",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-058",
+    "slug": "adidas-adicolor-classic-sirt-cantasi",
+    "sku": "SS-0062",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Adicolor Classic Sırt Çantası",
+    "gender": "Unisex",
+    "category": "Çanta",
+    "categorySlug": "canta",
+    "price": 1599,
+    "originalPrice": 1899,
+    "discountRate": 16,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 156,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Mavi",
+        "hex": "#315b9d"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/category-canta.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "adidas Adicolor Classic Sırt Çantası"
+      }
+    ],
+    "description": "Geniş ana bölme ve ön Trefoil logolu fermuarlı cep sunan dayanıklı günlük çanta.",
+    "material": "%100 Geri Dönüştürülmüş Polyester",
+    "tags": [
+      "adidas",
+      "canta",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-059",
+    "slug": "adidas-trefoil-fisherman-bere",
+    "sku": "SS-0063",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Trefoil Fisherman Bere",
+    "gender": "Unisex",
+    "category": "Bere",
+    "categorySlug": "bere",
+    "price": 899,
+    "originalPrice": 1099,
+    "discountRate": 18,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 30,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "adidas Trefoil Fisherman Bere"
+      }
+    ],
+    "description": "Kıvrık kenarlı ve işlemeli Trefoil logolu yumuşak kışlık bere.",
+    "material": "%100 Akrilik",
+    "tags": [
+      "adidas",
+      "bere",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-060",
+    "slug": "new-balance-550-vintage-basketbol",
+    "sku": "SS-0064",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "550 Vintage Basketbol",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 5199,
+    "originalPrice": 5799,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": true,
+    "rating": 4.3,
+    "reviewCount": 49,
+    "colors": [
+      {
+        "name": "Beyaz/Yeşil",
+        "hex": "#42634c"
+      },
+      {
+        "name": "Beyaz/Gri",
+        "hex": "#d8dce0"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 550 Vintage Basketbol"
+      }
+    ],
+    "description": "1989 basketbol silüetini alçak bilekli deri üst yüzeyle geri getiren 550.",
+    "material": "Deri / Sentetik",
+    "tags": [
+      "new-balance",
+      "sneaker",
+      "unisex",
+      "indirimli",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-061",
+    "slug": "new-balance-574-core",
+    "sku": "SS-0065",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "574 Core",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4199,
+    "originalPrice": 4699,
+    "discountRate": 11,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 68,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 574 Core"
+      }
+    ],
+    "description": "ENCAP orta taban desteği ve hibrit yol/arazi yapısıyla New Balance’ın en tanınan klasiği.",
+    "material": "Süet / File",
+    "tags": [
+      "new-balance",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-062",
+    "slug": "new-balance-1906r",
+    "sku": "SS-0066",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "1906R",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 6999,
+    "originalPrice": 7499,
+    "discountRate": 7,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 87,
+    "colors": [
+      {
+        "name": "Gümüş/Siyah",
+        "hex": "#c0c5ce"
+      },
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 1906R"
+      }
+    ],
+    "description": "N-ergy şok emici dış taban ve açık file panellerle yüksek teknik estetik.",
+    "material": "File / Sentetik",
+    "tags": [
+      "new-balance",
+      "sneaker",
+      "erkek",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-063",
+    "slug": "new-balance-2002r-protection-pack",
+    "sku": "SS-0067",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "2002R Protection Pack",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 7299,
+    "originalPrice": 7999,
+    "discountRate": 9,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 106,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#8f9396"
+      },
+      {
+        "name": "Krem",
+        "hex": "#dfd7c8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 37,
+        "stock": 3
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 3
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 2002R Protection Pack"
+      }
+    ],
+    "description": "Ham kesim süet katmanları ve ABZORB SBS topuk yastıklamasıyla koleksiyonluk tasarım.",
+    "material": "Ham Süet / File",
+    "tags": [
+      "new-balance",
+      "sneaker",
+      "unisex",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-064",
+    "slug": "new-balance-fresh-foam-x-1080v13",
+    "sku": "SS-0068",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "Fresh Foam X 1080v13",
+    "gender": "Kadın",
+    "category": "Koşu Ayakkabısı",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 6599,
+    "originalPrice": 7299,
+    "discountRate": 10,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 125,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance Fresh Foam X 1080v13"
+      }
+    ],
+    "description": "Ultra yumuşak Fresh Foam X orta tabanıyla uzun mesafe koşularında üst düzey yastıklama.",
+    "material": "Özel Örgü File",
+    "tags": [
+      "new-balance",
+      "kosu-ayakkabisi",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-065",
+    "slug": "new-balance-athletics-heavyweight-hoodie",
+    "sku": "SS-0069",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "Athletics Heavyweight Hoodie",
+    "gender": "Erkek",
+    "category": "Sweatshirt",
+    "categorySlug": "sweatshirt",
+    "price": 3299,
+    "originalPrice": 3799,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 144,
+    "colors": [
+      {
+        "name": "Yeşil",
+        "hex": "#42634c"
+      },
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance Athletics Heavyweight Hoodie"
+      }
+    ],
+    "description": "Kalın gramajlı pamuklu French Terry kumaşı ve sade göğüs nakışıyla sıcak tutar.",
+    "material": "%100 Pamuk",
+    "tags": [
+      "new-balance",
+      "sweatshirt",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-066",
+    "slug": "new-balance-athletics-relaxed-jogger",
+    "sku": "SS-0070",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "Athletics Relaxed Jogger",
+    "gender": "Kadın",
+    "category": "Eşofman Altı",
+    "categorySlug": "esofman-alti",
+    "price": 2799,
+    "originalPrice": 3199,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 18,
+    "colors": [
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance Athletics Relaxed Jogger"
+      }
+    ],
+    "description": "Yüksek belli, elastik paçalı ve yumuşak iç yüzeyli günlük eşofman altı.",
+    "material": "%80 Pamuk, %20 Polyester",
+    "tags": [
+      "new-balance",
+      "esofman-alti",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-067",
+    "slug": "new-balance-all-terrain-dolgulu-mont",
+    "sku": "SS-0071",
+    "brand": "New Balance",
+    "brandSlug": "new-balance",
+    "name": "All Terrain Dolgulu Mont",
+    "gender": "Erkek",
+    "category": "Mont",
+    "categorySlug": "mont",
+    "price": 5999,
+    "originalPrice": 6799,
+    "discountRate": 12,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 37,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Haki",
+        "hex": "#5f634f"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance All Terrain Dolgulu Mont"
+      }
+    ],
+    "description": "Rüzgâr kesen dış katmanı ve sentetik yalıtımıyla kış günlerine hazır dış giyim.",
+    "material": "Su İtici Naylon",
+    "tags": [
+      "new-balance",
+      "mont",
+      "erkek",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-068",
+    "slug": "vans-knu-skool",
+    "sku": "SS-0072",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Knu Skool",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3899,
+    "originalPrice": 4299,
+    "discountRate": 9,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.3,
+    "reviewCount": 56,
+    "colors": [
+      {
+        "name": "Siyah/Beyaz",
+        "hex": "#171717"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans Knu Skool"
+      }
+    ],
+    "description": "90’lar esintili şişkin dil, 3D kalıplı yan şerit ve kalın bağcıklarla modernize edilmiş ikonik model.",
+    "material": "Süet Saya",
+    "tags": [
+      "vans",
+      "sneaker",
+      "unisex",
+      "yeni-sezon",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-069",
+    "slug": "vans-authentic-classic",
+    "sku": "SS-0073",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Authentic Classic",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2799,
+    "originalPrice": 3199,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 75,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Kırmızı",
+        "hex": "#c83d42"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans Authentic Classic"
+      }
+    ],
+    "description": "Metal bağcık delikleri ve imzası hâline gelmiş kauçuk waffle tabanıyla orijinal Vans modeli.",
+    "material": "Kanvas",
+    "tags": [
+      "vans",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-070",
+    "slug": "vans-classic-slip-on-checkerboard",
+    "sku": "SS-0074",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Classic Slip-On Checkerboard",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2999,
+    "originalPrice": 3399,
+    "discountRate": 12,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 94,
+    "colors": [
+      {
+        "name": "Dama",
+        "hex": "#272727"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans Classic Slip-On Checkerboard"
+      }
+    ],
+    "description": "Bağcıksız pratik yapısı ve ikonik dama deseniyle zahmetsiz sokak stili.",
+    "material": "Kanvas",
+    "tags": [
+      "vans",
+      "sneaker",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-071",
+    "slug": "vans-mte-sk8-hi-waterproof-bot",
+    "sku": "SS-0075",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "MTE Sk8-Hi Waterproof Bot",
+    "gender": "Erkek",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 4899,
+    "originalPrice": 5499,
+    "discountRate": 11,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 113,
+    "colors": [
+      {
+        "name": "Kahverengi",
+        "hex": "#77513a"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans MTE Sk8-Hi Waterproof Bot"
+      }
+    ],
+    "description": "HydroGuard su geçirmez membran ve Primaloft yalıtımla kış şartlarına özel Sk8-Hi.",
+    "material": "Su İtici Süet / Kauçuk",
+    "tags": [
+      "vans",
+      "bot",
+      "erkek",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-072",
+    "slug": "vans-old-skool-drop-v-sirt-cantasi",
+    "sku": "SS-0076",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Old Skool Drop V Sırt Çantası",
+    "gender": "Unisex",
+    "category": "Çanta",
+    "categorySlug": "canta",
+    "price": 1699,
+    "originalPrice": 1999,
+    "discountRate": 15,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 132,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Dama",
+        "hex": "#2b2b2b"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/category-canta.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Old Skool Drop V Sırt Çantası"
+      }
+    ],
+    "description": "Klasik kaykay logosu, yan matara cebi ve dolgulu omuz askılarıyla günlük sırt çantası.",
+    "material": "%100 Polyester",
+    "tags": [
+      "vans",
+      "canta",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-073",
+    "slug": "vans-classic-logo-tisort",
+    "sku": "SS-0077",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Classic Logo Tişört",
+    "gender": "Erkek",
+    "category": "Giyim",
+    "categorySlug": "giyim",
+    "price": 1299,
+    "originalPrice": 1499,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 151,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans Classic Logo Tişört"
+      }
+    ],
+    "description": "Göğüs kısmında klasik Vans baskısı bulunan yumuşak pamuklu günlük tişört.",
+    "material": "%100 Pamuk",
+    "tags": [
+      "vans",
+      "giyim",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-074",
+    "slug": "vans-la-costa-slide-on-terlik",
+    "sku": "SS-0078",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "La Costa Slide-On Terlik",
+    "gender": "Erkek",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 1499,
+    "originalPrice": 1799,
+    "discountRate": 17,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 25,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Vans La Costa Slide-On Terlik"
+      }
+    ],
+    "description": "UltraCush Lite waffle tabanıyla hafif ve esnek günlük terlik.",
+    "material": "Sentetik Nubuk / EVA",
+    "tags": [
+      "vans",
+      "terlik",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-075",
+    "slug": "converse-run-star-hike-platform",
+    "sku": "SS-0079",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Run Star Hike Platform",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4499,
+    "originalPrice": 4999,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": true,
+    "rating": 4.4,
+    "reviewCount": 44,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Converse Run Star Hike Platform"
+      }
+    ],
+    "description": "Kalıplı platform ve iki renkli tırtıklı dış tabanıyla klasik Chuck Taylor’a cesur yorum.",
+    "material": "Organik Kanvas",
+    "tags": [
+      "converse",
+      "sneaker",
+      "kadin",
+      "indirimli",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-076",
+    "slug": "converse-chuck-taylor-all-star-lift-platform",
+    "sku": "SS-0080",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck Taylor All Star Lift Platform",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3699,
+    "originalPrice": 4199,
+    "discountRate": 12,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 63,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Converse Chuck Taylor All Star Lift Platform"
+      }
+    ],
+    "description": "Çift katlı yükseltilmiş taban ve EVA yastıklamayla günlük kombinlere yükseklik katar.",
+    "material": "Kanvas",
+    "tags": [
+      "converse",
+      "sneaker",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-077",
+    "slug": "converse-chuck-70-low-ox",
+    "sku": "SS-0081",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck 70 Low Ox",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3599,
+    "originalPrice": 3999,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 82,
+    "colors": [
+      {
+        "name": "Krem",
+        "hex": "#e8dfcb"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Converse Chuck 70 Low Ox"
+      }
+    ],
+    "description": "Parlak krem yan şeritler ve OrthoLite iç taban konforuyla alçak bilekli Chuck 70.",
+    "material": "12 oz Kanvas",
+    "tags": [
+      "converse",
+      "sneaker",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-078",
+    "slug": "converse-chuck-taylor-all-star-lugged-2-0-bot",
+    "sku": "SS-0082",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Chuck Taylor All Star Lugged 2.0 Bot",
+    "gender": "Kadın",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 4599,
+    "originalPrice": 5199,
+    "discountRate": 12,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 101,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#80573c"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Converse Chuck Taylor All Star Lugged 2.0 Bot"
+      }
+    ],
+    "description": "Su geçirmez deri saya, sıcak polar astar ve dişli kauçuk tabanıyla kışlık bot.",
+    "material": "Su Geçirmez Deri",
+    "tags": [
+      "converse",
+      "bot",
+      "kadin",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-079",
+    "slug": "converse-one-star-pro-suet",
+    "sku": "SS-0083",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "One Star Pro Süet",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3899,
+    "originalPrice": 4399,
+    "discountRate": 11,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 120,
+    "colors": [
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Converse One Star Pro Süet"
+      }
+    ],
+    "description": "CX köpük darbe emilimi ve kauçuk destekli süet sayasıyla kaykay odaklı dayanıklılık.",
+    "material": "Kauçuk Destekli Süet",
+    "tags": [
+      "converse",
+      "sneaker",
+      "erkek",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-080",
+    "slug": "converse-go-2-sirt-cantasi",
+    "sku": "SS-0084",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Go 2 Sırt Çantası",
+    "gender": "Unisex",
+    "category": "Çanta",
+    "categorySlug": "canta",
+    "price": 1549,
+    "originalPrice": 1849,
+    "discountRate": 16,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 139,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Kırmızı",
+        "hex": "#c83d42"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/category-canta.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Go 2 Sırt Çantası"
+      }
+    ],
+    "description": "Arka dizüstü bilgisayar kılıfı ve ön düzenleyici cepleriyle hafif sırt çantası.",
+    "material": "600D Polyester",
+    "tags": [
+      "converse",
+      "canta",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-081",
+    "slug": "converse-star-chevron-crew-sweatshirt",
+    "sku": "SS-0085",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Star Chevron Crew Sweatshirt",
+    "gender": "Kadın",
+    "category": "Sweatshirt",
+    "categorySlug": "sweatshirt",
+    "price": 2299,
+    "originalPrice": 2699,
+    "discountRate": 15,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 13,
+    "colors": [
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "XS",
+        "stock": 3
+      },
+      {
+        "size": "S",
+        "stock": 8
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Converse Star Chevron Crew Sweatshirt"
+      }
+    ],
+    "description": "Rahat omuz kesimi ve göğüste işlemeli Star Chevron logosuyla günlük sweatshirt.",
+    "material": "Pamuk Fleece",
+    "tags": [
+      "converse",
+      "sweatshirt",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-082",
+    "slug": "puma-rs-x-efekt-prm",
+    "sku": "SS-0086",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "RS-X Efekt PRM",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4599,
+    "originalPrice": 5299,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 32,
+    "colors": [
+      {
+        "name": "Gri/Siyah",
+        "hex": "#8f9396"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Puma RS-X Efekt PRM"
+      }
+    ],
+    "description": "Fütüristik PU orta taban ve süet katmanlarla hacimli sokak stili sneaker.",
+    "material": "File / Süet / Nubuk",
+    "tags": [
+      "puma",
+      "sneaker",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-083",
+    "slug": "puma-cali-dream-leather",
+    "sku": "SS-0087",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Cali Dream Leather",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3799,
+    "originalPrice": 4299,
+    "discountRate": 12,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 51,
+    "colors": [
+      {
+        "name": "Beyaz/Krem",
+        "hex": "#f5f2eb"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Puma Cali Dream Leather"
+      }
+    ],
+    "description": "Kalın katmanlı tabanı ve yumuşak deri üst yüzeyiyle Kaliforniya esintili modern sneaker.",
+    "material": "Deri",
+    "tags": [
+      "puma",
+      "sneaker",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-084",
+    "slug": "puma-velocity-nitro-3-kosu",
+    "sku": "SS-0088",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Velocity Nitro 3 Koşu",
+    "gender": "Erkek",
+    "category": "Koşu Ayakkabısı",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4899,
+    "originalPrice": 5499,
+    "discountRate": 11,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 70,
+    "colors": [
+      {
+        "name": "Turuncu",
+        "hex": "#d66c3f"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Puma Velocity Nitro 3 Koşu"
+      }
+    ],
+    "description": "NITROFOAM yastıklama ve PUMAGRIP kauçuk tutuşuyla her zeminde dengeli koşu deneyimi.",
+    "material": "Özel File / PUMAGRIP",
+    "tags": [
+      "puma",
+      "kosu-ayakkabisi",
+      "erkek",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-085",
+    "slug": "puma-mayze-classic-platform",
+    "sku": "SS-0089",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Mayze Classic Platform",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3899,
+    "originalPrice": 4499,
+    "discountRate": 13,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 89,
+    "colors": [
+      {
+        "name": "Beyaz/Siyah",
+        "hex": "#f5f5f5"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Puma Mayze Classic Platform"
+      }
+    ],
+    "description": "Güçlü platform tabanı ve kontrast topuk şeridiyle şehir stiline iddialı dokunuş.",
+    "material": "Deri / Süet",
+    "tags": [
+      "puma",
+      "sneaker",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-086",
+    "slug": "puma-classics-relaxed-hoodie",
+    "sku": "SS-0090",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Classics Relaxed Hoodie",
+    "gender": "Erkek",
+    "category": "Sweatshirt",
+    "categorySlug": "sweatshirt",
+    "price": 2499,
+    "originalPrice": 2899,
+    "discountRate": 14,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 108,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Yeşil",
+        "hex": "#42634c"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Puma Classics Relaxed Hoodie"
+      }
+    ],
+    "description": "Kanguru cepli, rahat kalıplı ve sade Puma Archive No.1 logolu hoodie.",
+    "material": "Pamuk / Polyester",
+    "tags": [
+      "puma",
+      "sweatshirt",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-087",
+    "slug": "puma-phase-backpack-sirt-cantasi",
+    "sku": "SS-0091",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Phase Backpack Sırt Çantası",
+    "gender": "Unisex",
+    "category": "Çanta",
+    "categorySlug": "canta",
+    "price": 1199,
+    "originalPrice": 1499,
+    "discountRate": 20,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 127,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Pembe",
+        "hex": "#e8a4b2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/category-canta.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Phase Backpack Sırt Çantası"
+      }
+    ],
+    "description": "Hafif günlük kullanım ve okul için ideal, yan file cepli pratik sırt çantası.",
+    "material": "%100 Polyester",
+    "tags": [
+      "puma",
+      "canta",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-088",
+    "slug": "lacoste-powercourt-2-0-deri",
+    "sku": "SS-0092",
+    "brand": "Lacoste",
+    "brandSlug": "lacoste",
+    "name": "Powercourt 2.0 Deri",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 4899,
+    "originalPrice": 5499,
+    "discountRate": 11,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 146,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      },
+      {
+        "name": "Beyaz/Pembe",
+        "hex": "#f2dfe3"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Lacoste Powercourt 2.0 Deri"
+      }
+    ],
+    "description": "Kort mirasından esinlenen ince silüeti ve yeşil timsah nakışıyla sade şıklık.",
+    "material": "Deri",
+    "tags": [
+      "lacoste",
+      "sneaker",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-089",
+    "slug": "lacoste-t-clip-winter-mid-bot",
+    "sku": "SS-0093",
+    "brand": "Lacoste",
+    "brandSlug": "lacoste",
+    "name": "T-Clip Winter Mid Bot",
+    "gender": "Erkek",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 5999,
+    "originalPrice": 6799,
+    "discountRate": 12,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 20,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#77513a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Lacoste T-Clip Winter Mid Bot"
+      }
+    ],
+    "description": "Yüksek bilekli su itici deri yapısı ve sıcak astarıyla kışlık Lacoste sneaker bot.",
+    "material": "Su İtici Deri / Süet",
+    "tags": [
+      "lacoste",
+      "bot",
+      "erkek",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-090",
+    "slug": "lacoste-l-spin-deluxe",
+    "sku": "SS-0094",
+    "brand": "Lacoste",
+    "brandSlug": "lacoste",
+    "name": "L-Spin Deluxe",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 5499,
+    "originalPrice": 6199,
+    "discountRate": 11,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 39,
+    "colors": [
+      {
+        "name": "Krem/Yeşil",
+        "hex": "#e7dfd2"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 37,
+        "stock": 3
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 3
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Lacoste L-Spin Deluxe"
+      }
+    ],
+    "description": "Vintage koşu estetiğini modern EVA orta tabanla birleştiren hafta sonu sneakerı.",
+    "material": "Naylon / Süet",
+    "tags": [
+      "lacoste",
+      "sneaker",
+      "unisex",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-091",
+    "slug": "lacoste-classic-fit-petit-pique-polo",
+    "sku": "SS-0095",
+    "brand": "Lacoste",
+    "brandSlug": "lacoste",
+    "name": "Classic Fit Petit Pique Polo",
+    "gender": "Erkek",
+    "category": "Giyim",
+    "categorySlug": "giyim",
+    "price": 3799,
+    "originalPrice": 4199,
+    "discountRate": 10,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 58,
+    "colors": [
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "S",
+        "stock": 3
+      },
+      {
+        "size": "M",
+        "stock": 8
+      },
+      {
+        "size": "L",
+        "stock": 8
+      },
+      {
+        "size": "XL",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Lacoste Classic Fit Petit Pique Polo"
+      }
+    ],
+    "description": "Nefes alan petit pique pamuk dokusuyla Lacoste’un ikonik polo tişörtü.",
+    "material": "%100 Pamuk",
+    "tags": [
+      "lacoste",
+      "giyim",
+      "erkek",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-092",
+    "slug": "lacoste-ribbed-wool-blend-bere",
+    "sku": "SS-0096",
+    "brand": "Lacoste",
+    "brandSlug": "lacoste",
+    "name": "Ribbed Wool Blend Bere",
+    "gender": "Unisex",
+    "category": "Bere",
+    "categorySlug": "bere",
+    "price": 1699,
+    "originalPrice": 1999,
+    "discountRate": 15,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 77,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "Tek Beden",
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Lacoste Ribbed Wool Blend Bere"
+      }
+    ],
+    "description": "Yün karışımlı fitilli örme dokusu ve ikonik timsah yamasıyla kış aksesuarı.",
+    "material": "Yün / Pamuk Karışımı",
+    "tags": [
+      "lacoste",
+      "bere",
+      "unisex",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-093",
+    "slug": "ugg-classic-ultra-mini-bot",
+    "sku": "SS-0097",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Classic Ultra Mini Bot",
+    "gender": "Kadın",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 9499,
+    "originalPrice": 9999,
+    "discountRate": 5,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.2,
+    "reviewCount": 96,
+    "colors": [
+      {
+        "name": "Kestane",
+        "hex": "#9b6b43"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-classic-bot-krem.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Classic Ultra Mini Bot"
+      }
+    ],
+    "description": "Alçak bilekli asimetrik üst kesimi ve hafif Treadlite tabanıyla en sevilen UGG botu.",
+    "material": "Çift Yüzlü Koyun Derisi",
+    "tags": [
+      "ugg",
+      "bot",
+      "kadin",
+      "yeni-sezon",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-094",
+    "slug": "ugg-tazz-platform-kadin-terlik",
+    "sku": "SS-0098",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Tazz Platform Kadın Terlik",
+    "gender": "Kadın",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 8999,
+    "originalPrice": 9499,
+    "discountRate": 5,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 115,
+    "colors": [
+      {
+        "name": "Krem",
+        "hex": "#d7c6a9"
+      },
+      {
+        "name": "Kahverengi",
+        "hex": "#80573c"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-tazz-krem.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Tazz Platform Kadın Terlik"
+      }
+    ],
+    "description": "Yükseltilmiş platform tabanı ve UGGbraid işlemeli bilek kenarıyla modern Tazz yorumu.",
+    "material": "Süet / UGGplush",
+    "tags": [
+      "ugg",
+      "terlik",
+      "kadin",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-095",
+    "slug": "ugg-tasman-kadin-suet-terlik",
+    "sku": "SS-0099",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Tasman Kadın Süet Terlik",
+    "gender": "Kadın",
+    "category": "Terlik",
+    "categorySlug": "terlik",
+    "price": 7999,
+    "originalPrice": 8499,
+    "discountRate": 6,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": true,
+    "rating": 4.8,
+    "reviewCount": 134,
+    "colors": [
+      {
+        "name": "Kahverengi",
+        "hex": "#8a5c3c"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-tasman-kahverengi.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Tasman Kadın Süet Terlik"
+      }
+    ],
+    "description": "İç ve dış mekânda kullanılabilen dayanıklı hafif tabanlı ikonik Tasman terlik.",
+    "material": "Süet / Yün Astar",
+    "tags": [
+      "ugg",
+      "terlik",
+      "kadin",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-096",
+    "slug": "ugg-neumel-chukka-erkek-bot",
+    "sku": "SS-0100",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Neumel Chukka Erkek Bot",
+    "gender": "Erkek",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 8799,
+    "originalPrice": 9599,
+    "discountRate": 8,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 153,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Kestane",
+        "hex": "#8a5c3c"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-tasman-siyah.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Neumel Chukka Erkek Bot"
+      }
+    ],
+    "description": "Bağcıklı chukka formu ve sıcak yün astarıyla günlük kış stiline yüksek konfor.",
+    "material": "Süet / UGGplush",
+    "tags": [
+      "ugg",
+      "bot",
+      "erkek"
+    ]
+  },
+  {
+    "id": "ss-097",
+    "slug": "ugg-adirondack-iii-su-gecirmez-bot",
+    "sku": "SS-0101",
+    "brand": "UGG",
+    "brandSlug": "ugg",
+    "name": "Adirondack III Su Geçirmez Bot",
+    "gender": "Kadın",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 11499,
+    "originalPrice": 12499,
+    "discountRate": 8,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 27,
+    "colors": [
+      {
+        "name": "Kahverengi",
+        "hex": "#77513a"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/ugg-lifestyle.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "UGG Adirondack III Su Geçirmez Bot"
+      }
+    ],
+    "description": "Aşırı soğuk hava koşulları için su geçirmez deri ve yüksek tutuşlu Vibram dış taban.",
+    "material": "Su Geçirmez Deri / Vibram",
+    "tags": [
+      "ugg",
+      "bot",
+      "kadin",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-098",
+    "slug": "salomon-xt-6-sportstyle",
+    "sku": "SS-0102",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "name": "XT-6 Sportstyle",
+    "gender": "Unisex",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 8999,
+    "originalPrice": 9499,
+    "discountRate": 5,
+    "isNew": true,
+    "isFeatured": true,
+    "isBestseller": true,
+    "rating": 4.5,
+    "reviewCount": 46,
+    "colors": [
+      {
+        "name": "Siyah/Gümüş",
+        "hex": "#1f1f1f"
+      },
+      {
+        "name": "Krem",
+        "hex": "#e7dfd2"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 37,
+        "stock": 3
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 3
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Salomon XT-6 Sportstyle"
+      }
+    ],
+    "description": "Quicklace hızlı bağcık sistemi ve Agile Chassis iskeletiyle arazi performansını şehre taşır.",
+    "material": "TPU Film / File",
+    "tags": [
+      "salomon",
+      "sneaker",
+      "unisex",
+      "yeni-sezon",
+      "cok-satan"
+    ]
+  },
+  {
+    "id": "ss-099",
+    "slug": "salomon-acs-pro",
+    "sku": "SS-0103",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "name": "ACS Pro",
+    "gender": "Erkek",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 9299,
+    "originalPrice": 9999,
+    "discountRate": 7,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 65,
+    "colors": [
+      {
+        "name": "Gri/Metalik",
+        "hex": "#a9aaa8"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Salomon ACS Pro"
+      }
+    ],
+    "description": "Arşiv trail tasarımını yüksek hava akışı sağlayan kafes yapısıyla modernize eden teknik sneaker.",
+    "material": "Kurim Kafes / File",
+    "tags": [
+      "salomon",
+      "sneaker",
+      "erkek",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-100",
+    "slug": "salomon-speedcross-6-arazi-kosu",
+    "sku": "SS-0104",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "name": "Speedcross 6 Arazi Koşu",
+    "gender": "Erkek",
+    "category": "Koşu Ayakkabısı",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 6999,
+    "originalPrice": 7699,
+    "discountRate": 9,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 84,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      },
+      {
+        "name": "Haki",
+        "hex": "#5f634f"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Salomon Speedcross 6 Arazi Koşu"
+      }
+    ],
+    "description": "Derin Mud Contagrip diş yapısı ve SensiFit sarımıyla zorlu parkurlarda maksimum tutuş.",
+    "material": "Ripstop Kumaş",
+    "tags": [
+      "salomon",
+      "kosu-ayakkabisi",
+      "erkek"
+    ]
+  },
+  {
+    "id": "ss-101",
+    "slug": "salomon-x-ultra-4-mid-gore-tex-bot",
+    "sku": "SS-0105",
+    "brand": "Salomon",
+    "brandSlug": "salomon",
+    "name": "X Ultra 4 Mid Gore-Tex Bot",
+    "gender": "Kadın",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 7899,
+    "originalPrice": 8699,
+    "discountRate": 9,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.2,
+    "reviewCount": 103,
+    "colors": [
+      {
+        "name": "Haki",
+        "hex": "#5f634f"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Salomon X Ultra 4 Mid Gore-Tex Bot"
+      }
+    ],
+    "description": "GORE-TEX su geçirmez membran ve bilek desteğiyle doğa yürüyüşleri ve kış şartları için ideal.",
+    "material": "GORE-TEX / Sentetik",
+    "tags": [
+      "salomon",
+      "bot",
+      "kadin",
+      "yeni-sezon"
+    ]
+  },
+  {
+    "id": "ss-102",
+    "slug": "skechers-uno-stand-on-air",
+    "sku": "SS-0106",
+    "brand": "Skechers",
+    "brandSlug": "skechers",
+    "name": "Uno Stand on Air",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3799,
+    "originalPrice": 4299,
+    "discountRate": 12,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.9,
+    "reviewCount": 122,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Skechers Uno Stand on Air"
+      }
+    ],
+    "description": "Air-Cooled Memory Foam iç taban ve görünür Skech-Air orta tabanla gün boyu yastıklama.",
+    "material": "Delikli Sentetik Deri",
+    "tags": [
+      "skechers",
+      "sneaker",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-103",
+    "slug": "skechers-d-lites-biggest-fan",
+    "sku": "SS-0107",
+    "brand": "Skechers",
+    "brandSlug": "skechers",
+    "name": "D-Lites Biggest Fan",
+    "gender": "Kadın",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3999,
+    "originalPrice": 4499,
+    "discountRate": 11,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.8,
+    "reviewCount": 141,
+    "colors": [
+      {
+        "name": "Siyah/Beyaz",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 36,
+        "stock": 3
+      },
+      {
+        "size": 37,
+        "stock": 8
+      },
+      {
+        "size": 38,
+        "stock": 8
+      },
+      {
+        "size": 39,
+        "stock": 8
+      },
+      {
+        "size": 40,
+        "stock": 8
+      },
+      {
+        "size": 41,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Skechers D-Lites Biggest Fan"
+      }
+    ],
+    "description": "İkonik kalın tabanlı spor silüeti ve darbe emici hafif orta tabanıyla yüksek konfor.",
+    "material": "Deri / File",
+    "tags": [
+      "skechers",
+      "sneaker",
+      "kadin",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-104",
+    "slug": "skechers-arch-fit-2-0-yuruyus",
+    "sku": "SS-0108",
+    "brand": "Skechers",
+    "brandSlug": "skechers",
+    "name": "Arch Fit 2.0 Yürüyüş",
+    "gender": "Erkek",
+    "category": "Koşu Ayakkabısı",
+    "categorySlug": "kosu-ayakkabisi",
+    "price": 4299,
+    "originalPrice": 4799,
+    "discountRate": 10,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.7,
+    "reviewCount": 15,
+    "colors": [
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      },
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 40,
+        "stock": 3
+      },
+      {
+        "size": 41,
+        "stock": 8
+      },
+      {
+        "size": 42,
+        "stock": 8
+      },
+      {
+        "size": 43,
+        "stock": 8
+      },
+      {
+        "size": 44,
+        "stock": 8
+      },
+      {
+        "size": 45,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Skechers Arch Fit 2.0 Yürüyüş"
+      }
+    ],
+    "description": "Podiatrist onaylı ayak kemeri desteği sunan çıkarılabilir Arch Fit iç taban teknolojisi.",
+    "material": "Özel Örgü File",
+    "tags": [
+      "skechers",
+      "kosu-ayakkabisi",
+      "erkek",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-105",
+    "slug": "nike-court-legacy-cocuk-sneaker",
+    "sku": "SS-0109",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Court Legacy Çocuk Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2499,
+    "originalPrice": 2799,
+    "discountRate": 11,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.6,
+    "reviewCount": 34,
+    "colors": [
+      {
+        "name": "Beyaz",
+        "hex": "#f8f8f6"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=960&q=85",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "Nike Court Legacy Çocuk Sneaker"
+      }
+    ],
+    "description": "Kolay giyilen cırt cırtlı bantları ve dayanıklı tabanıyla çocukların günlük hareketine eşlik eder.",
+    "material": "Deri / Kanvas",
+    "tags": [
+      "nike",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-106",
+    "slug": "adidas-essentials-cocuk-kapusonlu-sweatshirt",
+    "sku": "SS-0110",
+    "brand": "adidas",
+    "brandSlug": "adidas",
+    "name": "Essentials Çocuk Kapüşonlu Sweatshirt",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Sweatshirt",
+    "categorySlug": "sweatshirt",
+    "price": 1799,
+    "originalPrice": 2099,
+    "discountRate": 14,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.5,
+    "reviewCount": 53,
+    "colors": [
+      {
+        "name": "Mavi",
+        "hex": "#315b9d"
+      },
+      {
+        "name": "Gri",
+        "hex": "#a9aaa8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "128",
+        "stock": 3
+      },
+      {
+        "size": "140",
+        "stock": 8
+      },
+      {
+        "size": "152",
+        "stock": 8
+      },
+      {
+        "size": "164",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/category-sweatshirt.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "adidas Essentials Çocuk Kapüşonlu Sweatshirt"
+      }
+    ],
+    "description": "Yumuşak pamuk karışımlı hoodie, serin günlerde çocuklara rahat bir katman sunar.",
+    "material": "Pamuk / Polyester Fleece",
+    "tags": [
+      "adidas",
+      "sweatshirt",
+      "cocuk",
+      "erkek-cocuk",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-107",
+    "slug": "nike-club-cocuk-hafif-puffer-mont",
+    "sku": "SS-0111",
+    "brand": "Nike",
+    "brandSlug": "nike",
+    "name": "Club Çocuk Hafif Puffer Mont",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Mont",
+    "categorySlug": "mont",
+    "price": 3299,
+    "originalPrice": 3799,
+    "discountRate": 13,
+    "isNew": true,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 72,
+    "colors": [
+      {
+        "name": "Pembe",
+        "hex": "#d898a3"
+      },
+      {
+        "name": "Siyah",
+        "hex": "#171717"
+      }
+    ],
+    "sizes": [
+      {
+        "size": "128",
+        "stock": 3
+      },
+      {
+        "size": "140",
+        "stock": 8
+      },
+      {
+        "size": "152",
+        "stock": 8
+      },
+      {
+        "size": "164",
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/category-mont.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Nike Club Çocuk Hafif Puffer Mont"
+      }
+    ],
+    "description": "Hafif dolgulu yapısı ve su tutmayan kumaşıyla kış okula gidişler için ideal mont.",
+    "material": "%100 Polyester",
+    "tags": [
+      "nike",
+      "mont",
+      "cocuk",
+      "kiz-cocuk",
+      "yeni-sezon",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "ss-108",
+    "slug": "igor-splash-cocuk-yagmur-botu",
+    "sku": "SS-0112",
+    "brand": "Igor",
+    "brandSlug": "igor",
+    "name": "Splash Çocuk Yağmur Botu",
+    "gender": "Çocuk",
+    "subGender": "Erkek Çocuk",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 1849,
+    "originalPrice": 2199,
+    "discountRate": 16,
+    "isNew": false,
+    "isFeatured": false,
+    "isBestseller": false,
+    "rating": 4.3,
+    "reviewCount": 91,
+    "colors": [
+      {
+        "name": "Lacivert",
+        "hex": "#202e4a"
+      },
+      {
+        "name": "Sarı",
+        "hex": "#e2b93b"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 24,
+        "stock": 3
+      },
+      {
+        "size": 25,
+        "stock": 8
+      },
+      {
+        "size": 26,
+        "stock": 8
+      },
+      {
+        "size": 27,
+        "stock": 8
+      },
+      {
+        "size": 28,
+        "stock": 8
+      },
+      {
+        "size": 29,
+        "stock": 3
+      },
+      {
+        "size": 30,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/category-bot.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Igor Splash Çocuk Yağmur Botu"
+      }
+    ],
+    "description": "Esnek su geçirmez dış yüzey ve kaymaz tabanıyla yağmurlu günlerin neşesi.",
+    "material": "Su Geçirmez PVC",
+    "tags": [
+      "igor",
+      "bot",
+      "cocuk",
+      "erkek-cocuk",
+      "indirimli"
+    ]
+  }
+]
