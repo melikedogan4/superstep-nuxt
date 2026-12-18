@@ -1,0 +1,52 @@
+<script setup>
+import { computed, ref } from 'vue'
+import { X } from 'lucide-vue-next'
+import { products } from '../../data/products.js'
+import FilterAccordion from '../molecules/FilterAccordion.vue'
+
+const props = defineProps({ modelValue: { type: Boolean, default: false }, state: { type: Object, required: true } })
+const emit = defineEmits(['update:modelValue', 'clear', 'change'])
+const brands = computed(() => [...new Set(products.map((product) => product.brand))])
+const categories = computed(() => [...new Set(products.map((product) => product.category))])
+const sizes = computed(() => [...new Set(products.flatMap((product) => product.sizes.map((entry) => entry.size)))].sort((a, b) => String(a).localeCompare(String(b), 'tr', { numeric: true })))
+const colors = computed(() => [...new Map(products.flatMap((product) => product.colors).map((color) => [color.name, color])).values()])
+const mobileOpen = ref(false)
+
+function toggle(key, value) {
+  const selected = props.state[key]
+  emit('change', key, selected.includes(value) ? selected.filter((item) => item !== value) : [...selected, value])
+}
+
+function clear() {
+  emit('clear')
+}
+</script>
+
+<template>
+  <button type="button" class="mb-4 inline-flex min-h-10 items-center gap-2 border border-black px-4 text-xs font-bold uppercase lg:hidden" @click="mobileOpen = true">Filtrele</button>
+    <aside class="hidden w-full shrink-0 lg:block lg:w-60" aria-label="Ürün filtreleri">
+      <div class="mb-3 flex items-center justify-between"><h2 class="text-sm font-black uppercase">Filtreler</h2><button type="button" class="text-xs underline" @click="clear">Filtreleri Temizle</button></div>
+      <FilterAccordion title="Cinsiyet" :initially-open="true"><label v-for="value in ['Kadın', 'Erkek', 'Çocuk', 'Unisex']" :key="value" class="flex items-center gap-2 py-1.5 text-sm"><input type="checkbox" :checked="state.genders.includes(value)" @change="toggle('genders', value)" />{{ value }}</label></FilterAccordion>
+      <FilterAccordion title="Kategori"><label v-for="value in categories" :key="value" class="flex items-center gap-2 py-1.5 text-sm"><input type="checkbox" :checked="state.categories.includes(value)" @change="toggle('categories', value)" />{{ value }}</label></FilterAccordion>
+      <FilterAccordion title="Marka"><label v-for="value in brands" :key="value" class="flex items-center gap-2 py-1.5 text-sm"><input type="checkbox" :checked="state.brands.includes(value)" @change="toggle('brands', value)" />{{ value }}</label></FilterAccordion>
+      <FilterAccordion title="Numara"><div class="grid grid-cols-4 gap-2"><button v-for="value in sizes" :key="value" type="button" class="min-h-9 border text-xs" :class="state.sizes.includes(value) ? 'border-black bg-black text-white' : 'border-neutral-300'" @click="toggle('sizes', value)">{{ value }}</button></div></FilterAccordion>
+      <FilterAccordion title="Renk"><label v-for="value in colors" :key="value.name" class="flex items-center gap-2 py-1.5 text-sm"><input type="checkbox" :checked="state.colors.includes(value.name)" @change="toggle('colors', value.name)" /><span class="size-4 rounded-full border border-neutral-300" :style="{ backgroundColor: value.hex }"></span>{{ value.name }}</label></FilterAccordion>
+      <FilterAccordion title="Fiyat Aralığı"><div class="flex items-center gap-2"><input v-model.number="state.priceRange.min" type="number" min="0" aria-label="En düşük fiyat" class="w-full min-w-0 border border-neutral-300 px-2 py-2 text-sm" /><span>-</span><input v-model.number="state.priceRange.max" type="number" min="0" aria-label="En yüksek fiyat" class="w-full min-w-0 border border-neutral-300 px-2 py-2 text-sm" /></div></FilterAccordion>
+    </aside>
+    <Teleport to="body">
+      <Transition name="drawer"><div v-if="mobileOpen" class="fixed inset-0 z-[80] bg-black/45 lg:hidden" @click.self="mobileOpen = false"><aside class="h-full w-[min(88vw,380px)] overflow-y-auto bg-white p-5" role="dialog" aria-modal="true" aria-label="Ürün filtreleri"><div class="mb-4 flex items-center justify-between"><h2 class="text-sm font-black uppercase">Filtreler</h2><button type="button" class="grid size-10 place-items-center" aria-label="Filtreleri kapat" @click="mobileOpen = false"><X :size="20" /></button></div>
+        <FilterAccordion title="Cinsiyet" :initially-open="true"><label v-for="value in ['Kadın', 'Erkek', 'Çocuk', 'Unisex']" :key="value" class="flex items-center gap-2 py-1.5 text-sm"><input type="checkbox" :checked="state.genders.includes(value)" @change="toggle('genders', value)" />{{ value }}</label></FilterAccordion>
+        <FilterAccordion title="Kategori"><label v-for="value in categories" :key="value" class="flex items-center gap-2 py-1.5 text-sm"><input type="checkbox" :checked="state.categories.includes(value)" @change="toggle('categories', value)" />{{ value }}</label></FilterAccordion>
+        <FilterAccordion title="Marka"><label v-for="value in brands" :key="value" class="flex items-center gap-2 py-1.5 text-sm"><input type="checkbox" :checked="state.brands.includes(value)" @change="toggle('brands', value)" />{{ value }}</label></FilterAccordion>
+        <FilterAccordion title="Numara"><div class="grid grid-cols-5 gap-2"><button v-for="value in sizes" :key="value" type="button" class="min-h-9 border text-xs" :class="state.sizes.includes(value) ? 'border-black bg-black text-white' : 'border-neutral-300'" @click="toggle('sizes', value)">{{ value }}</button></div></FilterAccordion>
+        <FilterAccordion title="Renk"><label v-for="value in colors" :key="value.name" class="flex items-center gap-2 py-1.5 text-sm"><input type="checkbox" :checked="state.colors.includes(value.name)" @change="toggle('colors', value.name)" /><span class="size-4 rounded-full border border-neutral-300" :style="{ backgroundColor: value.hex }"></span>{{ value.name }}</label></FilterAccordion>
+        <FilterAccordion title="Fiyat Aralığı"><div class="flex items-center gap-2"><input v-model.number="state.priceRange.min" type="number" min="0" class="w-full min-w-0 border border-neutral-300 px-2 py-2 text-sm" /><span>-</span><input v-model.number="state.priceRange.max" type="number" min="0" class="w-full min-w-0 border border-neutral-300 px-2 py-2 text-sm" /></div></FilterAccordion>
+        <button type="button" class="mt-5 w-full bg-black py-3 text-xs font-bold uppercase text-white" @click="mobileOpen = false">Ürünleri Göster</button><button type="button" class="mt-3 w-full py-3 text-xs font-bold uppercase underline" @click="clear">Filtreleri Temizle</button>
+      </aside></div></Transition>
+    </Teleport>
+</template>
+
+<style scoped>
+.drawer-enter-active, .drawer-leave-active { transition: opacity 180ms ease; }
+.drawer-enter-from, .drawer-leave-to { opacity: 0; }
+</style>
