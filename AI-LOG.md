@@ -36,3 +36,16 @@ Bu dosya, proje geliştirme sürecinde yapay zeka araçlarıyla yapılan mimari 
 - **İstem / Amaç:** Tüm Pinia store'larını katı TypeScript'e (`.ts`) geçirmek, katalog/mağaza/kupon akışlarını Express REST API'ye (`useCatalogApi`), üyelik ve sipariş işlemlerini Firebase Auth + Firestore yapısına bağlamak.
 - **Üretilen Çıktının Değerlendirilmesi:** `useCatalogApi.ts` composable'ı ile 15 API ucu tiplendi; 7 Pinia store'un tamamı `.ts` olarak yenilendi; layout ve bileşenlerden statik `app/data/` bağımlılıkları kaldırıldı.
 - **Elle Yapılan Doğrulama / Düzeltme:** `npm run dev:all` canlı testinde yakalanan üç hata (eski `/api/products` ve `/api/stores` çağrılarının Express API verisini ezmesi, `[...slug].vue` catch-all rotasında `route.params.slug` dizisi yüzünden ürün detayının açılmaması ve arama menüsünün dış tıklamada kapanmaması) giderilip tarayıcıda yeniden doğrulandı.
+## Kayıt 6 — Çekirdek Altyapı Katmanı (uiStore, Composable'lar, Middleware'ler) ve Eksik Atom/Molecule Bileşenleri
+- **Tarih:** 2026-12-19
+- **Kullanılan Araç:** GitHub Copilot Agent + Gemini
+- **İstem / Amaç:** Gereksinim listesindeki sayısal sınırları ve mimari katmanları tamamlamak için `uiStore.ts`, 5 composable (`useToast`, `useDebounce`, `useFormatters`, `useFormValidation`, `useSeo`), 3 route middleware (`auth`, `guest`, `cart-not-empty`), 8 yeni Atom ve 5 yeni Molecule bileşeni oluşturmak.
+- **Üretilen Çıktının Değerlendirilmesi:** Tüm yeni dosyalar strict TypeScript ve sıfır `any` kuralına uygun üretildi; Atomic Design bağımlılık yönü korundu. Toplam 16 Atom ve 13 Molecule sayısına ulaşıldı.
+- **Elle Yapılan Doğrulama / Düzeltme:** `vue-tsc --noEmit` ve VS Code Problems paneli kontrol edilip yeni `app/types/ui.ts` ve güncellenen tip export'ları ayrı commit'ler halinde doğrulandı.
+
+## Kayıt 7 — Atomic Design Katman Ayrımı ve Tüm Mevcut Bileşenlerin Strict TypeScript Dönüşümü
+- **Tarih:** 2026-12-19
+- **Kullanılan Araç:** GitHub Copilot Agent + Gemini
+- **İstem / Amaç:** `SearchBar.vue` molecule bileşenindeki doğrudan Pinia store bağımlılığını kaldırıp prop/emit yapısına geçirmek ve projede JavaScript olarak kalan 26 `.vue` dosyasının tamamını `<script setup lang="ts">` yapısına taşımak.
+- **Üretilen Çıktının Değerlendirilmesi:** `SearchBar.vue` saf molecule haline getirildi (`products` prop'u `AppHeader` organism'inden aktarılıyor); 8 Atom, 7 Molecule, 7 Organism ve 4 sayfa dosyası tiplendi.
+- **Elle Yapılan Doğrulama / Düzeltme:** `vue-tsc --noEmit`, `any` taraması ve `git diff --check` çalıştırılarak tip güvenliği doğrulandı; değişiklikler katman bazlı küçük commit'lere bölündü.
