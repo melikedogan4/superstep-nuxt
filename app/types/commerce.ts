@@ -1,3 +1,5 @@
+import type { ProductImage } from './catalog'
+
 export interface CartItem {
   key: string
   productId: string
@@ -9,6 +11,22 @@ export interface CartItem {
   size: string | number
   price: number
   originalPrice: number
+  quantity: number
+  maxStock: number
+}
+
+export interface CartItemRowData {
+  key: string
+  productId: string
+  slug: string
+  brand: string
+  name: string
+  price: number
+  originalPrice: number
+  image?: ProductImage | string
+  color?: string
+  app15Eligible: boolean
+  size: string | number
   quantity: number
   maxStock: number
 }
