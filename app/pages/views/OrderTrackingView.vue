@@ -1,33 +1,38 @@
-<script setup>
+<script setup lang="ts">
 import { computed, ref } from 'vue'
-import { useAuthStore } from '../../stores/authStore'
+import { useAuthStore, type StoreOrder, type StoreOrderItem } from '../../stores/authStore'
 import BaseInput from '../../components/atoms/BaseInput.vue'
 import BaseButton from '../../components/atoms/BaseButton.vue'
 import { Check, Package, Truck } from 'lucide-vue-next'
 
+type TrackingOrder = Omit<StoreOrder, 'items'> & {
+  items: Array<StoreOrderItem | string>
+  delivery?: string
+}
+
 const auth = useAuthStore()
-const orderNumber = ref('')
-const email = ref('')
-const order = ref(null)
-const searched = ref(false)
-const stages = ['Sipariş Alındı', 'Hazırlanıyor', 'Kargoya Verildi', 'Teslim Edildi']
-const examples = computed(() => auth.orders.slice(0, 3))
+const orderNumber = ref<string>('')
+const email = ref<string>('')
+const order = ref<TrackingOrder | null>(null)
+const searched = ref<boolean>(false)
+const stages: string[] = ['Sipariş Alındı', 'Hazırlanıyor', 'Kargoya Verildi', 'Teslim Edildi']
+const examples = computed<StoreOrder[]>((): StoreOrder[] => auth.orders.slice(0, 3))
 const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 })
 
-function searchOrder() {
+function searchOrder(): void {
   searched.value = true
   const normalizedNumber = orderNumber.value.trim().toLocaleUpperCase('tr-TR')
   const normalizedEmail = email.value.trim().toLocaleLowerCase('tr-TR')
-  order.value = auth.orders.find((entry) => entry.id.toLocaleUpperCase('tr-TR') === normalizedNumber && entry.email?.toLocaleLowerCase('tr-TR') === normalizedEmail) || null
+  order.value = auth.orders.find((entry: StoreOrder): boolean => entry.id.toLocaleUpperCase('tr-TR') === normalizedNumber && entry.email?.toLocaleLowerCase('tr-TR') === normalizedEmail) || null
 }
 
-function useExample(entry) {
+function useExample(entry: StoreOrder): void {
   orderNumber.value = entry.id
   email.value = entry.email || auth.user?.email || 'demo@superstep.com.tr'
   searchOrder()
 }
 
-function stageIndex(entry) {
+function stageIndex(entry: StoreOrder): number {
   if (Number.isInteger(entry.stage)) return entry.stage
   const status = entry.status?.toLocaleLowerCase('tr-TR') || ''
   if (status.includes('teslim')) return 3

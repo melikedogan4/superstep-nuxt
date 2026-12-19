@@ -1,20 +1,33 @@
-<script setup>
+<script setup lang="ts">
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
 import FilterAccordion from '../../components/molecules/FilterAccordion.vue'
 import BaseButton from '../../components/atoms/BaseButton.vue'
 import { BadgePercent, Headphones, MapPin, RotateCcw, ShieldCheck } from 'lucide-vue-next'
 
+type HelpPath = '/yardim' | '/iade-iptal' | '/kampanyalar' | '/hakkimizda' | '/supermember'
+type HelpSectionName = 'faq' | 'returns' | 'campaigns' | 'about' | 'member'
+
+interface HelpSection {
+  title: string
+  section: HelpSectionName
+}
+
+interface HelpFaq {
+  title: string
+  answer: string
+}
+
 const route = useRoute()
-const sections = {
+const sections: Record<HelpPath, HelpSection> = {
   '/yardim': { title: 'Yardım & Destek', section: 'faq' },
   '/iade-iptal': { title: 'İade & İptal', section: 'returns' },
   '/kampanyalar': { title: 'Kampanyalar', section: 'campaigns' },
   '/hakkimizda': { title: 'Hakkımızda', section: 'about' },
   '/supermember': { title: 'SuperMember', section: 'member' },
 }
-const current = computed(() => sections[route.path] || sections['/yardim'])
-const faqs = [
+const current = computed<HelpSection>((): HelpSection => sections[route.path as HelpPath] || sections['/yardim'])
+const faqs: HelpFaq[] = [
   { title: 'Siparişim ne zaman kargoya verilir?', answer: 'Siparişin 2-5 iş günü içerisinde kargoya verilir. Sipariş numaranla Sipariş Takip sayfasından durumunu kontrol edebilirsin.' },
   { title: 'Ürünümü nasıl iade edebilirim?', answer: 'Teslimat tarihinden itibaren 30 gün içinde kullanılmamış ve yeniden satılabilir durumdaki ürünün için hesabından veya müşteri hizmetlerinden iade talebi oluşturabilirsin.' },
   { title: 'Siparişimi nasıl iptal edebilirim?', answer: 'Sipariş henüz kargoya verilmediyse sipariş numaranla müşteri hizmetlerine ulaşarak iptal talebini ilet. Kargoya verilen siparişlerde teslimat sonrası iade adımlarını izleyebilirsin.' },
