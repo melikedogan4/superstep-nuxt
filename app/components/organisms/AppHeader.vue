@@ -13,13 +13,10 @@ interface HeaderLink {
   sale?: boolean
 }
 
-const { cartCount, favoriteCount } = withDefaults(defineProps<{
+const { cartCount = 0, favoriteCount = 0 } = defineProps<{
   cartCount?: number
   favoriteCount?: number
-}>(), {
-  cartCount: 0,
-  favoriteCount: 0,
-})
+}>()
 const emit = defineEmits<{
   'open-cart': []
 }>()

@@ -24,6 +24,7 @@ export default defineNuxtConfig({
     '/': { ssr: true },
     '/urun/**': { ssr: true },
     '/kategori/**': { ssr: true },
+    '/marka/**': { ssr: true },
     '/kadin': { ssr: true },
     '/erkek': { ssr: true },
     '/cocuk': { ssr: true },
@@ -34,7 +35,12 @@ export default defineNuxtConfig({
     '/iade-iptal': { prerender: true },
     '/kampanyalar': { prerender: true },
     '/hakkimizda': { prerender: true },
-    '/supermember': { prerender: true }
+    '/supermember': { prerender: true },
+    '/sepet': { ssr: false },
+    '/odeme': { ssr: false },
+    '/siparis-onayi': { ssr: false },
+    '/hesabim/**': { ssr: false },
+    '/favoriler': { ssr: false }
   },
   hooks: {
     'pages:extend'(pages) {
