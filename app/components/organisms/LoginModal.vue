@@ -92,7 +92,7 @@ onUnmounted((): void => {
           <RouterLink to="/sifre-sifirla" class="justify-self-end text-xs font-semibold underline underline-offset-4" @click="closeModal">Şifremi unuttum</RouterLink>
           <BaseButton class="w-full" type="submit" :disabled="submitting">{{ submitting ? 'Giriş yapılıyor...' : 'Giriş Yap' }}</BaseButton>
         </form>
-        <p class="mt-6 border-t border-neutral-200 pt-5 text-center text-sm text-neutral-600">Henüz hesabın yok mu? <RouterLink to="/uye-ol" class="font-bold text-black underline underline-offset-4" @click="closeModal">Üye Ol</RouterLink></p>
+        <p class="mt-6 border-t border-neutral-200 pt-5 text-center text-sm text-neutral-600">Henüz hesabın yok mu? <RouterLink to="/kayit" class="font-bold text-black underline underline-offset-4" @click="closeModal">Üye Ol</RouterLink></p>
       </section>
     </div>
   </Teleport>

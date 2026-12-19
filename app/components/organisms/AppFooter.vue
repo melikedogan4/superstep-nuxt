@@ -12,11 +12,11 @@ interface FooterGroup {
 }
 
 const groups: FooterGroup[] = [
-  { title: 'Müşteri İlişkileri', links: [{ label: 'İletişim', to: '/yardim' }, { label: 'Sipariş Takip', to: '/siparis-takip' }, { label: 'İade & Değişim', to: '/iade-iptal' }, { label: 'Sıkça Sorulan Sorular', to: '/yardim' }] },
-  { title: 'Kurumsal', links: [{ label: 'Hakkımızda', to: '/hakkimizda' }, { label: 'Mağazalarımız', to: '/magazalar' }, { label: 'Kariyer', to: '/hakkimizda' }, { label: 'Gizlilik ve Güvenlik', to: '/yardim' }] },
-  { title: 'Grup Markaları', links: [{ label: 'SuperStep', to: '/' }, { label: 'SuperKids', to: '/cocuk' }, { label: 'House of SuperStep', to: '/giyim' }, { label: 'Heartbeat', to: '/supermember' }] },
-  { title: 'Kategoriler', links: [{ label: 'Kadın', to: '/kadin' }, { label: 'Erkek', to: '/erkek' }, { label: 'Çocuk', to: '/cocuk' }, { label: 'Giyim', to: '/giyim' }, { label: 'İndirim', to: '/indirim' }] },
-  { title: 'Koleksiyonlar', links: [{ label: 'adidas Originals', to: '/markalar?brand=adidas' }, { label: 'Puma Speedcat', to: '/markalar?brand=Puma' }, { label: 'Nike P6000', to: '/markalar?brand=Nike' }, { label: 'New Balance 9060', to: '/markalar?brand=New%20Balance' }, { label: 'Lacoste L003', to: '/markalar?brand=Lacoste' }, { label: 'Chuck 70', to: '/arama?q=Chuck%2070' }] },
+  { title: 'Müşteri İlişkileri', links: [{ label: 'İletişim', to: '/iletisim' }, { label: 'Sipariş Takip', to: '/siparis-takip' }, { label: 'İade & Değişim', to: '/iade-kosullari' }, { label: 'Sıkça Sorulan Sorular', to: '/sss' }] },
+  { title: 'Kurumsal', links: [{ label: 'Hakkımızda', to: '/hakkimizda' }, { label: 'Mağazalarımız', to: '/magazalar' }, { label: 'Kariyer', to: '/hakkimizda' }, { label: 'Gizlilik ve Güvenlik', to: '/gizlilik-politikasi' }] },
+  { title: 'Grup Markaları', links: [{ label: 'SuperStep', to: '/' }, { label: 'SuperKids', to: '/superkids' }, { label: 'House of SuperStep', to: '/arama?q=giyim' }, { label: 'Heartbeat', to: '/arama?q=koşu' }] },
+  { title: 'Kategoriler', links: [{ label: 'Kadın', to: '/kategori/kadin' }, { label: 'Erkek', to: '/kategori/erkek' }, { label: 'Çocuk', to: '/superkids' }, { label: 'Giyim', to: '/arama?q=giyim' }, { label: 'İndirim', to: '/kampanyalar' }] },
+  { title: 'Koleksiyonlar', links: [{ label: 'adidas Originals', to: '/marka/adidas' }, { label: 'Puma Speedcat', to: '/marka/puma' }, { label: 'Nike P6000', to: '/marka/nike' }, { label: 'New Balance 9060', to: '/marka/new-balance' }, { label: 'Lacoste L003', to: '/marka/lacoste' }, { label: 'Chuck 70', to: '/arama?q=Chuck%2070' }] },
 ]
 </script>
 
