@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, onMounted, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import { Heart, Menu, Search, ShoppingBag, UserRound, X } from 'lucide-vue-next'
 import SearchBar from '../molecules/SearchBar.vue'
@@ -39,6 +39,10 @@ const links = computed<HeaderLink[]>((): HeaderLink[] => channel.value === 'kids
 ])
 const logoTo = computed<string>((): string => channel.value === 'kids' ? '/superkids' : channel.value === 'house' ? '/house-of-superstep' : channel.value === 'heartbeat' ? '/heartbeat' : '/')
 const logoLabel = computed<string>((): string => channel.value === 'kids' ? 'Super KIDS' : channel.value === 'house' ? 'HOUSE OF SUPERSTEP' : channel.value === 'heartbeat' ? 'HEARTBEAT' : 'SuperStep')
+
+onMounted((): void => {
+  if (productStore.products.length === 0) void productStore.loadProducts()
+})
 </script>
 
 <template>
