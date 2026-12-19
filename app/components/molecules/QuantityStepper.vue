@@ -1,15 +1,27 @@
-<script setup>
+<script setup lang="ts">
 import { Minus, Plus } from 'lucide-vue-next'
 
-const props = defineProps({
-  modelValue: { type: Number, default: 1 },
-  min: { type: Number, default: 1 },
-  max: { type: Number, default: 99 },
+const props = withDefaults(defineProps<{
+  modelValue?: number
+  min?: number
+  max?: number
+}>(), {
+  modelValue: 1,
+  min: 1,
+  max: 99,
 })
 
-const emit = defineEmits(['update:modelValue'])
-const decrease = () => emit('update:modelValue', Math.max(props.min, props.modelValue - 1))
-const increase = () => emit('update:modelValue', Math.min(props.max, props.modelValue + 1))
+const emit = defineEmits<{
+  'update:modelValue': [value: number]
+}>()
+
+function decrease(): void {
+  emit('update:modelValue', Math.max(props.min, props.modelValue - 1))
+}
+
+function increase(): void {
+  emit('update:modelValue', Math.min(props.max, props.modelValue + 1))
+}
 </script>
 
 <template>

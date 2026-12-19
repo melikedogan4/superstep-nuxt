@@ -1,8 +1,11 @@
-<script setup>
+<script setup lang="ts">
 import { ChevronRight } from 'lucide-vue-next'
+import type { BreadcrumbItem } from '~/types'
 
-defineProps({
-  items: { type: Array, default: () => [] },
+withDefaults(defineProps<{
+  items?: BreadcrumbItem[]
+}>(), {
+  items: () => [],
 })
 </script>
 

@@ -1,12 +1,20 @@
-<script setup>
+<script setup lang="ts">
 import { Heart, Plus } from 'lucide-vue-next'
 import { RouterLink } from 'vue-router'
+import type { Product } from '~/types'
 
-const props = defineProps({
-  product: { type: Object, required: true },
-  favorite: { type: Boolean, default: false },
+withDefaults(defineProps<{
+  product: Product
+  favorite?: boolean
+}>(), {
+  favorite: false,
 })
-const emit = defineEmits(['toggle-favorite', 'add-to-cart'])
+
+const emit = defineEmits<{
+  'toggle-favorite': [product: Product]
+  'add-to-cart': [product: Product]
+}>()
+
 const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 })
 </script>
 

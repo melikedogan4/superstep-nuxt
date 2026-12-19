@@ -1,12 +1,18 @@
-<script setup>
+<script setup lang="ts">
+import type { ProductSize } from '~/types'
 import SizeChip from '../atoms/SizeChip.vue'
 
-defineProps({
-  modelValue: { type: [String, Number], default: null },
-  sizes: { type: Array, default: () => [] },
+withDefaults(defineProps<{
+  modelValue?: ProductSize['size'] | null
+  sizes?: ProductSize[]
+}>(), {
+  modelValue: null,
+  sizes: () => [],
 })
 
-const emit = defineEmits(['update:modelValue'])
+const emit = defineEmits<{
+  'update:modelValue': [size: ProductSize['size']]
+}>()
 </script>
 
 <template>

@@ -1,12 +1,14 @@
-<script setup>
+<script setup lang="ts">
 import { ref } from 'vue'
 import { ChevronDown } from 'lucide-vue-next'
 
-const props = defineProps({
-  title: { type: String, required: true },
-  initiallyOpen: { type: Boolean, default: false },
+const props = withDefaults(defineProps<{
+  title: string
+  initiallyOpen?: boolean
+}>(), {
+  initiallyOpen: false,
 })
-const isOpen = ref(props.initiallyOpen)
+const isOpen = ref<boolean>(props.initiallyOpen)
 </script>
 
 <template>
