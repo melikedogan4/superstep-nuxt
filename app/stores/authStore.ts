@@ -535,6 +535,26 @@ export const useAuthStore = defineStore('auth', () => {
     return entry
   }
 
+  async function updateAddress(addressId: string, input: AddressInput): Promise<StoreAddress> {
+    const existing = addresses.value.find((address) => address.id === addressId)
+    if (!existing) return addAddress(input)
+
+    const entry = normalizeAddress({ ...existing, ...input, id: addressId }, addressId)
+    addresses.value = addresses.value.map((address) => address.id === addressId ? entry : address)
+
+    if (firestore && user.value && !user.value.isDemo) {
+      try {
+        await setDoc(doc(firestore, 'users', user.value.uid, 'addresses', addressId), {
+          ...entry,
+          updatedAt: serverTimestamp(),
+        }, { merge: true })
+      } catch (cause) {
+        console.warn('[authStore] Adres Firestore üzerinde güncellenemedi:', cause)
+      }
+    }
+    return entry
+  }
+
   async function removeAddress(addressId: string): Promise<void> {
     addresses.value = addresses.value.filter((address) => address.id !== addressId)
 
@@ -602,6 +622,7 @@ export const useAuthStore = defineStore('auth', () => {
     logout,
     updateProfile,
     addAddress,
+    updateAddress,
     removeAddress,
     addOrder,
   }
