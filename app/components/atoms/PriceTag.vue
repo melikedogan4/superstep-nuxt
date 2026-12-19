@@ -1,12 +1,15 @@
-<script setup>
-defineProps({
-  price: { type: Number, required: true },
-  originalPrice: { type: Number, default: 0 },
-  discountRate: { type: Number, default: 0 },
+<script setup lang="ts">
+withDefaults(defineProps<{
+  price: number
+  originalPrice?: number
+  discountRate?: number
+}>(), {
+  originalPrice: 0,
+  discountRate: 0,
 })
 
 const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 })
-const formatPrice = (value) => currency.format(value)
+const formatPrice = (value: number): string => currency.format(value)
 </script>
 
 <template>

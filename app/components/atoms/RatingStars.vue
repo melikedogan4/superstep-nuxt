@@ -1,12 +1,14 @@
-<script setup>
+<script setup lang="ts">
 import { computed } from 'vue'
 
-defineProps({
-  rating: { type: Number, required: true, validator: (value) => value >= 0 && value <= 5 },
-  count: { type: Number, default: 0 },
+withDefaults(defineProps<{
+  rating: number
+  count?: number
+}>(), {
+  count: 0,
 })
 
-const stars = computed(() => [1, 2, 3, 4, 5])
+const stars = computed<number[]>(() => [1, 2, 3, 4, 5])
 </script>
 
 <template>

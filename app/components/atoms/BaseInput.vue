@@ -1,14 +1,28 @@
-<script setup>
-defineProps({
-  modelValue: { type: [String, Number], default: '' },
-  label: { type: String, default: '' },
-  placeholder: { type: String, default: '' },
-  error: { type: String, default: '' },
-  type: { type: String, default: 'text' },
-  id: { type: String, default: undefined },
+<script setup lang="ts">
+const props = withDefaults(defineProps<{
+  modelValue?: string | number
+  label?: string
+  placeholder?: string
+  error?: string
+  type?: string
+  id?: string
+}>(), {
+  modelValue: '',
+  label: '',
+  placeholder: '',
+  error: '',
+  type: 'text',
 })
 
-defineEmits(['update:modelValue'])
+const emit = defineEmits<{
+  'update:modelValue': [value: string | number]
+}>()
+
+function updateValue(event: Event): void {
+  const target = event.currentTarget
+  if (!(target instanceof HTMLInputElement)) return
+  emit('update:modelValue', props.type === 'number' ? Number(target.value) : target.value)
+}
 </script>
 
 <template>
@@ -23,7 +37,7 @@ defineEmits(['update:modelValue'])
       :aria-describedby="error ? `${id || 'input'}-error` : undefined"
       class="h-12 w-full border bg-white px-3 text-sm text-black outline-none transition focus:border-black placeholder:text-neutral-400"
       :class="error ? 'border-rose-600' : 'border-neutral-300'"
-      @input="$emit('update:modelValue', type === 'number' ? Number($event.target.value) : $event.target.value)"
+      @input="updateValue"
     />
     <span v-if="error" :id="`${id || 'input'}-error`" class="text-xs font-medium text-rose-600">{{ error }}</span>
   </label>
