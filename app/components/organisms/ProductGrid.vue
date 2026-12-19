@@ -1,14 +1,24 @@
-<script setup>
+<script setup lang="ts">
+import type { Product } from '~/types'
 import EmptyState from '../atoms/EmptyState.vue'
 import ProductCard from '../molecules/ProductCard.vue'
 
-defineProps({
-  title: { type: String, default: '' },
-  products: { type: Array, default: () => [] },
-  viewAllTo: { type: String, default: '' },
-  favoriteIds: { type: Array, default: () => [] },
+withDefaults(defineProps<{
+  title?: string
+  products?: Product[]
+  viewAllTo?: string
+  favoriteIds?: string[]
+}>(), {
+  title: '',
+  products: () => [],
+  viewAllTo: '',
+  favoriteIds: () => [],
 })
-const emit = defineEmits(['add-to-cart', 'toggle-favorite'])
+
+const emit = defineEmits<{
+  'add-to-cart': [product: Product]
+  'toggle-favorite': [product: Product]
+}>()
 </script>
 
 <template>

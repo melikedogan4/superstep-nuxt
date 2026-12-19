@@ -1,6 +1,17 @@
-<script setup>
+<script setup lang="ts">
 import { Smartphone } from 'lucide-vue-next'
-const groups = [
+
+interface FooterLink {
+  label: string
+  to: string
+}
+
+interface FooterGroup {
+  title: string
+  links: FooterLink[]
+}
+
+const groups: FooterGroup[] = [
   { title: 'Müşteri İlişkileri', links: [{ label: 'İletişim', to: '/yardim' }, { label: 'Sipariş Takip', to: '/siparis-takip' }, { label: 'İade & Değişim', to: '/iade-iptal' }, { label: 'Sıkça Sorulan Sorular', to: '/yardim' }] },
   { title: 'Kurumsal', links: [{ label: 'Hakkımızda', to: '/hakkimizda' }, { label: 'Mağazalarımız', to: '/magazalar' }, { label: 'Kariyer', to: '/hakkimizda' }, { label: 'Gizlilik ve Güvenlik', to: '/yardim' }] },
   { title: 'Grup Markaları', links: [{ label: 'SuperStep', to: '/' }, { label: 'SuperKids', to: '/cocuk' }, { label: 'House of SuperStep', to: '/giyim' }, { label: 'Heartbeat', to: '/supermember' }] },

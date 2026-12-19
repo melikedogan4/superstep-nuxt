@@ -5,6 +5,14 @@ import { Heart, Menu, Search, ShoppingBag, UserRound, X } from 'lucide-vue-next'
 import SearchBar from '../molecules/SearchBar.vue'
 import { useProductStore } from '../../stores/productsStore'
 
+type HeaderChannel = 'kids' | 'house' | 'heartbeat' | 'superstep'
+
+interface HeaderLink {
+  label: string
+  to: string
+  sale?: boolean
+}
+
 const { cartCount, favoriteCount } = withDefaults(defineProps<{
   cartCount?: number
   favoriteCount?: number
@@ -17,10 +25,10 @@ const emit = defineEmits<{
 }>()
 const route = useRoute()
 const productStore = useProductStore()
-const menuOpen = ref(false)
-const searchOpen = ref(false)
-const channel = computed(() => route.path.startsWith('/superkids') ? 'kids' : route.path.startsWith('/house-of-superstep') ? 'house' : route.path.startsWith('/heartbeat') ? 'heartbeat' : 'superstep')
-const links = computed(() => channel.value === 'kids' ? [
+const menuOpen = ref<boolean>(false)
+const searchOpen = ref<boolean>(false)
+const channel = computed<HeaderChannel>((): HeaderChannel => route.path.startsWith('/superkids') ? 'kids' : route.path.startsWith('/house-of-superstep') ? 'house' : route.path.startsWith('/heartbeat') ? 'heartbeat' : 'superstep')
+const links = computed<HeaderLink[]>((): HeaderLink[] => channel.value === 'kids' ? [
   { label: 'KIZ ÇOCUK', to: '/superkids/kiz-cocuk' }, { label: 'ERKEK ÇOCUK', to: '/superkids/erkek-cocuk' }, { label: 'AKSESUAR', to: '/superkids/aksesuar' }, { label: 'MARKALAR', to: '/superkids/markalar' }, { label: 'İNDİRİM', to: '/superkids/indirim', sale: true },
 ] : channel.value === 'house' ? [
   { label: 'SNEAKER', to: '/house-of-superstep?category=sneaker' }, { label: 'GİYİM', to: '/house-of-superstep?category=giyim' }, { label: 'YENİ GELENLER', to: '/house-of-superstep?new=true' }, { label: 'KOLEKSİYON', to: '/house-of-superstep' },
@@ -29,8 +37,8 @@ const links = computed(() => channel.value === 'kids' ? [
 ] : [
   { label: 'Kadın', to: '/kadin' }, { label: 'Erkek', to: '/erkek' }, { label: 'Çocuk', to: '/cocuk' }, { label: 'Giyim', to: '/giyim' }, { label: 'Markalar', to: '/markalar' }, { label: 'İndirim', to: '/indirim' }, { label: 'Trend Modeller', to: '/trend-modeller' },
 ])
-const logoTo = computed(() => channel.value === 'kids' ? '/superkids' : channel.value === 'house' ? '/house-of-superstep' : channel.value === 'heartbeat' ? '/heartbeat' : '/')
-const logoLabel = computed(() => channel.value === 'kids' ? 'Super KIDS' : channel.value === 'house' ? 'HOUSE OF SUPERSTEP' : channel.value === 'heartbeat' ? 'HEARTBEAT' : 'SuperStep')
+const logoTo = computed<string>((): string => channel.value === 'kids' ? '/superkids' : channel.value === 'house' ? '/house-of-superstep' : channel.value === 'heartbeat' ? '/heartbeat' : '/')
+const logoLabel = computed<string>((): string => channel.value === 'kids' ? 'Super KIDS' : channel.value === 'house' ? 'HOUSE OF SUPERSTEP' : channel.value === 'heartbeat' ? 'HEARTBEAT' : 'SuperStep')
 </script>
 
 <template>
