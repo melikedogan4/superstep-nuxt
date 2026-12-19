@@ -1,15 +1,24 @@
-<script setup>
+<script setup lang="ts">
 import { computed, ref } from 'vue'
 import { useRoute } from 'vue-router'
 import { Heart, Menu, Search, ShoppingBag, UserRound, X } from 'lucide-vue-next'
 import SearchBar from '../molecules/SearchBar.vue'
+import { useProductStore } from '../../stores/productsStore'
 
-defineProps({ cartCount: { type: Number, default: 0 }, favoriteCount: { type: Number, default: 0 } })
-const emit = defineEmits(['open-cart'])
+const { cartCount, favoriteCount } = withDefaults(defineProps<{
+  cartCount?: number
+  favoriteCount?: number
+}>(), {
+  cartCount: 0,
+  favoriteCount: 0,
+})
+const emit = defineEmits<{
+  'open-cart': []
+}>()
 const route = useRoute()
+const productStore = useProductStore()
 const menuOpen = ref(false)
 const searchOpen = ref(false)
-const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 })
 const channel = computed(() => route.path.startsWith('/superkids') ? 'kids' : route.path.startsWith('/house-of-superstep') ? 'house' : route.path.startsWith('/heartbeat') ? 'heartbeat' : 'superstep')
 const links = computed(() => channel.value === 'kids' ? [
   { label: 'KIZ ÇOCUK', to: '/superkids/kiz-cocuk' }, { label: 'ERKEK ÇOCUK', to: '/superkids/erkek-cocuk' }, { label: 'AKSESUAR', to: '/superkids/aksesuar' }, { label: 'MARKALAR', to: '/superkids/markalar' }, { label: 'İNDİRİM', to: '/superkids/indirim', sale: true },
@@ -58,7 +67,7 @@ const logoLabel = computed(() => channel.value === 'kids' ? 'Super KIDS' : chann
         <button type="button" class="grid size-10 place-items-center" aria-label="Sepeti aç" @click="emit('open-cart')"><span class="relative grid size-9 place-items-center"><ShoppingBag :size="20" /><span v-if="cartCount" class="absolute right-0 top-0 grid min-w-4 place-items-center bg-rose-600 px-1 text-[9px] font-bold text-white">{{ cartCount }}</span></span></button>
       </div>
     </div>
-    <Transition name="search-panel"><div v-if="searchOpen" class="mx-auto max-w-[1440px] border-t border-neutral-100 px-5 py-3 sm:px-8"><div class="mx-auto max-w-2xl"><SearchBar /></div></div></Transition>
+    <Transition name="search-panel"><div v-if="searchOpen" class="mx-auto max-w-[1440px] border-t border-neutral-100 px-5 py-3 sm:px-8"><div class="mx-auto max-w-2xl"><SearchBar :products="productStore.products" /></div></div></Transition>
     <div v-if="menuOpen" class="fixed inset-0 z-50 bg-black/40 md:hidden" @click.self="menuOpen = false"><nav class="h-full w-[min(84vw,360px)] bg-white p-5" aria-label="Mobil menü"><div class="mb-7 flex items-center justify-between"><RouterLink :to="logoTo" class="text-xl font-black uppercase" @click="menuOpen = false">{{ logoLabel }}</RouterLink><button type="button" class="grid size-10 place-items-center" aria-label="Menüyü kapat" @click="menuOpen = false"><X :size="22" /></button></div><RouterLink v-for="link in links" :key="link.label" :to="link.to" class="block border-b border-neutral-200 py-4 text-sm font-bold uppercase" :class="link.sale ? 'text-rose-600' : ''" @click="menuOpen = false">{{ link.label }}</RouterLink></nav></div>
   </header>
 </template>

@@ -2,12 +2,13 @@
 import { computed, onMounted, onUnmounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vue-router'
 import { Search } from 'lucide-vue-next'
-import { useProductStore } from '../../stores/productsStore'
 import type { Product } from '~/types'
 
 const route = useRoute()
 const router = useRouter()
-const productStore = useProductStore()
+const props = defineProps<{
+  products: Product[]
+}>()
 
 const containerRef = ref<HTMLElement | null>(null)
 const query = ref('')
@@ -30,7 +31,7 @@ function normalizeText(value: string): string {
 const suggestions = computed<Product[]>(() => {
   const term = normalizeText(query.value.trim())
   if (!term) return []
-  return productStore.products
+  return props.products
     .filter((product) =>
       normalizeText(`${product.brand} ${product.name} ${product.category} ${product.tags?.join(' ') ?? ''}`).includes(term)
     )
