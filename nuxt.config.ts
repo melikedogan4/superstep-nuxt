@@ -25,29 +25,25 @@ export default defineNuxtConfig({
     '/urun/**': { ssr: true },
     '/kategori/**': { ssr: true },
     '/marka/**': { ssr: true },
-    '/kadin': { ssr: true },
-    '/erkek': { ssr: true },
-    '/cocuk': { ssr: true },
     '/arama': { ssr: true },
-    '/magazalar': { prerender: true },
-    '/superkids': { prerender: true },
-    '/yardim': { prerender: true },
-    '/iade-iptal': { prerender: true },
-    '/kampanyalar': { prerender: true },
+    '/kampanyalar': { ssr: true },
+    '/superkids': { ssr: true },
+    '/magazalar': { ssr: true },
     '/hakkimizda': { prerender: true },
-    '/supermember': { prerender: true },
+    '/sss': { prerender: true },
+    '/iletisim': { prerender: true },
+    '/gizlilik-politikasi': { prerender: true },
+    '/iade-kosullari': { prerender: true },
+    '/kullanim-kosullari': { prerender: true },
     '/sepet': { ssr: false },
     '/odeme': { ssr: false },
     '/siparis-onayi': { ssr: false },
-    '/hesabim/**': { ssr: false },
-    '/favoriler': { ssr: false }
-  },
-  hooks: {
-    'pages:extend'(pages) {
-      for (let index = pages.length - 1; index >= 0; index -= 1) {
-       if (pages[index]?.file?.includes('/pages/views/')) pages.splice(index, 1)
-      }
-    }
+    '/siparis-takip': { ssr: false },
+    '/giris': { ssr: false },
+    '/kayit': { ssr: false },
+    '/sifre-sifirla': { ssr: false },
+    '/hesabim': { ssr: false },
+    '/hesabim/**': { ssr: false }
   },
   devtools: { enabled: true }
 })

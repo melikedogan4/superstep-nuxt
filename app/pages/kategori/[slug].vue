@@ -1,7 +1,7 @@
 <script setup lang="ts">
 import { computed } from 'vue'
 import { useRoute } from 'vue-router'
-import type { Category, Product, SortOption } from '~/types'
+import type { Category, Gender, Product, SortOption } from '~/types'
 import type { CategoryDetailData } from '../../composables/useCatalogApi'
 import { useCatalogApi } from '../../composables/useCatalogApi'
 import { applyPageSeo } from '../../composables/useSeo'
@@ -22,10 +22,30 @@ const productStore = useProductStore()
 const favoritesStore = useFavoritesStore()
 const uiStore = useUiStore()
 const slug = computed<string>((): string => String(route.params.slug))
+const genderBySlug: Partial<Record<string, Gender>> = { kadin: 'Kadın', erkek: 'Erkek' }
 
 const { data, pending, error } = await useAsyncData<CategoryDetailData>(
   `category-${slug.value}`,
   async (): Promise<CategoryDetailData> => {
+    const gender = genderBySlug[slug.value]
+    if (gender) {
+      const [response] = await Promise.all([
+        api.getProducts({ gender, limit: 100 }),
+        productStore.loadProducts(),
+      ])
+      const name = gender === 'Kadın' ? 'Kadın' : 'Erkek'
+      return {
+        category: {
+          id: slug.value,
+          name,
+          slug: slug.value,
+          image: '',
+          description: `${name} koleksiyonundaki sneaker ve giyim ürünlerini keşfet.`,
+        },
+        products: response.data,
+      }
+    }
+
     const [detail] = await Promise.all([api.getCategoryBySlug(slug.value), productStore.loadProducts()])
     return detail
   },
