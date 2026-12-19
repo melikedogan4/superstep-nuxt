@@ -15,6 +15,7 @@ export const useUiStore = defineStore('ui', () => {
   const mobileMenuOpen = ref(false)
   const loginModalOpen = ref(false)
   const addressModalOpen = ref(false)
+  const checkoutStep = ref<1 | 2 | 3>(1)
   const quickViewProduct = ref<Product | null>(null)
   const toasts = ref<ToastItem[]>([])
   const toastTimers = new Map<string, ReturnType<typeof setTimeout>>()
@@ -68,6 +69,10 @@ export const useUiStore = defineStore('ui', () => {
     addressModalOpen.value = !addressModalOpen.value
   }
 
+  function setCheckoutStep(step: 1 | 2 | 3): void {
+    checkoutStep.value = step
+  }
+
   function openQuickView(product: Product): void {
     quickViewProduct.value = product
   }
@@ -96,6 +101,7 @@ export const useUiStore = defineStore('ui', () => {
     mobileMenuOpen,
     loginModalOpen,
     addressModalOpen,
+    checkoutStep,
     quickViewProduct,
     toasts,
     openCartDrawer,
@@ -110,6 +116,7 @@ export const useUiStore = defineStore('ui', () => {
     openAddressModal,
     closeAddressModal,
     toggleAddressModal,
+    setCheckoutStep,
     openQuickView,
     closeQuickView,
     showToast,

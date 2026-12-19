@@ -1,7 +1,18 @@
 <script setup lang="ts">
+import { computed } from 'vue'
+import { useRoute } from 'vue-router'
+import { useUiStore } from '../stores/uiStore'
 import ToastContainer from '../components/organisms/ToastContainer.vue'
 
-const checkoutSteps = [
+interface CheckoutStepItem {
+  number: 1 | 2 | 3
+  label: string
+}
+
+const route = useRoute()
+const uiStore = useUiStore()
+const checkoutStep = computed<1 | 2 | 3>((): 1 | 2 | 3 => route.path === '/siparis-onayi' ? 3 : uiStore.checkoutStep)
+const checkoutSteps: CheckoutStepItem[] = [
   { number: 1, label: 'Adres' },
   { number: 2, label: 'Kargo' },
   { number: 3, label: 'Ödeme' },
@@ -17,8 +28,8 @@ const checkoutSteps = [
       </div>
       <nav class="mx-auto flex max-w-[640px] items-center justify-center pb-5" aria-label="Ödeme adımları">
         <template v-for="(step, index) in checkoutSteps" :key="step.number">
-          <div class="flex items-center gap-2 text-xs font-semibold" :class="index === 0 ? 'text-black' : 'text-neutral-400'">
-            <span class="grid size-7 place-items-center rounded-full border" :class="index === 0 ? 'border-black bg-black text-white' : 'border-neutral-300'">{{ step.number }}</span>
+          <div class="flex items-center gap-2 text-xs font-semibold" :class="step.number <= checkoutStep ? 'text-black' : 'text-neutral-400'">
+            <span class="grid size-7 place-items-center rounded-full border" :class="step.number <= checkoutStep ? 'border-black bg-black text-white' : 'border-neutral-300'">{{ step.number }}</span>
             <span>{{ step.label }}</span>
           </div>
           <span v-if="index < checkoutSteps.length - 1" class="mx-3 h-px flex-1 bg-neutral-200 sm:mx-5" aria-hidden="true"></span>

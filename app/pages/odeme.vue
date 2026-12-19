@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, ref } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRouter } from 'vue-router'
 import type { PaymentMethod } from '~/types'
 import type { StoreOrderItem } from '../stores/authStore'
@@ -11,6 +11,7 @@ import { useToast } from '../composables/useToast'
 import { useAuthStore } from '../stores/authStore'
 import { useCartStore } from '../stores/cartStore'
 import { useOrdersStore } from '../stores/ordersStore'
+import { useUiStore } from '../stores/uiStore'
 import BaseAlert from '../components/atoms/BaseAlert.vue'
 import BaseButton from '../components/atoms/BaseButton.vue'
 import BaseInput from '../components/atoms/BaseInput.vue'
@@ -33,6 +34,7 @@ const router = useRouter()
 const authStore = useAuthStore()
 const cartStore = useCartStore()
 const ordersStore = useOrdersStore()
+const uiStore = useUiStore()
 const validation = useFormValidation()
 const formatters = useFormatters()
 const toast = useToast()
@@ -46,13 +48,12 @@ const expiryDate = ref<string>('')
 const cvv = ref<string>('')
 const paymentErrors = ref<Record<'cardNumber' | 'expiryDate' | 'cvv', string>>({ cardNumber: '', expiryDate: '', cvv: '' })
 const submitting = ref<boolean>(false)
-const steps: Array<{ id: CheckoutStep; label: string }> = [
-  { id: 1, label: 'Adres' },
-  { id: 2, label: 'Kargo' },
-  { id: 3, label: 'Ödeme' },
-]
 const shippingCost = computed<number>((): number => shippingMode.value === 'express' ? 199.9 : cartStore.shipping)
 const total = computed<number>((): number => Math.max(0, cartStore.subtotal - cartStore.discount) + shippingCost.value)
+
+watch(step, (currentStep: CheckoutStep): void => {
+  uiStore.setCheckoutStep(currentStep)
+}, { immediate: true })
 
 function validateAddress(): boolean {
   const nextErrors: Record<keyof CheckoutAddress, string> = { fullName: '', phone: '', city: '', district: '', addressLine: '' }
@@ -148,12 +149,6 @@ async function submitOrder(): Promise<void> {
 <template>
   <div class="grid gap-8 lg:grid-cols-[minmax(0,1fr)_320px]">
     <section>
-      <div class="mb-7 flex items-center gap-3" aria-label="Ödeme adımları">
-        <template v-for="(item, index) in steps" :key="item.id">
-          <div class="flex items-center gap-2 text-xs font-bold uppercase" :class="step >= item.id ? 'text-black' : 'text-neutral-400'"><span class="grid size-8 place-items-center rounded-full border" :class="step >= item.id ? 'border-black bg-black text-white' : 'border-neutral-300'">{{ item.id }}</span><span class="hidden sm:inline">{{ item.label }}</span></div>
-          <span v-if="index < steps.length - 1" class="h-px flex-1 bg-neutral-200" aria-hidden="true"></span>
-        </template>
-      </div>
       <section v-if="step === 1">
         <h1 class="text-xl font-black uppercase">Teslimat Adresi</h1>
         <form class="mt-5 grid gap-4 sm:grid-cols-2" @submit.prevent="continueToShipping">
