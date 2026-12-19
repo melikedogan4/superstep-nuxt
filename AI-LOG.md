@@ -49,3 +49,16 @@ Bu dosya, proje geliştirme sürecinde yapay zeka araçlarıyla yapılan mimari 
 - **İstem / Amaç:** `SearchBar.vue` molecule bileşenindeki doğrudan Pinia store bağımlılığını kaldırıp prop/emit yapısına geçirmek ve projede JavaScript olarak kalan 26 `.vue` dosyasının tamamını `<script setup lang="ts">` yapısına taşımak.
 - **Üretilen Çıktının Değerlendirilmesi:** `SearchBar.vue` saf molecule haline getirildi (`products` prop'u `AppHeader` organism'inden aktarılıyor); 8 Atom, 7 Molecule, 7 Organism ve 4 sayfa dosyası tiplendi.
 - **Elle Yapılan Doğrulama / Düzeltme:** `vue-tsc --noEmit`, `any` taraması ve `git diff --check` çalıştırılarak tip güvenliği doğrulandı; değişiklikler katman bazlı küçük commit'lere bölündü.
+## Kayıt 8 — 4 Layout Mimarisi, Global Modallar ve Gerçek Dosya Tabanlı Alışveriş/Kimlik Rotaları
+- **Tarih:** 2026-12-19
+- **Kullanılan Araç:** GitHub Copilot Agent + Gemini
+- **İstem / Amaç:** `default.vue` layout'undan veri çekme katmanını kaldırıp `auth`, `checkout`, `account` layout'larını eklemek; global UI organism'lerini (`ToastContainer`, `LoginModal`, `QuickViewModal`, `AddressModal`) ve 14 gerçek Nuxt sayfasını (`urun/[slug]`, `kategori/[slug]`, `marka/[slug]`, sepet, ödeme, kimlik) oluşturmak.
+- **Üretilen Çıktının Değerlendirilmesi:** Layout'lar saf iskelet katmanına ayrıldı, tüm sayfalarda `useSeo` ve yükleme/hata durumları uygulandı; ayrıca `useProductListing` ve `useProductReviews` composable'ları eklendi.
+- **Elle Yapılan Doğrulama / Düzeltme:** Tarayıcı önizlemesinde `/odeme` sayfasında hem layout hem sayfa içinde çift adım çubuğu oluştuğu tespit edildi ve sonraki adımda düzeltmek üzere not alındı; `vue-tsc --noEmit` sıfır hatayla geçti.
+
+## Kayıt 9 — İç İçe Hesabım Rotaları, Statik SSG Sayfaları, `error.vue` ve `[...slug].vue` Temizliği
+- **Tarih:** 2026-12-19
+- **Kullanılan Araç:** GitHub Copilot Agent + Gemini
+- **İstem / Amaç:** `hesabim/` alt sayfalarını (profil, sipariş listesi ve `[id]` detayı, adresler, favoriler, yorumlar), 6 API'siz statik SSG bilgilendirme sayfasını ve `app/error.vue` dosyasını oluşturup eski `[...slug].vue` catch-all yönlendirmesini ve `pages/views/` klasörünü kaldırmak.
+- **Üretilen Çıktının Değerlendirilmesi:** Gerçek dosya tabanlı 25+ sayfa, 4 dinamik/iç içe rota ve `nuxt.config.ts` üzerinde SSR (8) / SSG (6) / CSR (9) `routeRules` dağılımı tamamlandı; `/odeme` çift adım çubuğu `uiStore.checkoutStep` ile tekilleştirildi.
+- **Elle Yapılan Doğrulama / Düzeltme:** Tüm bileşen linkleri yeni rotalara göre denetlendi, `vue-tsc --noEmit` ve `any` taraması sıfır hata ile doğrulandı.
