@@ -62,3 +62,10 @@ Bu dosya, proje geliştirme sürecinde yapay zeka araçlarıyla yapılan mimari 
 - **İstem / Amaç:** `hesabim/` alt sayfalarını (profil, sipariş listesi ve `[id]` detayı, adresler, favoriler, yorumlar), 6 API'siz statik SSG bilgilendirme sayfasını ve `app/error.vue` dosyasını oluşturup eski `[...slug].vue` catch-all yönlendirmesini ve `pages/views/` klasörünü kaldırmak.
 - **Üretilen Çıktının Değerlendirilmesi:** Gerçek dosya tabanlı 25+ sayfa, 4 dinamik/iç içe rota ve `nuxt.config.ts` üzerinde SSR (8) / SSG (6) / CSR (9) `routeRules` dağılımı tamamlandı; `/odeme` çift adım çubuğu `uiStore.checkoutStep` ile tekilleştirildi.
 - **Elle Yapılan Doğrulama / Düzeltme:** Tüm bileşen linkleri yeni rotalara göre denetlendi, `vue-tsc --noEmit` ve `any` taraması sıfır hata ile doğrulandı.
+
+## Kayıt 10 — Firestore Ürün Yorumları, Güvenlik Kuralları, Ölü Kod Temizliği ve Build/Generate Doğrulaması
+- **Tarih:** 2026-12-21
+- **Kullanılan Araç:** GitHub Copilot Agent + Gemini
+- **İstem / Amaç:** `useProductReviews.ts` composable'ını Firestore `reviews` koleksiyonuna bağlamak, kullanıcı kapsamlı `firestore.rules` dosyasını oluşturmak, kullanılmayan eski klasörleri (`app/views`, `app/pages/views`, `app/data`, `server/api`) temizlemek ve `npm run build` / `npm run generate` üretim derlemelerini doğrulamak.
+- **Üretilen Çıktının Değerlendirilmesi:** Yorum okuma/ekleme/listeleme akışı yerel fallback destekli olarak Firestore'a bağlandı; `users`, `addresses`, `orders`, `favorites`, `carts` ve `reviews` koleksiyonları için `request.auth.uid` tabanlı `firestore.rules` ve `firebase.json` yapılandırması eklendi.
+- **Elle Yapılan Doğrulama / Düzeltme:** PowerShell ile import/referans taraması yapılarak 11 ölü dosya silindi ve `vue-tsc --noEmit` doğrulandı. `npm run build` 12 statik rota (6 sayfa + payload) ile hatasız geçti. `npm run generate` sırasında Windows dosya sisteminde paralel önbellek yazımından kaynaklanan `EPERM` hatası tespit edildi; `nuxt.config.ts` içine `nitro.prerender.concurrency: 1` eklenerek 302 rotanın tamamının hatasız prerender edilmesi sağlandı. Ayrıca `.env` ve `AIza` güvenlik taraması ile `any` taramasının temiz olduğu doğrulandı.
