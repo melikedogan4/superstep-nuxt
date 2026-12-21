@@ -5,18 +5,16 @@ import { useProductStore } from '../stores/productsStore'
 import { useCartStore } from '../stores/cartStore'
 import { useFavoritesStore } from '../stores/favoritesStore'
 import { applyPageSeo } from '../composables/useSeo'
-import BaseAlert from '../components/atoms/BaseAlert.vue'
-import ProductSkeletonCard from '../components/molecules/ProductSkeletonCard.vue'
 import HeroSlider from '../components/organisms/HeroSlider.vue'
-import CategoryStrip from '../components/organisms/CategoryStrip.vue'
-import ProductGrid from '../components/organisms/ProductGrid.vue'
 import ShopTheLookSection from '../components/organisms/ShopTheLookSection.vue'
 import BrandShowcase from '../components/organisms/BrandShowcase.vue'
+import TrendCollectionsSection from '../components/organisms/TrendCollectionsSection.vue'
+import CategoryStrip from '../components/organisms/CategoryStrip.vue'
 
 const cartStore = useCartStore()
 const productStore = useProductStore()
 const favoritesStore = useFavoritesStore()
-const { data, pending, error } = await useAsyncData<Product[]>(
+const { data } = await useAsyncData<Product[]>(
   'home-products',
   async (): Promise<Product[]> => {
     await productStore.loadCatalog()
@@ -26,20 +24,18 @@ const { data, pending, error } = await useAsyncData<Product[]>(
 
 const products = computed<Product[]>((): Product[] => data.value ?? productStore.products)
 const favoriteIds = computed<string[]>((): string[] => favoritesStore.favoriteIds)
-const catalogError = computed<string>(() => error.value?.message || productStore.error)
-const trendProducts = computed<Product[]>((): Product[] => products.value
-  .filter((product: Product): boolean => product.isNew || ['nike-air-force-1-07', 'new-balance-530'].includes(product.slug))
-  .slice(0, 8))
-const saleProducts = computed<Product[]>((): Product[] => products.value
-  .filter((product: Product): boolean => product.discountRate > 0)
-  .slice(0, 8))
-const worlds = [
-  { title: 'SuperStep', detail: 'Sokak stilinin buluşma noktası', to: '/', image: 'photo-1523398002811-999ca8dec234' },
-  { title: 'SuperKids', detail: 'Küçük adımlara büyük stil', to: '/superkids', image: 'photo-1460353581641-37baddab0fa2' },
-  { title: 'House of SuperStep', detail: 'Günlük stilin yeni hali', to: '/kategori/giyim', image: 'photo-1529139574466-a303027c1d8b' },
-  { title: 'Heartbeat', detail: 'Hareketin ritmini yakala', to: '/kategori/sneaker', image: 'photo-1552674605-db6ffd4facb5' },
+
+const bottomHighlights = [
+  { title: 'Markalar', to: '/marka/nike', image: '/images/catalog/banner-markalar.jpg' },
+  { title: 'Kampanyalar', to: '/kampanyalar', image: '/images/catalog/banner-kampanyalar.jpg' },
+  { title: 'SuperKids', to: '/superkids', image: '/images/catalog/world-superkids.jpg' },
 ]
-const fallbackWorldSvg = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 600 800%22%3E%3Crect width=%22600%22 height=%22800%22 fill=%22%23333333%22/%3E%3C/svg%3E'
+
+const trustItems = [
+  { key: 'return', title: 'Kolay İade', detail: 'Yurtiçi Kargo ile ücretsiz iade imkanı.' },
+  { key: 'shipping', title: 'Teslimat', detail: 'Siparişin 2-5 iş günü içerisinde kargoya verilecektir.' },
+  { key: 'payment', title: 'Güvenli Ödeme', detail: 'SSL-Tabanlı 256-Bit kodlama ile güvenli alışveriş.' },
+]
 
 applyPageSeo({
   title: 'SuperStep | Sneaker, Spor Giyim ve Sokak Stili',
@@ -50,11 +46,6 @@ applyPageSeo({
 })
 
 const openCartDrawer = inject<(() => void) | undefined>('openCartDrawer')
-
-function onWorldImageError(event: Event): void {
-  const target = event.currentTarget
-  if (target instanceof HTMLImageElement) target.src = fallbackWorldSvg
-}
 
 function addToCart(product: Product): void {
   const size = product.sizes.find((entry) => entry.stock > 0)?.size
@@ -70,25 +61,196 @@ function toggleFavorite(product: Product): void {
 
 <template>
   <div>
+    <!-- 1. Yil Sonu Indirimleri + 3'lu adidas/Puma/Vans Kartlari -->
     <HeroSlider />
-    <CategoryStrip />
-    <section class="mx-auto max-w-[1440px] px-5 pb-12 sm:px-8 lg:pb-16">
-      <BaseAlert v-if="catalogError" type="error" title="Ürünler yüklenemedi">{{ catalogError }}</BaseAlert>
-      <div v-else-if="pending" class="grid grid-cols-2 gap-x-3 gap-y-7 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-4 lg:gap-y-10"><ProductSkeletonCard v-for="index in 8" :key="index" /></div>
-      <ProductGrid v-else title="Trend Modeller & Yeni Gelenler" :products="trendProducts" :favorite-ids="favoriteIds" view-all-to="/arama?q=yeni" @toggle-favorite="toggleFavorite" @add-to-cart="addToCart" />
+
+    <!-- 2. Lacoste %25 + Ceket & Mont Koleksiyonu + Yilbasi Hediye Rehberi -->
+    <section class="mx-auto max-w-[1440px] space-y-5 px-5 pt-6 sm:px-8">
+      <RouterLink to="/marka/lacoste" class="block overflow-hidden rounded-2xl">
+        <img src="/images/catalog/banner-lacoste.jpg" alt="Lacoste Seçili Ürünlerde %25 İndirim" class="block h-auto w-full" />
+      </RouterLink>
+      <RouterLink to="/kategori/mont" class="block overflow-hidden rounded-2xl">
+        <img src="/images/catalog/banner-mont.jpg" alt="Ceket ve Mont Koleksiyonu %50'ye Varan İndirim" class="block h-auto w-full" />
+      </RouterLink>
+      <RouterLink to="/kampanyalar" class="block overflow-hidden rounded-2xl">
+        <img src="/images/catalog/banner-yilbasi.jpg" alt="Yılbaşı Hediye Rehberi" class="block h-auto w-full" />
+      </RouterLink>
     </section>
-    <section class="bg-black py-12 text-white sm:py-16">
-      <div class="mx-auto max-w-[1440px] px-5 sm:px-8">
-        <div class="mb-6 flex items-end justify-between"><div><p class="text-xs font-bold uppercase text-white/60">SuperStep dünyası</p><h2 class="mt-2 text-2xl font-black uppercase sm:text-3xl">Stilini Bul</h2></div></div>
-        <div class="grid grid-cols-2 gap-3 lg:grid-cols-4"><RouterLink v-for="(world, index) in worlds" :key="world.title" :to="world.to" class="group relative min-h-56 overflow-hidden bg-neutral-800 sm:min-h-80"><img :src="`https://images.unsplash.com/${world.image}?auto=format&fit=crop&w=1000&q=85`" :alt="world.title" class="absolute inset-0 size-full object-cover opacity-75 transition-transform duration-500 group-hover:scale-105" @error="onWorldImageError" /><div class="absolute inset-0 bg-gradient-to-t from-black/80 via-transparent to-transparent"></div><div class="absolute inset-x-0 bottom-0 p-4 sm:p-5"><p class="text-[10px] font-bold uppercase text-white/65">0{{ index + 1 }}</p><h3 class="mt-1 text-lg font-black uppercase sm:text-xl">{{ world.title }}</h3><p class="mt-1 text-xs text-white/80">{{ world.detail }}</p></div></RouterLink></div>
+
+    <!-- 3. Kombinlerle Tarzini Yarat -->
+    <div class="pt-8">
+      <ShopTheLookSection
+        :products="products"
+        :favorite-ids="favoriteIds"
+        @toggle-favorite="toggleFavorite"
+        @add-to-cart="addToCart"
+      />
+    </div>
+
+    <!-- 4. Mobil Uygulama %15 + SuperKids Bannerlari -->
+    <section class="mx-auto max-w-[1440px] space-y-5 px-5 pt-8 sm:px-8">
+      <RouterLink to="/kampanyalar" class="block overflow-hidden rounded-2xl">
+        <img src="/images/catalog/home-banner-app15.jpg" alt="Mobil Uygulamaya Özel Seçili Ürünlerde %15 İndirim" class="block h-auto w-full" />
+      </RouterLink>
+      <RouterLink to="/superkids" class="block overflow-hidden rounded-2xl">
+        <img src="/images/catalog/home-banner-superkids.jpg" alt="SuperKids Tarz Dolu Minik Adımlar" class="block h-auto w-full" />
+      </RouterLink>
+    </section>
+
+    <!-- 5. Indirimli Markalar -->
+    <BrandShowcase />
+
+    <!-- 6. NEW DROP Banner -->
+    <section class="mx-auto max-w-[1440px] px-5 pb-4 sm:px-8">
+      <RouterLink to="/arama?q=yeni" class="block overflow-hidden rounded-2xl">
+        <img src="/images/catalog/banner-newdrop.jpg" alt="New Drop Yeni Gelen Modelleri Keşfet" class="block h-auto w-full" />
+      </RouterLink>
+    </section>
+
+    <!-- 7. Sezonun Trend Koleksiyonlari (UGG | Salomon sekmeli) -->
+    <TrendCollectionsSection :products="products" />
+
+    <!-- 8. Kategorilere Goz At (Kadin | Erkek) -->
+    <CategoryStrip />
+
+    <!-- 9. Markalar / Kampanyalar / SuperKids 3'lu Kartlar (hemen Kategorilere Goz At altinda) -->
+    <section class="mx-auto max-w-[1440px] px-5 pt-2 sm:px-8">
+      <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+        <RouterLink
+          v-for="item in bottomHighlights"
+          :key="item.title"
+          :to="item.to"
+          class="group relative block overflow-hidden rounded-2xl"
+        >
+          <img
+            :src="item.image"
+            :alt="item.title"
+            class="block h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
+          />
+          <span class="pointer-events-none absolute inset-x-0 bottom-5 text-center text-2xl font-bold text-white drop-shadow-sm lg:bottom-7 lg:text-[26px]">{{ item.title }}</span>
+        </RouterLink>
       </div>
     </section>
-    <div class="py-12 sm:py-16"><ShopTheLookSection :products="products" :favorite-ids="favoriteIds" @toggle-favorite="toggleFavorite" @add-to-cart="addToCart" /></div>
-    <section class="mx-auto max-w-[1440px] px-5 py-12 sm:px-8 lg:py-16">
-      <BaseAlert v-if="catalogError" type="error" title="Ürünler yüklenemedi">{{ catalogError }}</BaseAlert>
-      <div v-else-if="pending" class="grid grid-cols-2 gap-x-3 gap-y-7 sm:grid-cols-3 sm:gap-x-5 lg:grid-cols-4 lg:gap-y-10"><ProductSkeletonCard v-for="index in 8" :key="index" /></div>
-      <ProductGrid v-else title="İndirimdeki Fırsatlar" :products="saleProducts" :favorite-ids="favoriteIds" view-all-to="/kampanyalar" @toggle-favorite="toggleFavorite" @add-to-cart="addToCart" />
+
+    <!-- 10. Kolay Iade / Teslimat / Guvenli Odeme + 4'lu Marka Seridi -->
+    <section class="mt-14 bg-white">
+      <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 px-5 py-10 text-center sm:grid-cols-3 sm:px-8">
+        <div v-for="trust in trustItems" :key="trust.key" class="flex flex-col items-center px-4">
+          <div class="flex items-center justify-center gap-2">
+            <svg
+              v-if="trust.key === 'return'"
+              class="size-6 shrink-0 text-neutral-900"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M3 12a9 9 0 1 0 3-6.7L3 8" />
+              <path d="M3 3v5h5" />
+            </svg>
+            <svg
+              v-else-if="trust.key === 'shipping'"
+              class="size-6 shrink-0 text-neutral-900"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M5 17H3v-5h1" />
+              <path d="M2 9h4" />
+              <path d="M4 12h3" />
+              <path d="M7 6h8v11H7z" />
+              <path d="M15 9h4l3 3v5h-2" />
+              <circle cx="9.5" cy="17.5" r="2" />
+              <circle cx="18.5" cy="17.5" r="2" />
+            </svg>
+            <svg
+              v-else
+              class="size-6 shrink-0 text-neutral-900"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.7"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" />
+              <path d="m9.5 12 1.8 1.8 3.5-3.6" />
+            </svg>
+            <h3 class="text-lg font-bold text-neutral-950">{{ trust.title }}</h3>
+          </div>
+          <p class="mt-2 max-w-[245px] text-[13px] leading-5 text-neutral-700">{{ trust.detail }}</p>
+        </div>
+      </div>
+
+      <div class="bg-[#f8f8f8] py-10">
+        <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-y-8 px-5 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:divide-x lg:divide-neutral-200">
+          <RouterLink
+            to="/"
+            class="flex flex-col items-center justify-center px-6 py-2 text-center transition-opacity hover:opacity-80"
+          >
+            <span class="text-[24px] font-extrabold tracking-tight text-[#d71920]">SuperStep</span>
+            <p class="mt-4 max-w-[255px] text-[13px] leading-5 text-neutral-700">
+              Spor modasında iz bırakmış markaların sneaker, giyim ve aksesuar seçenekleri!
+            </p>
+          </RouterLink>
+
+          <RouterLink
+            to="/superkids"
+            class="flex flex-col items-center justify-center px-6 py-2 text-center transition-opacity hover:opacity-80"
+          >
+            <span class="inline-flex items-center gap-1">
+              <span class="text-[24px] font-extrabold tracking-tight text-[#d71920]">Super</span>
+              <span class="inline-flex items-center gap-0.5 text-[13px] font-black leading-none text-white">
+                <span class="inline-flex size-5 -rotate-6 items-center justify-center rounded-[4px] bg-[#009b4d]">K</span>
+                <span class="inline-flex size-5 rotate-3 items-center justify-center rounded-[4px] bg-[#008bd2]">I</span>
+                <span class="inline-flex size-5 -rotate-3 items-center justify-center rounded-[4px] bg-[#f5c400]">D</span>
+                <span class="inline-flex size-5 rotate-6 items-center justify-center rounded-[4px] bg-[#e21f26]">S</span>
+              </span>
+            </span>
+            <p class="mt-4 max-w-[255px] text-[13px] leading-5 text-neutral-700">
+              Favori çocuk markalarının konforlu ve eğlenceli koleksiyonları!
+            </p>
+          </RouterLink>
+
+          <RouterLink
+            to="/kategori/giyim"
+            class="flex flex-col items-center justify-center px-6 py-2 text-center transition-opacity hover:opacity-80"
+          >
+            <span class="inline-flex items-baseline gap-1.5">
+              <span class="text-[15px] font-extrabold tracking-tight text-neutral-950">House of</span>
+              <span class="text-[24px] font-extrabold tracking-tight text-[#d71920]">SuperStep</span>
+            </span>
+            <p class="mt-4 max-w-[260px] text-[13px] leading-5 text-neutral-700">
+              Sokak stiline benzersiz dokunuşlar yapacak marka ve ürün yelpazesi!
+            </p>
+          </RouterLink>
+
+          <RouterLink
+            to="/kategori/sneaker"
+            class="flex flex-col items-center justify-center px-6 py-2 text-center transition-opacity hover:opacity-80"
+          >
+            <span class="inline-flex items-center gap-1.5">
+              <span class="text-[24px] font-extrabold tracking-tight text-neutral-950">HeartBeat</span>
+              <svg class="size-6 shrink-0" viewBox="0 0 28 28" fill="none">
+                <path
+                  d="M14 3.5c2.2 0 4.2.9 5.7 2.2 1.8 1.5 3.8 3.2 4.3 5.8.6 3.1-.5 6.8-3 9.1-2.2 2-5.1 3.4-7 3.4-1.9 0-4.8-1.4-7-3.4-2.5-2.3-3.6-6-3-9.1.5-2.6 2.5-4.3 4.3-5.8C9.8 4.4 11.8 3.5 14 3.5Z"
+                  stroke="#b8c3e8"
+                  stroke-width="3.6"
+                  fill="#eef1fb"
+                />
+              </svg>
+            </span>
+            <p class="mt-4 max-w-[250px] text-[13px] leading-5 text-neutral-700">
+              Performansın kalbi burada atıyor!
+            </p>
+          </RouterLink>
+        </div>
+      </div>
     </section>
-    <BrandShowcase />
   </div>
 </template>

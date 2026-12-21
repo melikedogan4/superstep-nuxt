@@ -41,7 +41,20 @@ const uiStore = useUiStore()
 const toast = useToast()
 const productReviews = useProductReviews()
 const validation = useFormValidation()
-const slug = computed<string>((): string => String(route.params.slug))
+function extractSlug(param: string | string[] | undefined): string {
+  if (Array.isArray(param)) return param[0] ?? ''
+  return typeof param === 'string' ? param : ''
+}
+
+const slug = ref<string>(extractSlug(route.params.slug))
+watch(
+  () => [route.path, route.params.slug] as const,
+  ([path, nextSlug]): void => {
+    if (!path.startsWith('/urun/')) return
+    const value = extractSlug(nextSlug)
+    if (value && value !== slug.value) slug.value = value
+  }
+)
 
 const { data, pending, error } = await useAsyncData<ProductDetailData>(
   `product-detail-${slug.value}`,

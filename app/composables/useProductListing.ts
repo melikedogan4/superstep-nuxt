@@ -39,10 +39,15 @@ export function useProductListing(source: Readonly<Ref<Product[]>>, initialQuery
   const filteredProducts = computed<Product[]>((): Product[] => {
     const query = normalizeText(searchText.value.trim())
     const matching = source.value.filter((product: Product): boolean => {
-      const searchable = normalizeText(`${product.brand} ${product.name} ${product.category} ${product.tags.join(' ')}`)
+      const extraKeywords = [
+        product.isNew ? 'yeni' : '',
+        product.isFeatured || product.isBestseller ? 'trend' : '',
+        ['giyim', 'mont', 'sweatshirt', 'esofman-alti'].includes(product.categorySlug) ? 'giyim' : '',
+      ].join(' ')
+      const searchable = normalizeText(`${product.brand} ${product.name} ${product.category} ${product.tags.join(' ')} ${extraKeywords}`)
       return (
         (!query || searchable.includes(query)) &&
-        (!filters.genders.length || filters.genders.includes(product.gender)) &&
+        (!filters.genders.length || filters.genders.includes(product.gender) || (product.gender === 'Unisex' && (filters.genders.includes('Kadın') || filters.genders.includes('Erkek')))) &&
         (!filters.categories.length || filters.categories.includes(product.category)) &&
         (!filters.brands.length || filters.brands.includes(product.brand)) &&
         (!filters.sizes.length || product.sizes.some((size) => filters.sizes.some((selected) => String(selected) === String(size.size)))) &&

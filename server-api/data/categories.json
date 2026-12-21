@@ -3,77 +3,77 @@
     "id": "sneaker",
     "name": "Sneaker",
     "slug": "sneaker",
-    "image": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/cat-sneaker.jpg",
     "description": "Sokak stilinin vazgeçilmez sneaker koleksiyonu."
   },
   {
     "id": "bot",
     "name": "Bot",
     "slug": "bot",
-    "image": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/cat-bot.jpg",
     "description": "Soğuk ve yağışlı günlere dayanıklı bot modelleri."
   },
   {
     "id": "terlik",
     "name": "Terlik",
     "slug": "terlik",
-    "image": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/terlik-adilette.jpg",
     "description": "Günlük ve ev içi kullanımda yüksek konforlu terlikler."
   },
   {
     "id": "kosu-ayakkabisi",
     "name": "Koşu Ayakkabısı",
     "slug": "kosu-ayakkabisi",
-    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/salomon-pulsar.jpg",
     "description": "Yastıklamalı ve hafif performans koşu ayakkabıları."
   },
   {
     "id": "giyim",
     "name": "Giyim",
     "slug": "giyim",
-    "image": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/tisort-nike-beyaz.jpg",
     "description": "Tişört, polo ve günlük sokak giyim parçaları."
   },
   {
     "id": "mont",
     "name": "Mont",
     "slug": "mont",
-    "image": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/mont-nike-siyah.jpg",
     "description": "Mevsim geçişi ve kış ayları için teknik dış giyim."
   },
   {
     "id": "sweatshirt",
     "name": "Sweatshirt",
     "slug": "sweatshirt",
-    "image": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/cat-sweatshirt.jpg",
     "description": "Yumuşak fleece ve pamuklu sweatshirt koleksiyonu."
   },
   {
     "id": "esofman-alti",
     "name": "Eşofman Altı",
     "slug": "esofman-alti",
-    "image": "https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/cat-esofman.jpg",
     "description": "Rahat kesimli jogger ve eşofman altları."
   },
   {
     "id": "canta",
     "name": "Çanta",
     "slug": "canta",
-    "image": "/images/superkids/category-canta.jpg",
+    "image": "/images/catalog/cat-canta.jpg",
     "description": "Okul, spor ve şehir içi kullanım için sırt ve omuz çantaları."
   },
   {
     "id": "bere",
     "name": "Bere",
     "slug": "bere",
-    "image": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/cat-bere.jpg",
     "description": "Soğuk havalarda stili tamamlayan örme bereler."
   },
   {
     "id": "aksesuar",
     "name": "Aksesuar",
     "slug": "aksesuar",
-    "image": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/sapka-siyah.jpg",
     "description": "Şapka, çorap ve günlük sokak stili aksesuarları."
   }
 ]

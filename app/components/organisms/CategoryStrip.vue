@@ -1,37 +1,76 @@
 <script setup lang="ts">
 import { computed, ref } from 'vue'
-import type { Category, Gender } from '~/types'
 
-const gender = ref<Gender>('Kadın')
-const visibleCategories = computed<Category[]>((): Category[] => [
-  { id: 'sneaker', name: 'Sneaker', slug: 'sneaker', image: 'photo-1495555961986-6d4c1ecb7be3', description: '' },
-  { id: 'bot', name: 'Bot', slug: 'bot', image: 'photo-1520256862855-398228c41684', description: '' },
-  { id: 'mont', name: 'Mont', slug: 'mont', image: 'photo-1556821840-3a63f95609a7', description: '' },
-  { id: 'sweatshirt', name: 'Sweatshirt', slug: 'sweatshirt', image: 'photo-1556821840-3a63f95609a7', description: '' },
-  { id: 'esofman-alti', name: 'Eşofman Altı', slug: 'esofman-alti', image: 'photo-1521572163474-6864f9cf17ab', description: '' },
-  { id: 'bere', name: 'Bere', slug: 'bere', image: 'photo-1588850561407-ed78c282e89b', description: '' },
-].map((category: Category): Category => ({ ...category, image: `https://images.unsplash.com/${category.image}?auto=format&fit=crop&w=900&q=85` })))
-
-const fallbackImage = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 640 480%22%3E%3Crect width=%22640%22 height=%22480%22 fill=%22%23f5f5f5%22/%3E%3C/svg%3E'
-
-function handleImageError(event: Event): void {
-  const target = event.currentTarget
-  if (target instanceof HTMLImageElement) target.src = fallbackImage
+interface CategoryCard {
+  id: string
+  name: string
+  slug: string
+  image: string
 }
+
+const gender = ref<'Kadın' | 'Erkek'>('Kadın')
+
+const categoriesByGender: Record<'Kadın' | 'Erkek', CategoryCard[]> = {
+  Kadın: [
+    { id: 'k-bere', name: 'Bere', slug: 'bere', image: '/images/catalog/cat-bere.jpg' },
+    { id: 'k-sneaker', name: 'Sneaker', slug: 'sneaker', image: '/images/catalog/cat-sneaker.jpg' },
+    { id: 'k-bot', name: 'Bot', slug: 'bot', image: '/images/catalog/cat-bot.jpg' },
+    { id: 'k-esofman', name: 'Eşofman Altı', slug: 'esofman-alti', image: '/images/catalog/esofman-siyah-kadin.jpg' },
+    { id: 'k-sweatshirt', name: 'Sweatshirt', slug: 'sweatshirt', image: '/images/catalog/sweat-nike-kadin.jpg' },
+    { id: 'k-mont', name: 'Mont', slug: 'mont', image: '/images/catalog/mont-adidas-krem.jpg' },
+  ],
+  Erkek: [
+    { id: 'e-sneaker', name: 'Sneaker', slug: 'sneaker', image: '/images/catalog/adidas-gazelle.jpg' },
+    { id: 'e-bot', name: 'Bot', slug: 'bot', image: '/images/catalog/ugg-tasman-erkek.jpg' },
+    { id: 'e-esofman', name: 'Eşofman Altı', slug: 'esofman-alti', image: '/images/catalog/cat-esofman.jpg' },
+    { id: 'e-sweatshirt', name: 'Sweatshirt', slug: 'sweatshirt', image: '/images/catalog/cat-sweatshirt.jpg' },
+    { id: 'e-canta', name: 'Çanta', slug: 'canta', image: '/images/catalog/cat-canta.jpg' },
+    { id: 'e-bere', name: 'Bere', slug: 'bere', image: '/images/catalog/live-bere-1.jpg' },
+  ],
+}
+
+const visibleCategories = computed<CategoryCard[]>((): CategoryCard[] => categoriesByGender[gender.value])
 </script>
 
 <template>
-  <section class="mx-auto max-w-[1440px] px-5 py-12 sm:px-8 lg:py-16">
-    <div class="mb-6 flex flex-wrap items-end justify-between gap-4">
-      <h2 class="text-2xl font-black uppercase sm:text-3xl">Kategorilere Göz At</h2>
-      <div class="flex border-b border-neutral-300" role="tablist" aria-label="Cinsiyet seçimi">
-        <button v-for="option in ['Kadın', 'Erkek']" :key="option" type="button" role="tab" :aria-selected="gender === option" class="px-4 py-2 text-xs font-bold uppercase" :class="gender === option ? 'border-b-2 border-black' : 'text-neutral-500'" @click="gender = option">{{ option }}</button>
+  <section class="mx-auto max-w-[1440px] px-5 py-10 sm:px-8 lg:py-14">
+    <div class="mb-6 flex items-center justify-between gap-4">
+      <h2 class="text-2xl font-black sm:text-3xl">Kategorilere Göz At</h2>
+      <div class="flex items-center gap-5 text-sm font-bold">
+        <button
+          type="button"
+          class="cursor-pointer border-b-2 pb-1 transition-colors"
+          :class="gender === 'Kadın' ? 'border-black text-black' : 'border-transparent text-neutral-400 hover:text-black'"
+          @click="gender = 'Kadın'"
+        >
+          Kadın
+        </button>
+        <button
+          type="button"
+          class="cursor-pointer border-b-2 pb-1 transition-colors"
+          :class="gender === 'Erkek' ? 'border-black text-black' : 'border-transparent text-neutral-400 hover:text-black'"
+          @click="gender = 'Erkek'"
+        >
+          Erkek
+        </button>
       </div>
     </div>
-    <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:grid-cols-6">
-      <RouterLink v-for="category in visibleCategories" :key="category.id" :to="{ path: `/kategori/${category.slug}`, query: { gender } }" class="group relative aspect-[4/3] overflow-hidden bg-neutral-100">
-        <img :src="category.image" :alt="category.name" class="size-full object-cover transition-transform duration-500 group-hover:scale-105" @error="handleImageError" />
-        <span class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/70 to-transparent px-4 pb-4 pt-12 text-sm font-black uppercase text-white">{{ category.name }}</span>
+
+    <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+      <RouterLink
+        v-for="category in visibleCategories"
+        :key="category.id"
+        :to="{ path: `/kategori/${category.slug}`, query: { gender } }"
+        class="group block"
+      >
+        <div class="aspect-square overflow-hidden rounded-xl bg-[#f5f5f5] p-2">
+          <img
+            :src="category.image"
+            :alt="`${gender} ${category.name}`"
+            class="size-full object-contain object-center transition-transform duration-500 group-hover:scale-105"
+          />
+        </div>
+        <p class="mt-3 text-center text-sm font-bold text-neutral-900">{{ category.name }}</p>
       </RouterLink>
     </div>
   </section>

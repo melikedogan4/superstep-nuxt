@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { computed, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import type { Category, Gender, Product, SortOption } from '~/types'
 import type { CategoryDetailData } from '../../composables/useCatalogApi'
@@ -21,7 +21,20 @@ const api = useCatalogApi()
 const productStore = useProductStore()
 const favoritesStore = useFavoritesStore()
 const uiStore = useUiStore()
-const slug = computed<string>((): string => String(route.params.slug))
+function extractSlug(param: string | string[] | undefined): string {
+  if (Array.isArray(param)) return param[0] ?? ''
+  return typeof param === 'string' ? param : ''
+}
+
+const slug = ref<string>(extractSlug(route.params.slug))
+watch(
+  () => [route.path, route.params.slug] as const,
+  ([path, nextSlug]): void => {
+    if (!path.startsWith('/kategori/')) return
+    const value = extractSlug(nextSlug)
+    if (value && value !== slug.value) slug.value = value
+  }
+)
 const genderBySlug: Partial<Record<string, Gender>> = { kadin: 'Kadın', erkek: 'Erkek' }
 
 const { data, pending, error } = await useAsyncData<CategoryDetailData>(
@@ -53,7 +66,13 @@ const { data, pending, error } = await useAsyncData<CategoryDetailData>(
 )
 
 const category = computed<Category | null>((): Category | null => data.value?.category ?? null)
-const products = computed<Product[]>((): Product[] => data.value?.products ?? [])
+const activeCategoryFilterCount = ref<number>(0)
+const products = computed<Product[]>((): Product[] => {
+  if (!genderBySlug[slug.value] && activeCategoryFilterCount.value > 0 && productStore.products.length) {
+    return productStore.products
+  }
+  return data.value?.products ?? []
+})
 const {
   filters,
   sortBy,
@@ -65,6 +84,18 @@ const {
   clearFilters,
   setPage,
 } = useProductListing(products)
+
+watch(
+  (): number => filters.categories.length,
+  (count: number): void => {
+    activeCategoryFilterCount.value = count
+  },
+  { immediate: true }
+)
+
+watch(slug, (): void => {
+  clearFilters()
+})
 
 if (category.value) {
   applyPageSeo({

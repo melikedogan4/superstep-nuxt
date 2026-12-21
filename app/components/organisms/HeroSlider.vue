@@ -1,61 +1,80 @@
 <script setup lang="ts">
-import { computed, onMounted, onUnmounted, ref } from 'vue'
-import { ChevronLeft, ChevronRight } from 'lucide-vue-next'
-import { useProductStore } from '../../stores/productsStore'
-import type { Banner } from '~/types'
-import BaseButton from '../atoms/BaseButton.vue'
-
-const productStore = useProductStore()
-const banners = computed<Banner[]>(() => productStore.banners)
-const activeIndex = ref(0)
-let timer: ReturnType<typeof setInterval> | undefined
-
-const fallbackBannerSvg =
-  'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 1600 800%22%3E%3Crect width=%221600%22 height=%22800%22 fill=%22%23171717%22/%3E%3C/svg%3E'
-
-function showSlide(index: number): void {
-  const count = banners.value.length
-  if (!count) return
-  activeIndex.value = (index + count) % count
+interface PromoCard {
+  subtitle: string
+  brand: string
+  cta: string
+  to: string
+  image: string
+  ratioClass: string
 }
 
-function startTimer(): void {
-  if (timer) clearInterval(timer)
-  timer = setInterval(() => showSlide(activeIndex.value + 1), 6000)
-}
-
-function onImageError(event: Event): void {
-  if (event.target instanceof HTMLImageElement) {
-    event.target.src = fallbackBannerSvg
-  }
-}
-
-onMounted(startTimer)
-onUnmounted(() => {
-  if (timer) clearInterval(timer)
-})
+const promoCards: PromoCard[] = [
+  {
+    subtitle: "Seçili ürünlerde Sepette %50'ye varan indirim",
+    brand: 'adidas',
+    cta: 'Alışverişe Başla',
+    to: '/marka/adidas',
+    image: '/images/catalog/home-promo-adidas.jpg',
+    ratioClass: 'aspect-[392/654]',
+  },
+  {
+    subtitle: 'İndirimlere Ek Sepette %15 İndirim',
+    brand: 'Puma',
+    cta: 'Alışverişe Başla',
+    to: '/marka/puma',
+    image: '/images/catalog/home-promo-puma.jpg',
+    ratioClass: 'aspect-[784/654]',
+  },
+  {
+    subtitle: 'İndirimlere Ek Sepette %15 İndirim',
+    brand: 'Vans',
+    cta: 'Alışverişe Başla',
+    to: '/marka/vans',
+    image: '/images/catalog/home-promo-vans.jpg',
+    ratioClass: 'aspect-[392/654]',
+  },
+]
 </script>
 
 <template>
-  <section class="relative isolate min-h-[480px] overflow-hidden bg-neutral-900 text-white sm:min-h-[560px] lg:min-h-[650px]" aria-label="Kampanyalar">
-    <article v-for="(banner, index) in banners" :key="banner.id" v-show="activeIndex === index" class="absolute inset-0">
-      <img :src="banner.image" :alt="banner.alt" class="absolute inset-0 size-full object-cover" @error="onImageError" />
-      <div class="absolute inset-0 bg-gradient-to-r from-black/75 via-black/30 to-transparent"></div>
-      <div class="relative mx-auto flex h-full min-h-[480px] max-w-[1440px] items-center px-6 py-16 sm:min-h-[560px] sm:px-10 lg:min-h-[650px] lg:px-16">
-        <div class="max-w-xl">
-          <p class="text-xs font-black uppercase tracking-[0.2em] text-white/75">{{ banner.eyebrow }}</p>
-          <h1 class="mt-4 text-4xl font-black uppercase leading-[1.05] sm:text-6xl">{{ banner.title }}</h1>
-          <p class="mt-5 max-w-md text-sm leading-6 text-white/85 sm:text-base">{{ banner.subtitle }}</p>
-          <RouterLink :to="banner.href" class="mt-8 inline-flex">
-            <BaseButton variant="secondary" class="!border-white !bg-white !text-black hover:!bg-neutral-100">{{ banner.ctaLabel || 'Keşfet' }}</BaseButton>
-          </RouterLink>
+  <section class="mx-auto max-w-[1440px] space-y-4 px-5 pt-4 sm:px-8 sm:pt-6">
+    <RouterLink
+      to="/kampanyalar"
+      class="block overflow-hidden rounded-2xl bg-[#d6001c]"
+      aria-label="Yıl Sonu İndirimleri Sepette %50'ye Varan İndirim"
+    >
+      <img
+        src="/images/catalog/home-hero-yilsonu.gif"
+        alt="Yıl Sonu İndirimleri Sepette %50'ye Varan İndirim"
+        class="block h-auto w-full"
+      />
+    </RouterLink>
+
+    <div class="grid grid-cols-1 gap-4 md:grid-cols-[1fr_2fr_1fr]">
+      <RouterLink
+        v-for="card in promoCards"
+        :key="card.brand"
+        :to="card.to"
+        class="group relative block overflow-hidden rounded-2xl bg-[#d6001c]"
+        :class="card.ratioClass"
+      >
+        <img
+          :src="card.image"
+          :alt="`${card.brand} ${card.subtitle}`"
+          class="block size-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+        />
+        <div class="pointer-events-none absolute inset-x-3 bottom-[8%] flex flex-col items-center text-center sm:bottom-[9%]">
+          <p class="text-[11px] font-semibold leading-tight text-white drop-shadow-sm lg:text-xs">
+            {{ card.subtitle }}
+          </p>
+          <h3 class="mt-1 text-2xl font-bold leading-none text-white drop-shadow-sm lg:text-[28px]">
+            {{ card.brand }}
+          </h3>
+          <span class="mt-3 inline-flex items-center justify-center rounded-full bg-white px-5 py-2 text-xs font-semibold text-neutral-900 shadow-sm transition-transform duration-300 group-hover:scale-105 lg:px-7 lg:py-2.5 lg:text-sm">
+            {{ card.cta }}
+          </span>
         </div>
-      </div>
-    </article>
-    <div v-if="banners.length" class="absolute bottom-5 right-5 flex items-center gap-3 sm:bottom-8 sm:right-10 lg:right-16">
-      <span class="min-w-[58px] text-right text-xs font-bold tabular-nums">{{ String(activeIndex + 1).padStart(2, '0') }} / {{ String(banners.length).padStart(2, '0') }}</span>
-      <button type="button" class="grid size-10 place-items-center border border-white/60 hover:bg-white hover:text-black" aria-label="Önceki kampanya" @click="showSlide(activeIndex - 1); startTimer()"><ChevronLeft :size="19" /></button>
-      <button type="button" class="grid size-10 place-items-center border border-white/60 hover:bg-white hover:text-black" aria-label="Sonraki kampanya" @click="showSlide(activeIndex + 1); startTimer()"><ChevronRight :size="19" /></button>
+      </RouterLink>
     </div>
   </section>
 </template>

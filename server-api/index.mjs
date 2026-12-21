@@ -429,7 +429,10 @@ app.get('/api/categories/:slug', (req, res) => {
     })
   }
 
-  const categoryProducts = products.filter((p) => p.categorySlug === category.slug)
+  const categoryProducts =
+    category.slug === 'giyim'
+      ? products.filter((p) => ['giyim', 'mont', 'sweatshirt', 'esofman-alti'].includes(p.categorySlug))
+      : products.filter((p) => p.categorySlug === category.slug)
   res.json({
     success: true,
     data: {

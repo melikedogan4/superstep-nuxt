@@ -1149,14 +1149,14 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-af1-beyaz.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Air Force 1 07"
       },
       {
-        "url": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-af1-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
-        "alt": "Nike Air Force 1 07 Yan"
+        "alt": "Nike Air Force 1 07 #2"
       }
     ],
     "description": "Günlük stilin ikonik parçası Air Force 1 07, dayanıklı deri görünümü ve yastıklamalı tabanıyla konforu sokak stiline taşır.",
@@ -1236,7 +1236,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/adidas-gazelle.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Gazelle Indoor"
       }
@@ -1307,9 +1307,14 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nb-530-beyaz.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance 530"
+      },
+      {
+        "url": "/images/catalog/nb-530-gri.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 530 #2"
       }
     ],
     "description": "Koşu arşivinden ilham alan 530, ABZORB yastıklama hissi ve katmanlı görünümüyle gün boyu rahatlık sunar.",
@@ -1390,7 +1395,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/vans-krem.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans Old Skool"
       }
@@ -1469,7 +1474,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/converse-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Converse Chuck 70 High"
       }
@@ -1539,7 +1544,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/puma-palermo.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma Palermo"
       }
@@ -1610,7 +1615,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/lacoste-backcourt.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Lacoste Carnaby Pro"
       }
@@ -1684,7 +1689,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-dunk-gri.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Dunk Low Retro"
       }
@@ -1755,7 +1760,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1518002171953-a080ee817e1f?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/adidas-samba-beyaz.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Samba OG"
       }
@@ -1834,7 +1839,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nb-740-gri.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance 327"
       }
@@ -1900,7 +1905,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/cat-bot.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans Sk8-Hi"
       }
@@ -1974,7 +1979,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/puma-speedcat-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma Suede Classic"
       }
@@ -2056,7 +2061,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/terlik-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Lacoste Croco Slide"
       }
@@ -2123,7 +2128,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/sweat-nike-kadin.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Club Fleece Hoodie"
       }
@@ -2189,7 +2194,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/tisort-adidas-beyaz.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Trefoil T-Shirt"
       }
@@ -2240,7 +2245,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/sapka-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance Logo Cap"
       }
@@ -2310,7 +2315,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-airmax-beyaz.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike P-6000"
       }
@@ -2388,9 +2393,14 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nb-9060-gri.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance 9060"
+      },
+      {
+        "url": "/images/catalog/nb-9060-siyah.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
+        "alt": "New Balance 9060 #2"
       }
     ],
     "description": "Klasik 99X serisinin detaylarını çağdaş bir silüetle buluşturan 9060, güçlü bir günlük stil sunar.",
@@ -2459,7 +2469,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/puma-speedcat-kirmizi.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma Speedcat OG"
       }
@@ -2530,7 +2540,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/lacoste-elite-gri.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Lacoste L003 Neo"
       }
@@ -2608,9 +2618,9 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1523381210434-271e8be1f52b?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/adidas-samba-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
-        "alt": "adidas Originals Samba OG"
+        "alt": "adidas Originals Samba OG Unisex"
       }
     ],
     "description": "Spor mirasını şehir stiline taşıyan Originals Samba OG, ikonik T burun ve kauçuk taban detaylarına sahiptir.",
@@ -2670,7 +2680,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/mont-nike-ceket.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Windrunner Ceket"
       }
@@ -2735,7 +2745,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/cat-sweatshirt.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Originals Trefoil Sweatshirt"
       }
@@ -2802,7 +2812,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/esofman-siyah-erkek.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Club Fleece Eşofman Altı"
       }
@@ -2852,7 +2862,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/cat-bere.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans Core Beanie Bere"
       }
@@ -2930,9 +2940,9 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/converse-krem.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
-        "alt": "Converse Chuck 70 Vintage"
+        "alt": "Converse Chuck 70 Vintage High Top"
       }
     ],
     "description": "Kanvas saya, güçlendirilmiş dikişleri ve vintage görünümlü tabanıyla Chuck 70 klasik Converse stilini yansıtır.",
@@ -2992,9 +3002,9 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1539533018447-63fcce2678e3?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/mont-adidas-krem.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
-        "alt": "adidas Adicolor Windbreaker"
+        "alt": "adidas Adicolor Classics Windbreaker"
       }
     ],
     "description": "Hafif dokuma kumaşı ve ikonik üç bant detayıyla mevsim geçişlerinde kullanıma uygundur.",
@@ -3055,9 +3065,9 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/sweat-nike-bej.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
-        "alt": "Nike Club Fleece Crew"
+        "alt": "Nike Club Fleece Crew Sweatshirt"
       }
     ],
     "description": "Yumuşak fleece kumaşı ve sade tasarımıyla günlük kullanımda sıcaklık ve rahatlık sağlar.",
@@ -3121,9 +3131,9 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/esofman-siyah-kadin.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
-        "alt": "adidas Essentials Jogger"
+        "alt": "adidas Essentials 3-Stripes Jogger"
       }
     ],
     "description": "Rahat kesimi, yumuşak kumaşı ve üç bant detayıyla hareketli günlere eşlik eder.",
@@ -3192,7 +3202,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-airmax-gri.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Air Max 90 Essential"
       }
@@ -3263,7 +3273,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-dunk-pembe.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Air Max 270"
       }
@@ -3342,7 +3352,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1551107696-a4b0c5a0d9a2?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-af1-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Blazer Mid 77 Vintage"
       }
@@ -3412,7 +3422,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-af1-yesil.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Cortez Textile"
       }
@@ -3483,7 +3493,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nike-v5-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Pegasus 41 Koşu Ayakkabısı"
       }
@@ -3553,7 +3563,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/live-nike-1.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Vomero 5"
       }
@@ -3617,7 +3627,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/sweat-nike-tech.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Tech Fleece Fermuarlı Hoodie"
       }
@@ -3668,8 +3678,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/category-canta.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/cat-canta.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Heritage Eugene Sırt Çantası"
       }
     ],
@@ -3738,7 +3748,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/terlik-kahve.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Victori One Slide Terlik"
       }
@@ -3754,11 +3764,11 @@
   },
   {
     "id": "ss-050",
-    "slug": "nike-everyday-cushioned-3-lu-corap",
+    "slug": "nike-club-dri-fit-sapka",
     "sku": "SS-0054",
     "brand": "Nike",
     "brandSlug": "nike",
-    "name": "Everyday Cushioned 3’lü Çorap",
+    "name": "Club Dri-FIT Şapka",
     "gender": "Unisex",
     "category": "Aksesuar",
     "categorySlug": "aksesuar",
@@ -3796,12 +3806,12 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/sapka-beyaz.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
-        "alt": "Nike Everyday Cushioned 3’lü Çorap"
+        "alt": "Nike Club Dri-FIT Şapka"
       }
     ],
-    "description": "Dri-FIT teknolojili, ekstra taban destekli 3’lü uzun spor çorap seti.",
+    "description": "Dri-FIT teknolojili, ayarlanabilir arka bantlı günlük spor şapka.",
     "material": "Pamuk / Polyester",
     "tags": [
       "nike",
@@ -3878,7 +3888,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/adidas-samba-siyah-2.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Campus 00s"
       }
@@ -3949,7 +3959,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1518002171953-a080ee817e1f?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/adidas-spezial.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Handball Spezial"
       }
@@ -4027,7 +4037,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/adidas-samba-beyaz-2.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Stan Smith Lux"
       }
@@ -4097,7 +4107,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/adidas-samba-lacivert.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Ultraboost Light Koşu"
       }
@@ -4167,7 +4177,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/adidas-samba-kirmizi.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Supernova Rise"
       }
@@ -4249,7 +4259,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/terlik-adilette.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Adilette 22 Terlik"
       }
@@ -4311,7 +4321,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1578681994506-b8f463449011?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/esofman-haki.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Adicolor Firebird Eşofman Altı"
       }
@@ -4361,8 +4371,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/category-canta.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/live-canta-1.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Adicolor Classic Sırt Çantası"
       }
     ],
@@ -4411,7 +4421,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/live-bere-1.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "adidas Trefoil Fisherman Bere"
       }
@@ -4493,7 +4503,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nb-204-bej.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance 550 Vintage Basketbol"
       }
@@ -4576,7 +4586,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nb-740-yesil.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance 574 Core"
       }
@@ -4646,7 +4656,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nb-1906-gri.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance 1906R"
       }
@@ -4724,7 +4734,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nb-9060-bej.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance 2002R Protection Pack"
       }
@@ -4794,7 +4804,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/nb-530-gri.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance Fresh Foam X 1080v13"
       }
@@ -4857,7 +4867,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1544923246-77307dd654cb?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/sweat-nb-bej.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance Athletics Heavyweight Hoodie"
       }
@@ -4919,7 +4929,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/cat-esofman.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance Athletics Relaxed Jogger"
       }
@@ -4981,7 +4991,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/mont-nb-bej.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "New Balance All Terrain Dolgulu Mont"
       }
@@ -5064,7 +5074,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/vans-oldskool-2.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans Knu Skool"
       }
@@ -5143,7 +5153,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/vans-beyaz.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans Authentic Classic"
       }
@@ -5209,7 +5219,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1502086223501-7ea6ecd79368?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/vans-kahve.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans Classic Slip-On Checkerboard"
       }
@@ -5279,7 +5289,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/ugg-micro-sari.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans MTE Sk8-Hi Waterproof Bot"
       }
@@ -5330,8 +5340,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/category-canta.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/live-canta-2.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans Old Skool Drop V Sırt Çantası"
       }
     ],
@@ -5392,7 +5402,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/tisort-nike-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans Classic Logo Tişört"
       }
@@ -5454,7 +5464,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1603487742131-4160ec999306?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/terlik-gri.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Vans La Costa Slide-On Terlik"
       }
@@ -5524,7 +5534,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/live-converse-1.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Converse Run Star Hike Platform"
       }
@@ -5595,7 +5605,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1471286174890-9c112ffca5b4?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/live-converse-2.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Converse Chuck Taylor All Star Lift Platform"
       }
@@ -5673,7 +5683,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/converse-kahve.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Converse Chuck 70 Low Ox"
       }
@@ -5743,7 +5753,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/ugg-tazz-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Converse Chuck Taylor All Star Lugged 2.0 Bot"
       }
@@ -5814,7 +5824,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1514989940723-e8e51635b782?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/live-converse-3.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Converse One Star Pro Süet"
       }
@@ -5865,8 +5875,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/category-canta.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/live-canta-3.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Converse Go 2 Sırt Çantası"
       }
     ],
@@ -5927,7 +5937,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1576566588028-4147f3842f27?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/sweat-nike-kahve.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Converse Star Chevron Crew Sweatshirt"
       }
@@ -5997,7 +6007,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/puma-capro-beyaz.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma RS-X Efekt PRM"
       }
@@ -6063,7 +6073,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/puma-capro-sport.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma Cali Dream Leather"
       }
@@ -6133,7 +6143,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/puma-speedcat-kahve.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma Velocity Nitro 3 Koşu"
       }
@@ -6200,7 +6210,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1516627145497-ae6968895b74?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/puma-mayze-lth.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma Mayze Classic Platform"
       }
@@ -6262,7 +6272,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/sweat-nike-tech-2.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma Classics Relaxed Hoodie"
       }
@@ -6312,8 +6322,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/category-canta.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/live-canta-4.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Puma Phase Backpack Sırt Çantası"
       }
     ],
@@ -6382,7 +6392,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/lacoste-ayakkabi.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Lacoste Powercourt 2.0 Deri"
       }
@@ -6452,7 +6462,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/ugg-micro-kahve.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Lacoste T-Clip Winter Mid Bot"
       }
@@ -6531,7 +6541,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/lacoste-elite-siyah.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Lacoste L-Spin Deluxe"
       }
@@ -6594,7 +6604,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/tisort-nike-mavi.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Lacoste Classic Fit Petit Pique Polo"
       }
@@ -6644,7 +6654,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1521369909029-2afed882baee?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/live-bere-2.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Lacoste Ribbed Wool Blend Bere"
       }
@@ -6714,8 +6724,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/ugg-classic-bot-krem.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/ugg-ultra-mini.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "UGG Classic Ultra Mini Bot"
       }
     ],
@@ -6785,8 +6795,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/ugg-tazz-krem.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/ugg-tazz-kahve.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "UGG Tazz Platform Kadın Terlik"
       }
     ],
@@ -6855,8 +6865,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/ugg-tasman-kahverengi.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/ugg-tasman-kadin.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "UGG Tasman Kadın Süet Terlik"
       }
     ],
@@ -6925,8 +6935,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/ugg-tasman-siyah.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/ugg-tasman-erkek.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "UGG Neumel Chukka Erkek Bot"
       }
     ],
@@ -6994,8 +7004,8 @@
     ],
     "images": [
       {
-        "url": "/images/superkids/ugg-lifestyle.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "url": "/images/catalog/ugg-classic-mini.jpg",
+        "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "UGG Adirondack III Su Geçirmez Bot"
       }
     ],
@@ -7072,7 +7082,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/salomon-genesis.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Salomon XT-6 Sportstyle"
       }
@@ -7143,7 +7153,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/salomon-spectur.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Salomon ACS Pro"
       }
@@ -7213,7 +7223,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/salomon-pulsar.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Salomon Speedcross 6 Arazi Koşu"
       }
@@ -7282,7 +7292,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1520256862855-398228c41684?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/salomon-aeroglide.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Salomon X Ultra 4 Mid Gore-Tex Bot"
       }
@@ -7352,7 +7362,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1600269452121-4f2416e55c28?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/skechers-gorun.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Skechers Uno Stand on Air"
       }
@@ -7418,7 +7428,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/skechers-dlux.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Skechers D-Lites Biggest Fan"
       }
@@ -7488,7 +7498,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1600185365926-3a2ce3cdb9eb?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/skechers-max.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Skechers Arch Fit 2.0 Yürüyüş"
       }
@@ -7568,7 +7578,7 @@
     ],
     "images": [
       {
-        "url": "https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=960&q=85",
+        "url": "/images/catalog/live-nike-2.jpg",
         "fallback": "data:image/svg+xml,%3Csvg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 640 480\"%3E%3Crect width=\"640\" height=\"480\" fill=\"%23f5f5f5\"/%3E%3Cpath d=\"M150 290h340l-40 65H190z\" fill=\"%23111\"/%3E%3C/svg%3E",
         "alt": "Nike Court Legacy Çocuk Sneaker"
       }

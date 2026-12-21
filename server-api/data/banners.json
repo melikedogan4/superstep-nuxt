@@ -4,8 +4,8 @@
     "eyebrow": "JORDAN",
     "title": "Oyunun dışında da sahne senin.",
     "subtitle": "Jordan enerjisini sokak stiline taşı.",
-    "image": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=2000&q=90",
-    "mobileImage": "https://images.unsplash.com/photo-1552346154-21d32810aba3?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/banner-newdrop.jpg",
+    "mobileImage": "/images/catalog/banner-newdrop.jpg",
     "alt": "Jordan tarzından ilham alan sneaker kampanyası",
     "href": "/marka/nike",
     "ctaLabel": "Koleksiyonu Keşfet"
@@ -15,8 +15,8 @@
     "eyebrow": "NIKE",
     "title": "Her adımda kendi ritmin.",
     "subtitle": "Şehrin temposuna hazır ikonik Nike modelleri.",
-    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=2000&q=90",
-    "mobileImage": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/banner-mont.jpg",
+    "mobileImage": "/images/catalog/banner-mont.jpg",
     "alt": "Nike sneaker kampanyası",
     "href": "/marka/nike",
     "ctaLabel": "Nike Ürünleri"
@@ -26,8 +26,8 @@
     "eyebrow": "VANS",
     "title": "Off the wall. Her gün.",
     "subtitle": "Klasik kaykay stiline yeni bir bakış.",
-    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=2000&q=90",
-    "mobileImage": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=900&q=85",
+    "image": "/images/catalog/banner-yilbasi.jpg",
+    "mobileImage": "/images/catalog/banner-yilbasi.jpg",
     "alt": "Vans sneaker kampanyası",
     "href": "/marka/vans",
     "ctaLabel": "Vans Modelleri"

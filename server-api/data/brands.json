@@ -4,7 +4,7 @@
     "name": "Nike",
     "slug": "nike",
     "logo": "NIKE",
-    "bannerImage": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=1600&q=85",
+    "bannerImage": "/images/catalog/nike-af1-beyaz.jpg",
     "description": "İkonik sneaker mirasını yenilikçi taban teknolojileriyle buluşturan küresel spor markası.",
     "origin": "ABD",
     "featured": true
@@ -14,7 +14,7 @@
     "name": "adidas",
     "slug": "adidas",
     "logo": "adidas",
-    "bannerImage": "https://images.unsplash.com/photo-1608231387042-66d1773070a5?auto=format&fit=crop&w=1600&q=85",
+    "bannerImage": "/images/catalog/adidas-samba-beyaz.jpg",
     "description": "Üç bant mirasıyla teras kültüründen modern şehir stiline uzanan zamansız koleksiyonlar.",
     "origin": "Almanya",
     "featured": true
@@ -24,7 +24,7 @@
     "name": "New Balance",
     "slug": "new-balance",
     "logo": "NEW BALANCE",
-    "bannerImage": "https://images.unsplash.com/photo-1597045566677-8cf032ed6634?auto=format&fit=crop&w=1600&q=85",
+    "bannerImage": "/images/catalog/nb-9060-gri.jpg",
     "description": "Koşu arşivinden gelen konforu katmanlı retro silüetlerle sunan ikonik marka.",
     "origin": "ABD",
     "featured": true
@@ -34,7 +34,7 @@
     "name": "Vans",
     "slug": "vans",
     "logo": "VANS",
-    "bannerImage": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?auto=format&fit=crop&w=1600&q=85",
+    "bannerImage": "/images/catalog/vans-krem.jpg",
     "description": "Kaykay kültürü ve Off The Wall ruhunu waffle tabanlarla yaşatan klasik stil.",
     "origin": "ABD",
     "featured": true
@@ -44,7 +44,7 @@
     "name": "Converse",
     "slug": "converse",
     "logo": "CONVERSE",
-    "bannerImage": "https://images.unsplash.com/photo-1495555961986-6d4c1ecb7be3?auto=format&fit=crop&w=1600&q=85",
+    "bannerImage": "/images/catalog/converse-siyah.jpg",
     "description": "Chuck Taylor mirasıyla nesiller boyu sokak modasının simgesi.",
     "origin": "ABD",
     "featured": true
@@ -54,7 +54,7 @@
     "name": "Puma",
     "slug": "puma",
     "logo": "PUMA",
-    "bannerImage": "https://images.unsplash.com/photo-1556906781-9a412961c28c?auto=format&fit=crop&w=1600&q=85",
+    "bannerImage": "/images/catalog/puma-speedcat-kirmizi.jpg",
     "description": "Motor sporları ve futbol teraslarından ilham alan dinamik tasarımlar.",
     "origin": "Almanya",
     "featured": true
@@ -64,7 +64,7 @@
     "name": "Lacoste",
     "slug": "lacoste",
     "logo": "LACOSTE",
-    "bannerImage": "https://images.unsplash.com/photo-1549298916-b41d501d3772?auto=format&fit=crop&w=1600&q=85",
+    "bannerImage": "/images/catalog/banner-lacoste.jpg",
     "description": "Tenis kortlarından doğan rafine spor şıklığı ve temiz çizgiler.",
     "origin": "Fransa",
     "featured": true
@@ -84,7 +84,7 @@
     "name": "Salomon",
     "slug": "salomon",
     "logo": "SALOMON",
-    "bannerImage": "https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&w=1600&q=85",
+    "bannerImage": "/images/catalog/salomon-genesis.jpg",
     "description": "Dağ sporlarından şehir sokaklarına taşınan teknik trail sneakerlar.",
     "origin": "Fransa",
     "featured": true
