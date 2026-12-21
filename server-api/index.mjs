@@ -532,9 +532,9 @@ app.get('/api/campaigns/:slug', (req, res) => {
   })
 })
 
-// 14. Mağaza listesi (şehir ve konsept filtresi)
+// 14. Mağaza listesi (filtreleme, sıralama ve sayfalama)
 app.get('/api/stores', (req, res) => {
-  const { city, concept, q } = req.query
+  const { city, concept, q, sort = 'city-asc', page = '1', limit = '50' } = req.query
   let list = [...stores]
 
   if (city) {
@@ -546,11 +546,46 @@ app.get('/api/stores', (req, res) => {
   if (q) {
     const queryNorm = normalize(q)
     list = list.filter((s) =>
-      normalize(`${s.name} ${s.city} ${s.district} ${s.address}`).includes(queryNorm)
+      normalize(`${s.name}${s.city} ${s.district}${s.address}`).includes(queryNorm)
     )
   }
 
-  res.json({ success: true, data: list })
+  switch (String(sort)) {
+    case 'name-asc':
+      list.sort((a, b) => a.name.localeCompare(b.name, 'tr'))
+      break
+    case 'name-desc':
+      list.sort((a, b) => b.name.localeCompare(a.name, 'tr'))
+      break
+    case 'city-desc':
+      list.sort((a, b) => b.city.localeCompare(a.city, 'tr') || a.name.localeCompare(b.name, 'tr'))
+      break
+    case 'city-asc':
+    default:
+      list.sort((a, b) => a.city.localeCompare(b.city, 'tr') || a.name.localeCompare(b.name, 'tr'))
+      break
+  }
+
+  const pageNum = Math.max(1, parseInt(String(page), 10) || 1)
+  const limitNum = Math.min(100, Math.max(1, parseInt(String(limit), 10) || 50))
+  const total = list.length
+  const totalPages = Math.max(1, Math.ceil(total / limitNum))
+  const safePage = Math.min(pageNum, totalPages)
+  const start = (safePage - 1) * limitNum
+  const items = list.slice(start, start + limitNum)
+
+  res.json({
+    success: true,
+    data: items,
+    meta: {
+      total,
+      page: safePage,
+      limit: limitNum,
+      totalPages,
+      hasNextPage: safePage < totalPages,
+      hasPrevPage: safePage > 1,
+    },
+  })
 })
 
 // 15. Kupon doğrulama
