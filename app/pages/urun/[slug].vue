@@ -3,9 +3,11 @@ import { computed, onMounted, ref, watch } from 'vue'
 import { useRoute } from 'vue-router'
 import { Heart } from 'lucide-vue-next'
 import type { Product, ProductSize, ProductReview } from '~/types'
+import { useAuthStore } from '../../stores/authStore'
 import { useCatalogApi } from '../../composables/useCatalogApi'
 import { useToast } from '../../composables/useToast'
-import { useProductReviews } from '../../composables/useProductReviews'
+import { useProductReviews, type NewProductReview } from '../../composables/useProductReviews'
+import { useFormValidation } from '../../composables/useFormValidation'
 import { applyPageSeo } from '../../composables/useSeo'
 import { useCartStore } from '../../stores/cartStore'
 import { useFavoritesStore } from '../../stores/favoritesStore'
@@ -16,6 +18,8 @@ import EmptyState from '../../components/atoms/EmptyState.vue'
 import PriceTag from '../../components/atoms/PriceTag.vue'
 import RatingStars from '../../components/atoms/RatingStars.vue'
 import BaseSpinner from '../../components/atoms/BaseSpinner.vue'
+import BaseInput from '../../components/atoms/BaseInput.vue'
+import FormField from '../../components/molecules/FormField.vue'
 import ProductGallery from '../../components/organisms/ProductGallery.vue'
 import ProductGrid from '../../components/organisms/ProductGrid.vue'
 import BreadcrumbNav from '../../components/molecules/BreadcrumbNav.vue'
@@ -30,11 +34,13 @@ interface ProductDetailData {
 
 const route = useRoute()
 const api = useCatalogApi()
+const authStore = useAuthStore()
 const cartStore = useCartStore()
 const favoritesStore = useFavoritesStore()
 const uiStore = useUiStore()
 const toast = useToast()
 const productReviews = useProductReviews()
+const validation = useFormValidation()
 const slug = computed<string>((): string => String(route.params.slug))
 
 const { data, pending, error } = await useAsyncData<ProductDetailData>(
@@ -53,6 +59,12 @@ const product = computed<Product | null>((): Product | null => data.value?.produ
 const relatedProducts = computed<Product[]>((): Product[] => data.value?.relatedProducts ?? [])
 const reviews = ref<ProductReview[]>([])
 const reviewsLoading = ref<boolean>(true)
+const reviewSubmitting = ref<boolean>(false)
+const reviewRating = ref<number>(5)
+const reviewTitle = ref<string>('')
+const reviewComment = ref<string>('')
+const reviewTitleError = ref<string>('')
+const reviewCommentError = ref<string>('')
 const selectedSize = ref<ProductSize['size'] | null>(null)
 const breadcrumbs = computed(() => product.value ? [
   { label: 'Anasayfa', to: '/' },
@@ -66,8 +78,11 @@ watch(product, (nextProduct: Product | null): void => {
 
 async function loadReviews(currentProduct: Product): Promise<void> {
   reviewsLoading.value = true
-  reviews.value = await productReviews.loadProductReviews(currentProduct.id)
-  reviewsLoading.value = false
+  try {
+    reviews.value = await productReviews.loadProductReviews(currentProduct.id)
+  } finally {
+    reviewsLoading.value = false
+  }
 }
 
 watch(product, (nextProduct: Product | null): void => {
@@ -109,6 +124,41 @@ function addToCart(): void {
 function openQuickView(relatedProduct: Product): void {
   uiStore.openQuickView(relatedProduct)
 }
+
+async function submitReview(): Promise<void> {
+  const currentProduct = product.value
+  const currentUser = authStore.user
+  if (!currentProduct || !currentUser) return
+
+  const titleResult = validation.required(reviewTitle.value, 'Başlık')
+  const commentResult = validation.required(reviewComment.value, 'Yorum')
+  reviewTitleError.value = titleResult.valid ? '' : titleResult.message
+  reviewCommentError.value = commentResult.valid ? '' : commentResult.message
+  if (!titleResult.valid || !commentResult.valid) return
+
+  reviewSubmitting.value = true
+  const input: NewProductReview = {
+    productId: currentProduct.id,
+    userId: currentUser.id,
+    userName: currentUser.name,
+    rating: reviewRating.value,
+    title: reviewTitle.value.trim(),
+    comment: reviewComment.value.trim(),
+  }
+
+  try {
+    const createdReview = await productReviews.addProductReview(input)
+    reviews.value = [createdReview, ...reviews.value.filter((review) => review.id !== createdReview.id)]
+    reviewTitle.value = ''
+    reviewComment.value = ''
+    reviewRating.value = 5
+    toast.success('Yorumun kaydedildi.')
+  } catch {
+    toast.error('Yorum kaydedilemedi. Lütfen tekrar dene.')
+  } finally {
+    reviewSubmitting.value = false
+  }
+}
 </script>
 
 <template>
@@ -139,9 +189,25 @@ function openQuickView(relatedProduct: Product): void {
       </div>
       <section class="mt-14 border-t border-neutral-200 pt-8">
         <h2 class="text-xl font-black uppercase">Ürün Yorumları <span class="text-sm font-medium text-neutral-500">({{ product.reviewCount }})</span></h2>
+        <form v-if="authStore.isAuthenticated" class="mt-5 grid gap-4 border border-neutral-200 p-4 sm:grid-cols-2" @submit.prevent="submitReview">
+          <FormField label="Puan" html-for="review-rating" required>
+            <select id="review-rating" v-model.number="reviewRating" class="h-11 border border-neutral-300 bg-white px-3 text-sm outline-none focus:border-black"><option :value="5">5 yıldız</option><option :value="4">4 yıldız</option><option :value="3">3 yıldız</option><option :value="2">2 yıldız</option><option :value="1">1 yıldız</option></select>
+          </FormField>
+          <FormField label="Başlık" html-for="review-title" required :error="reviewTitleError">
+            <BaseInput id="review-title" v-model="reviewTitle" label="" maxlength="100" />
+          </FormField>
+          <FormField label="Yorumun" html-for="review-comment" required :error="reviewCommentError" class="sm:col-span-2">
+            <textarea id="review-comment" v-model="reviewComment" rows="4" maxlength="2000" class="w-full border border-neutral-300 p-3 text-sm outline-none focus:border-black"></textarea>
+          </FormField>
+          <div class="sm:col-span-2"><BaseButton type="submit" :disabled="reviewSubmitting">{{ reviewSubmitting ? 'Gönderiliyor...' : 'Yorumu Gönder' }}</BaseButton></div>
+        </form>
+        <p v-else class="mt-4 text-sm text-neutral-600"><NuxtLink :to="{ path: '/giris', query: { redirect: route.fullPath } }" class="font-bold underline underline-offset-4">Giriş yap</NuxtLink> ve ürün hakkındaki değerlendirmeyi paylaş.</p>
         <div v-if="reviewsLoading" class="grid min-h-24 place-items-center"><BaseSpinner label="Ürün yorumları yükleniyor" /></div>
         <div v-else-if="reviews.length" class="mt-3 divide-y divide-neutral-200">
-          <ReviewCard v-for="review in reviews" :key="review.id" :username="review.userName" :date="review.createdAt" :verified="review.verifiedPurchase" :text="review.comment" :rating="review.rating" />
+          <article v-for="review in reviews" :key="review.id" class="border-b border-neutral-200 py-3">
+            <p v-if="review.title" class="mb-1 text-sm font-bold">{{ review.title }}</p>
+            <ReviewCard :username="review.userName" :date="review.createdAt" :verified="review.verifiedPurchase" :text="review.comment" :rating="review.rating" />
+          </article>
         </div>
         <EmptyState v-else title="Henüz yorum yok" description="Bu ürün için ilk değerlendirmeyi sen paylaşabilirsin." />
       </section>
