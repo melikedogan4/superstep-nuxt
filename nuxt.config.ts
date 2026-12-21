@@ -45,5 +45,10 @@ export default defineNuxtConfig({
     '/hesabim': { ssr: false },
     '/hesabim/**': { ssr: false }
   },
+  nitro: {
+    prerender: {
+      concurrency: 1
+    }
+  },
   devtools: { enabled: true }
 })
