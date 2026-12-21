@@ -356,308 +356,6 @@
     ]
   },
   {
-    "id": "sk-converse-eva-high",
-    "slug": "converse-eva-lift-cocuk-siyah-high",
-    "sku": "SS-0006",
-    "brand": "Converse",
-    "brandSlug": "converse",
-    "name": "Chuck Taylor All Star EVA Lift Çocuk Siyah Sneaker - High",
-    "gender": "Çocuk",
-    "subGender": "Kız Çocuk",
-    "category": "Sneaker",
-    "categorySlug": "sneaker",
-    "price": 2519,
-    "originalPrice": 3599,
-    "discountRate": 30,
-    "isNew": false,
-    "isFeatured": false,
-    "isBestseller": false,
-    "lowestPrice10Days": true,
-    "rating": 4.5,
-    "reviewCount": 107,
-    "colors": [
-      {
-        "name": "Siyah",
-        "hex": "#171717"
-      }
-    ],
-    "sizes": [
-      {
-        "size": 28,
-        "stock": 3
-      },
-      {
-        "size": 29,
-        "stock": 8
-      },
-      {
-        "size": 30,
-        "stock": 8
-      },
-      {
-        "size": 31,
-        "stock": 8
-      },
-      {
-        "size": 32,
-        "stock": 8
-      },
-      {
-        "size": 33,
-        "stock": 3
-      },
-      {
-        "size": 34,
-        "stock": 8
-      },
-      {
-        "size": 35,
-        "stock": 8
-      }
-    ],
-    "images": [
-      {
-        "url": "/images/superkids/converse-eva-lift-high-siyah.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
-        "alt": "Converse EVA Lift High"
-      }
-    ],
-    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
-    "material": "Kanvas / EVA Platform",
-    "tags": [
-      "converse",
-      "sneaker",
-      "cocuk",
-      "kiz-cocuk",
-      "indirimli"
-    ]
-  },
-  {
-    "id": "sk-converse-eva-low",
-    "slug": "converse-eva-lift-cocuk-siyah-low",
-    "sku": "SS-0007",
-    "brand": "Converse",
-    "brandSlug": "converse",
-    "name": "Chuck Taylor All Star Eva Lift Çocuk Siyah Sneaker - Low",
-    "gender": "Çocuk",
-    "subGender": "Kız Çocuk",
-    "category": "Sneaker",
-    "categorySlug": "sneaker",
-    "price": 2309,
-    "originalPrice": 3299,
-    "discountRate": 30,
-    "isNew": false,
-    "isFeatured": false,
-    "isBestseller": false,
-    "lowestPrice10Days": true,
-    "rating": 4.4,
-    "reviewCount": 126,
-    "colors": [
-      {
-        "name": "Siyah",
-        "hex": "#171717"
-      }
-    ],
-    "sizes": [
-      {
-        "size": 28,
-        "stock": 3
-      },
-      {
-        "size": 29,
-        "stock": 8
-      },
-      {
-        "size": 30,
-        "stock": 8
-      },
-      {
-        "size": 31,
-        "stock": 8
-      },
-      {
-        "size": 32,
-        "stock": 8
-      },
-      {
-        "size": 33,
-        "stock": 3
-      },
-      {
-        "size": 34,
-        "stock": 8
-      },
-      {
-        "size": 35,
-        "stock": 8
-      }
-    ],
-    "images": [
-      {
-        "url": "/images/superkids/converse-eva-lift-low-siyah.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
-        "alt": "Converse EVA Lift Low"
-      }
-    ],
-    "description": "Alçak bilekli Converse EVA Lift çocuk sneaker modeli.",
-    "material": "Kanvas / EVA Taban",
-    "tags": [
-      "converse",
-      "sneaker",
-      "cocuk",
-      "kiz-cocuk",
-      "indirimli"
-    ]
-  },
-  {
-    "id": "sk-converse-baby-pink",
-    "slug": "converse-chuck-taylor-bebek-pembe-sneaker",
-    "sku": "SS-0008",
-    "brand": "Converse",
-    "brandSlug": "converse",
-    "name": "Chuck Taylor All Star Bebek Pembe Sneaker",
-    "gender": "Çocuk",
-    "subGender": "Kız Çocuk",
-    "category": "Sneaker",
-    "categorySlug": "sneaker",
-    "price": 2999,
-    "originalPrice": 2999,
-    "discountRate": 0,
-    "isNew": false,
-    "isFeatured": false,
-    "isBestseller": false,
-    "rating": 4.3,
-    "reviewCount": 145,
-    "colors": [
-      {
-        "name": "Pembe",
-        "hex": "#e8a4b2"
-      }
-    ],
-    "sizes": [
-      {
-        "size": 18,
-        "stock": 3
-      },
-      {
-        "size": 19,
-        "stock": 8
-      },
-      {
-        "size": 20,
-        "stock": 8
-      },
-      {
-        "size": 21,
-        "stock": 8
-      },
-      {
-        "size": 22,
-        "stock": 8
-      },
-      {
-        "size": 23,
-        "stock": 3
-      },
-      {
-        "size": 24,
-        "stock": 8
-      }
-    ],
-    "images": [
-      {
-        "url": "/images/superkids/converse-bebek-pembe.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
-        "alt": "Converse Bebek Pembe"
-      }
-    ],
-    "description": "Kanvas saya ve ikonik yıldız bilek etiketiyle Converse bebek sneaker.",
-    "material": "Kanvas",
-    "tags": [
-      "converse",
-      "sneaker",
-      "cocuk",
-      "kiz-cocuk"
-    ]
-  },
-  {
-    "id": "sk-converse-red-high",
-    "slug": "converse-chuck-taylor-cocuk-kirmizi-sneaker",
-    "sku": "SS-0009",
-    "brand": "Converse",
-    "brandSlug": "converse",
-    "name": "Chuck Taylor All Star Kırmızı Çocuk Sneaker",
-    "gender": "Çocuk",
-    "subGender": "Erkek Çocuk",
-    "category": "Sneaker",
-    "categorySlug": "sneaker",
-    "price": 2379,
-    "originalPrice": 3399,
-    "discountRate": 30,
-    "isNew": false,
-    "isFeatured": false,
-    "isBestseller": false,
-    "lowestPrice10Days": true,
-    "rating": 4.2,
-    "reviewCount": 19,
-    "colors": [
-      {
-        "name": "Kırmızı",
-        "hex": "#c83d42"
-      }
-    ],
-    "sizes": [
-      {
-        "size": 28,
-        "stock": 3
-      },
-      {
-        "size": 29,
-        "stock": 8
-      },
-      {
-        "size": 30,
-        "stock": 8
-      },
-      {
-        "size": 31,
-        "stock": 8
-      },
-      {
-        "size": 32,
-        "stock": 8
-      },
-      {
-        "size": 33,
-        "stock": 3
-      },
-      {
-        "size": 34,
-        "stock": 8
-      },
-      {
-        "size": 35,
-        "stock": 8
-      }
-    ],
-    "images": [
-      {
-        "url": "/images/superkids/converse-cocuk-kirmizi.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
-        "alt": "Converse Kırmızı Çocuk"
-      }
-    ],
-    "description": "Converse Chuck Taylor All Star çocuk sneaker, klasik yüksek bilek tasarımı.",
-    "material": "Kanvas / Kauçuk Taban",
-    "tags": [
-      "converse",
-      "sneaker",
-      "cocuk",
-      "erkek-cocuk",
-      "indirimli"
-    ]
-  },
-  {
     "id": "sk-new-balance-9060",
     "slug": "new-balance-9060-lifestyle-cocuk-siyah",
     "sku": "SS-0010",
@@ -867,218 +565,6 @@
       "cocuk",
       "kiz-cocuk",
       "indirimli"
-    ]
-  },
-  {
-    "id": "sk-puma-rebound",
-    "slug": "puma-rebound-v6-low-cocuk-beyaz",
-    "sku": "SS-0013",
-    "brand": "Puma",
-    "brandSlug": "puma",
-    "name": "Rebound V6 Low Çocuk Beyaz Spor Ayakkabı",
-    "gender": "Çocuk",
-    "subGender": "Erkek Çocuk",
-    "category": "Sneaker",
-    "categorySlug": "sneaker",
-    "price": 3099,
-    "originalPrice": 3099,
-    "discountRate": 0,
-    "isNew": false,
-    "isFeatured": false,
-    "isBestseller": false,
-    "rating": 4.6,
-    "reviewCount": 95,
-    "colors": [
-      {
-        "name": "Beyaz",
-        "hex": "#f5f5f5"
-      }
-    ],
-    "sizes": [
-      {
-        "size": 28,
-        "stock": 3
-      },
-      {
-        "size": 29,
-        "stock": 8
-      },
-      {
-        "size": 30,
-        "stock": 8
-      },
-      {
-        "size": 31,
-        "stock": 8
-      },
-      {
-        "size": 32,
-        "stock": 8
-      },
-      {
-        "size": 33,
-        "stock": 3
-      },
-      {
-        "size": 34,
-        "stock": 8
-      }
-    ],
-    "images": [
-      {
-        "url": "/images/superkids/puma-rebound-cocuk-beyaz.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
-        "alt": "Puma Rebound V6 Çocuk"
-      }
-    ],
-    "description": "Günlük kullanım için Puma Rebound V6 Low çocuk sneaker.",
-    "material": "Sentetik Deri",
-    "tags": [
-      "puma",
-      "sneaker",
-      "cocuk",
-      "erkek-cocuk"
-    ]
-  },
-  {
-    "id": "sk-vans-old-skool-v",
-    "slug": "vans-uy-old-skool-v-cocuk-siyah",
-    "sku": "SS-0014",
-    "brand": "Vans",
-    "brandSlug": "vans",
-    "name": "Uy Old Skool V Çocuk Siyah Sneaker",
-    "gender": "Çocuk",
-    "subGender": "Erkek Çocuk",
-    "category": "Sneaker",
-    "categorySlug": "sneaker",
-    "price": 1699,
-    "originalPrice": 3399,
-    "discountRate": 50,
-    "isNew": false,
-    "isFeatured": false,
-    "isBestseller": true,
-    "lowestPrice10Days": true,
-    "rating": 4.5,
-    "reviewCount": 114,
-    "colors": [
-      {
-        "name": "Siyah",
-        "hex": "#171717"
-      }
-    ],
-    "sizes": [
-      {
-        "size": 28,
-        "stock": 3
-      },
-      {
-        "size": 29,
-        "stock": 8
-      },
-      {
-        "size": 30,
-        "stock": 8
-      },
-      {
-        "size": 31,
-        "stock": 8
-      },
-      {
-        "size": 32,
-        "stock": 8
-      },
-      {
-        "size": 33,
-        "stock": 3
-      },
-      {
-        "size": 34,
-        "stock": 8
-      }
-    ],
-    "images": [
-      {
-        "url": "/images/superkids/vans-old-skool-v-cocuk-siyah.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
-        "alt": "Vans Old Skool V Çocuk"
-      }
-    ],
-    "description": "Vans çocuk Old Skool V sneaker, pratik cırt cırtlı kapama.",
-    "material": "Kanvas / Süet",
-    "tags": [
-      "vans",
-      "sneaker",
-      "cocuk",
-      "erkek-cocuk",
-      "indirimli",
-      "cok-satan"
-    ]
-  },
-  {
-    "id": "sk-igor-verona",
-    "slug": "igor-verona-bebek-pembe-bot",
-    "sku": "SS-0015",
-    "brand": "Igor",
-    "brandSlug": "igor",
-    "name": "Verona Bebek Pembe Bot",
-    "gender": "Çocuk",
-    "subGender": "Kız Çocuk",
-    "category": "Bot",
-    "categorySlug": "bot",
-    "price": 1999,
-    "originalPrice": 1999,
-    "discountRate": 0,
-    "isNew": false,
-    "isFeatured": false,
-    "isBestseller": false,
-    "rating": 4.4,
-    "reviewCount": 133,
-    "colors": [
-      {
-        "name": "Pembe",
-        "hex": "#e8a4b2"
-      }
-    ],
-    "sizes": [
-      {
-        "size": 20,
-        "stock": 3
-      },
-      {
-        "size": 21,
-        "stock": 8
-      },
-      {
-        "size": 22,
-        "stock": 8
-      },
-      {
-        "size": 23,
-        "stock": 8
-      },
-      {
-        "size": 24,
-        "stock": 8
-      },
-      {
-        "size": 25,
-        "stock": 3
-      }
-    ],
-    "images": [
-      {
-        "url": "/images/superkids/igor-verona-bebek-pembe.jpg",
-        "fallback": "/images/superkids/banner-avantajli.jpg",
-        "alt": "Igor Verona Bebek Bot"
-      }
-    ],
-    "description": "Suya dayanıklı esnek yapısıyla Igor Verona bebek botu.",
-    "material": "PVC Su Geçirmez",
-    "tags": [
-      "igor",
-      "bot",
-      "cocuk",
-      "kiz-cocuk"
     ]
   },
   {
@@ -7725,78 +7211,2966 @@
     ]
   },
   {
-    "id": "ss-108",
-    "slug": "igor-splash-cocuk-yagmur-botu",
-    "sku": "SS-0112",
+    "id": "igor-kids-1",
+    "slug": "igor-mendi-pinguino-cocuk-gri-bot",
+    "sku": "SS-0015",
     "brand": "Igor",
     "brandSlug": "igor",
-    "name": "Splash Çocuk Yağmur Botu",
+    "name": "Igor Mendi Pinguino Çocuk Gri Bot",
     "gender": "Çocuk",
-    "subGender": "Erkek Çocuk",
+    "subGender": "Kız Çocuk",
     "category": "Bot",
     "categorySlug": "bot",
-    "price": 1849,
-    "originalPrice": 2199,
-    "discountRate": 16,
+    "price": 2649,
+    "originalPrice": 2649,
+    "discountRate": 0,
     "isNew": false,
-    "isFeatured": false,
+    "isFeatured": true,
     "isBestseller": false,
-    "rating": 4.3,
-    "reviewCount": 91,
+    "rating": 4.4,
+    "reviewCount": 133,
     "colors": [
       {
-        "name": "Lacivert",
-        "hex": "#202e4a"
-      },
-      {
-        "name": "Sarı",
-        "hex": "#e2b93b"
+        "name": "Gri",
+        "hex": "#6b7280"
       }
     ],
     "sizes": [
       {
-        "size": 24,
+        "size": 20,
         "stock": 3
+      },
+      {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 8
+      },
+      {
+        "size": 24,
+        "stock": 8
       },
       {
         "size": 25,
-        "stock": 8
-      },
+        "stock": 3
+      }
+    ],
+    "images": [
       {
-        "size": 26,
-        "stock": 8
-      },
+        "url": "/images/superkids/igor-mendi-pinguino-gri.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Igor Mendi Pinguino Çocuk Gri Bot"
+      }
+    ],
+    "description": "Suya dayanıklı esnek yapısıyla Igor Verona bebek botu.",
+    "material": "PVC Su Geçirmez",
+    "tags": [
+      "igor",
+      "bot",
+      "cocuk",
+      "kiz-cocuk"
+    ],
+    "lowestPrice10Days": false
+  },
+  {
+    "id": "igor-kids-2",
+    "slug": "igor-mendi-jirafa-cocuk-sari-bot",
+    "sku": "SS-0015",
+    "brand": "Igor",
+    "brandSlug": "igor",
+    "name": "Igor Mendi Jirafa Çocuk Sarı Bot",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 2649,
+    "originalPrice": 2649,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 133,
+    "colors": [
       {
-        "size": 27,
-        "stock": 8
-      },
+        "name": "Sarı",
+        "hex": "#d97706"
+      }
+    ],
+    "sizes": [
       {
-        "size": 28,
-        "stock": 8
-      },
-      {
-        "size": 29,
+        "size": 20,
         "stock": 3
       },
       {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 8
+      },
+      {
+        "size": 24,
+        "stock": 8
+      },
+      {
+        "size": 25,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/igor-mendi-jirafa-sari.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Igor Mendi Jirafa Çocuk Sarı Bot"
+      }
+    ],
+    "description": "Suya dayanıklı esnek yapısıyla Igor Verona bebek botu.",
+    "material": "PVC Su Geçirmez",
+    "tags": [
+      "igor",
+      "bot",
+      "cocuk",
+      "kiz-cocuk"
+    ],
+    "lowestPrice10Days": false
+  },
+  {
+    "id": "igor-kids-3",
+    "slug": "igor-verona-borreguito-kurklu-bebek-pembe-bot",
+    "sku": "SS-0015",
+    "brand": "Igor",
+    "brandSlug": "igor",
+    "name": "Igor Verona Borreguito Kürklü Bebek Pembe Bot",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 2399,
+    "originalPrice": 2399,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 133,
+    "colors": [
+      {
+        "name": "Pembe",
+        "hex": "#f4a6b8"
+      },
+      {
+        "name": "Mavi",
+        "hex": "#2563eb"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 20,
+        "stock": 3
+      },
+      {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 8
+      },
+      {
+        "size": 24,
+        "stock": 8
+      },
+      {
+        "size": 25,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/igor-verona-borreguito-pembe.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Igor Verona Borreguito Kürklü Bebek Pembe Bot"
+      }
+    ],
+    "description": "Suya dayanıklı esnek yapısıyla Igor Verona bebek botu.",
+    "material": "PVC Su Geçirmez",
+    "tags": [
+      "igor",
+      "bot",
+      "cocuk",
+      "kiz-cocuk"
+    ],
+    "lowestPrice10Days": false
+  },
+  {
+    "id": "igor-kids-4",
+    "slug": "igor-verona-borreguito-kurklu-bebek-mavi-bot",
+    "sku": "SS-0015",
+    "brand": "Igor",
+    "brandSlug": "igor",
+    "name": "Igor Verona Borreguito Kürklü Bebek Mavi Bot",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 2399,
+    "originalPrice": 2399,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 133,
+    "colors": [
+      {
+        "name": "Mavi",
+        "hex": "#2563eb"
+      },
+      {
+        "name": "Pembe",
+        "hex": "#f4a6b8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 20,
+        "stock": 3
+      },
+      {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 8
+      },
+      {
+        "size": 24,
+        "stock": 8
+      },
+      {
+        "size": 25,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/igor-verona-borreguito-mavi.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Igor Verona Borreguito Kürklü Bebek Mavi Bot"
+      }
+    ],
+    "description": "Suya dayanıklı esnek yapısıyla Igor Verona bebek botu.",
+    "material": "PVC Su Geçirmez",
+    "tags": [
+      "igor",
+      "bot",
+      "cocuk",
+      "kiz-cocuk"
+    ],
+    "lowestPrice10Days": false
+  },
+  {
+    "id": "igor-kids-5",
+    "slug": "igor-verona-bebek-pembe-bot",
+    "sku": "SS-0015",
+    "brand": "Igor",
+    "brandSlug": "igor",
+    "name": "Igor Verona Bebek Pembe Bot",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 1999,
+    "originalPrice": 1999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 133,
+    "colors": [
+      {
+        "name": "Pembe",
+        "hex": "#f4a6b8"
+      },
+      {
+        "name": "Gri",
+        "hex": "#6b7280"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 20,
+        "stock": 3
+      },
+      {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 8
+      },
+      {
+        "size": 24,
+        "stock": 8
+      },
+      {
+        "size": 25,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/igor-verona-pembe.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Igor Verona Bebek Pembe Bot"
+      }
+    ],
+    "description": "Suya dayanıklı esnek yapısıyla Igor Verona bebek botu.",
+    "material": "PVC Su Geçirmez",
+    "tags": [
+      "igor",
+      "bot",
+      "cocuk",
+      "kiz-cocuk"
+    ],
+    "lowestPrice10Days": false
+  },
+  {
+    "id": "igor-kids-6",
+    "slug": "igor-verona-bebek-gri-bot",
+    "sku": "SS-0015",
+    "brand": "Igor",
+    "brandSlug": "igor",
+    "name": "Igor Verona Bebek Gri Bot",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Bot",
+    "categorySlug": "bot",
+    "price": 1999,
+    "originalPrice": 1999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "rating": 4.4,
+    "reviewCount": 133,
+    "colors": [
+      {
+        "name": "Gri",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Pembe",
+        "hex": "#f4a6b8"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 20,
+        "stock": 3
+      },
+      {
+        "size": 21,
+        "stock": 8
+      },
+      {
+        "size": 22,
+        "stock": 8
+      },
+      {
+        "size": 23,
+        "stock": 8
+      },
+      {
+        "size": 24,
+        "stock": 8
+      },
+      {
+        "size": 25,
+        "stock": 3
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/igor-verona-gri.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Igor Verona Bebek Gri Bot"
+      }
+    ],
+    "description": "Suya dayanıklı esnek yapısıyla Igor Verona bebek botu.",
+    "material": "PVC Su Geçirmez",
+    "tags": [
+      "igor",
+      "bot",
+      "cocuk",
+      "kiz-cocuk"
+    ],
+    "lowestPrice10Days": false
+  },
+  {
+    "id": "kids-converse-1",
+    "slug": "converse-chuck-taylor-eva-lift-hi-siyah",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star EVA Lift Çocuk Siyah Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2519,
+    "originalPrice": 3599,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
         "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
         "stock": 8
       }
     ],
     "images": [
       {
-        "url": "/images/superkids/category-bot.jpg",
+        "url": "/images/superkids/kids-converse-1.jpg",
         "fallback": "/images/superkids/banner-avantajli.jpg",
-        "alt": "Igor Splash Çocuk Yağmur Botu"
+        "alt": "Converse Chuck Taylor All Star EVA Lift Çocuk Siyah Sneaker"
       }
     ],
-    "description": "Esnek su geçirmez dış yüzey ve kaymaz tabanıyla yağmurlu günlerin neşesi.",
-    "material": "Su Geçirmez PVC",
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
     "tags": [
-      "igor",
-      "bot",
+      "converse",
+      "sneaker",
       "cocuk",
-      "erkek-cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-2",
+    "slug": "converse-chuck-taylor-eva-lift-low-siyah",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Eva Lift Çocuk Siyah Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2309,
+    "originalPrice": 3299,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-2.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Eva Lift Çocuk Siyah Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-3",
+    "slug": "converse-chuck-taylor-bebek-pembe",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Bebek Pembe Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2999,
+    "originalPrice": 2999,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": false,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-3.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Bebek Pembe Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-4",
+    "slug": "converse-chuck-taylor-high-kirmizi",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star High Kırmızı Çocuk Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2379,
+    "originalPrice": 3399,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-4.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star High Kırmızı Çocuk Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-5",
+    "slug": "converse-chuck-taylor-bebek-kirmizi",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Bebek Kırmızı Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2099,
+    "originalPrice": 2999,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-5.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Bebek Kırmızı Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-6",
+    "slug": "converse-chuck-taylor-hi-lacivert",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Hi Çocuk Lacivert Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2379,
+    "originalPrice": 3399,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-6.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Hi Çocuk Lacivert Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-7",
+    "slug": "converse-chuck-taylor-cocuk-mavi",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Çocuk Mavi Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2239,
+    "originalPrice": 3199,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-7.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Çocuk Mavi Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-8",
+    "slug": "converse-chuck-taylor-cocuk-pembe",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Çocuk Pembe Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2239,
+    "originalPrice": 3199,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-8.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Çocuk Pembe Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-9",
+    "slug": "converse-chuck-taylor-cocuk-kirmizi",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Çocuk Kırmızı Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2239,
+    "originalPrice": 3199,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-9.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Çocuk Kırmızı Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-10",
+    "slug": "converse-chuck-taylor-hi-bebek-beyaz",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Hi Bebek Beyaz Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2589,
+    "originalPrice": 3699,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-10.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Hi Bebek Beyaz Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-11",
+    "slug": "converse-chuck-taylor-cocuk-beyaz",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Çocuk Beyaz Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 3499,
+    "originalPrice": 3499,
+    "discountRate": 0,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": false,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-11.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Çocuk Beyaz Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-converse-12",
+    "slug": "converse-chuck-taylor-bebek-beyaz",
+    "sku": "SS-0006",
+    "brand": "Converse",
+    "brandSlug": "converse",
+    "name": "Converse Chuck Taylor All Star Bebek Beyaz Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2309,
+    "originalPrice": 3299,
+    "discountRate": 30,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-converse-12.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Converse Chuck Taylor All Star Bebek Beyaz Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-13",
+    "slug": "puma-rebound-v6-low-cocuk-beyaz",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Rebound V6 Low Çocuk Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1550,
+    "originalPrice": 3099,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f3f4f6"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#1e3a8a"
+      },
+      {
+        "name": "Kırmızı",
+        "hex": "#dc2626"
+      },
+      {
+        "name": "Pembe",
+        "hex": "#f472b6"
+      },
+      {
+        "name": "Gri",
+        "hex": "#6b7280"
+      },
+      {
+        "name": "Yeşil",
+        "hex": "#16a34a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-1.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Rebound V6 Low Çocuk Beyaz Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-14",
+    "slug": "puma-rebl-ac-ps-cocuk-beyaz-siyah",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Reb-L Ac+ Ps Çocuk Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1450,
+    "originalPrice": 2899,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f3f4f6"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#1e3a8a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-2.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Reb-L Ac+ Ps Çocuk Beyaz Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-15",
+    "slug": "puma-speedcat-og-v-cocuk-siyah",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Speedcat Og V Çocuk Siyah Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2150,
+    "originalPrice": 4299,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f3f4f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-3.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Speedcat Og V Çocuk Siyah Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-16",
+    "slug": "puma-caven-20-hotwheels-cocuk-siyah",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Caven 2.0 Hotwheelsac+Ps Çocuk Siyah Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2149,
+    "originalPrice": 4299,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-4.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Caven 2.0 Hotwheelsac+Ps Çocuk Siyah Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-17",
+    "slug": "puma-caven-20-hotwheels-bebek-beyaz",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Caven 2.0 Hotwheelsac Bebek Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 2149,
+    "originalPrice": 4299,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-5.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Caven 2.0 Hotwheelsac Bebek Beyaz Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-18",
+    "slug": "puma-anzarun-vivid-ac-cocuk-pembe",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Anzarun Vivid Ac Çocuk Pembe Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1250,
+    "originalPrice": 2499,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f3f4f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-6.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Anzarun Vivid Ac Çocuk Pembe Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-19",
+    "slug": "puma-anzarun-vivid-ac-cocuk-lacivert",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Anzarun Vivid Ac Çocuk Lacivert Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1250,
+    "originalPrice": 2499,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f3f4f6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-7.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Anzarun Vivid Ac Çocuk Lacivert Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-20",
+    "slug": "puma-smash-30-hearty-cocuk-beyaz",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Smash 3.0 Hearty Çocuk Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1350,
+    "originalPrice": 2699,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-8.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Smash 3.0 Hearty Çocuk Beyaz Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-21",
+    "slug": "puma-rebl-ac-ps-cocuk-beyaz-pembe",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Reb-L Ac+ Ps Çocuk Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1450,
+    "originalPrice": 2899,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f3f4f6"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#1e3a8a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-9.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Reb-L Ac+ Ps Çocuk Beyaz Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-22",
+    "slug": "puma-smash-30-dino-cocuk-beyaz",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Smash 3.0 Dino Çocuk Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1350,
+    "originalPrice": 2699,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-10.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Smash 3.0 Dino Çocuk Beyaz Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-23",
+    "slug": "puma-smash-30-badges-cocuk-beyaz",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Smash 3.0 Badges Çocuk Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1350,
+    "originalPrice": 2699,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f3f4f6"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#1e3a8a"
+      },
+      {
+        "name": "Kırmızı",
+        "hex": "#dc2626"
+      },
+      {
+        "name": "Pembe",
+        "hex": "#f472b6"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-11.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Smash 3.0 Badges Çocuk Beyaz Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-puma-24",
+    "slug": "puma-milenio-tech-lt-cocuk-gri",
+    "sku": "SS-0006",
+    "brand": "Puma",
+    "brandSlug": "puma",
+    "name": "Puma Milenio Tech Lt Çocuk Gri Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1850,
+    "originalPrice": 3699,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      },
+      {
+        "name": "Beyaz",
+        "hex": "#f3f4f6"
+      },
+      {
+        "name": "Lacivert",
+        "hex": "#1e3a8a"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-puma-12.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Puma Milenio Tech Lt Çocuk Gri Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-vans-25",
+    "slug": "vans-uy-old-skool-v-cocuk-siyah",
+    "sku": "SS-0006",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Vans Uy Old Skool V Çocuk Siyah Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1699,
+    "originalPrice": 3399,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-vans-1.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Uy Old Skool V Çocuk Siyah Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-vans-26",
+    "slug": "vans-jr-old-skool-v-cocuk-siyah",
+    "sku": "SS-0006",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Vans Jr Old Skool V Çocuk Siyah Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1999,
+    "originalPrice": 3999,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-vans-2.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Jr Old Skool V Çocuk Siyah Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-vans-27",
+    "slug": "vans-old-skool-cocuk-lacivert",
+    "sku": "SS-0006",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Vans Old Skool Çocuk Lacivert Sneaker",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1699,
+    "originalPrice": 3399,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-vans-3.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Old Skool Çocuk Lacivert Sneaker"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-vans-28",
+    "slug": "vans-mary-jane-bebek-mavi-babet",
+    "sku": "SS-0006",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Vans Mary Jane Bebek Mavi Babet",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1100,
+    "originalPrice": 1319,
+    "discountRate": 17,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-vans-4.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Mary Jane Bebek Mavi Babet"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-vans-29",
+    "slug": "vans-sk8-mid-reissue-cocuk-siyah",
+    "sku": "SS-0006",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Vans Sk-8 Mid Reissue Çocuk Siyah Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1849,
+    "originalPrice": 3699,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-vans-5.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Sk-8 Mid Reissue Çocuk Siyah Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-vans-30",
+    "slug": "vans-pizza-me-ss-cocuk-siyah-tshirt",
+    "sku": "SS-0006",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Vans Pizza Me Ss Çocuk Siyah T-Shirt",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Giyim",
+    "categorySlug": "giyim",
+    "price": 749,
+    "originalPrice": 1125,
+    "discountRate": 33,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-vans-6.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Pizza Me Ss Çocuk Siyah T-Shirt"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-vans-31",
+    "slug": "vans-primary-checkerboard-cocuk-sort",
+    "sku": "SS-0006",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Vans Primary Checkerboard Çocuk Siyah Deniz Şortu",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Giyim",
+    "categorySlug": "giyim",
+    "price": 799,
+    "originalPrice": 1599,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-vans-7.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Primary Checkerboard Çocuk Siyah Deniz Şortu"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
+      "indirimli"
+    ]
+  },
+  {
+    "id": "kids-vans-32",
+    "slug": "vans-slip-on-v-crib-bebek-beyaz",
+    "sku": "SS-0006",
+    "brand": "Vans",
+    "brandSlug": "vans",
+    "name": "Vans Slip On V-Crib Checkered Bebek Beyaz Spor Ayakkabı",
+    "gender": "Çocuk",
+    "subGender": "Kız Çocuk",
+    "category": "Sneaker",
+    "categorySlug": "sneaker",
+    "price": 1499,
+    "originalPrice": 2999,
+    "discountRate": 50,
+    "isNew": false,
+    "isFeatured": true,
+    "isBestseller": false,
+    "lowestPrice10Days": true,
+    "rating": 4.5,
+    "reviewCount": 107,
+    "colors": [
+      {
+        "name": "Siyah",
+        "hex": "#111827"
+      }
+    ],
+    "sizes": [
+      {
+        "size": 28,
+        "stock": 3
+      },
+      {
+        "size": 29,
+        "stock": 8
+      },
+      {
+        "size": 30,
+        "stock": 8
+      },
+      {
+        "size": 31,
+        "stock": 8
+      },
+      {
+        "size": 32,
+        "stock": 8
+      },
+      {
+        "size": 33,
+        "stock": 3
+      },
+      {
+        "size": 34,
+        "stock": 8
+      },
+      {
+        "size": 35,
+        "stock": 8
+      }
+    ],
+    "images": [
+      {
+        "url": "/images/superkids/kids-vans-8.jpg",
+        "fallback": "/images/superkids/banner-avantajli.jpg",
+        "alt": "Vans Slip On V-Crib Checkered Bebek Beyaz Spor Ayakkabı"
+      }
+    ],
+    "description": "Yüksek bilekli Converse EVA Lift çocuk sneaker modeli.",
+    "material": "Kanvas / EVA Platform",
+    "tags": [
+      "converse",
+      "sneaker",
+      "cocuk",
+      "kiz-cocuk",
       "indirimli"
     ]
   }

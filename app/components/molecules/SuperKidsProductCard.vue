@@ -1,13 +1,16 @@
 <script setup lang="ts">
+import { computed } from 'vue'
 import { Heart, Plus } from 'lucide-vue-next'
 import { RouterLink } from 'vue-router'
 import type { Product } from '~/types'
 
-withDefaults(defineProps<{
+const props = withDefaults(defineProps<{
   product: Product
   favorite?: boolean
+  showCartDiscount?: boolean
 }>(), {
   favorite: false,
+  showCartDiscount: false,
 })
 
 const emit = defineEmits<{
@@ -15,28 +18,75 @@ const emit = defineEmits<{
   'add-to-cart': [product: Product]
 }>()
 
-const currency = new Intl.NumberFormat('tr-TR', { style: 'currency', currency: 'TRY', maximumFractionDigits: 0 })
+const numFormat = new Intl.NumberFormat('tr-TR', { maximumFractionDigits: 0 })
+const formatPrice = (value: number): string => `${numFormat.format(value)} TL`
+const cartDiscountPrice = computed<number>((): number => Math.floor(props.product.price * 0.85))
 </script>
 
 <template>
-  <article class="w-[min(68vw,220px)] shrink-0 snap-start text-left sm:w-[220px]">
-    <div class="relative aspect-square overflow-hidden rounded-xl bg-[#f7f7f7]">
+  <article class="w-[235px] shrink-0 snap-start text-left sm:w-[252px] lg:w-[260px]">
+    <div class="relative aspect-square overflow-hidden rounded-md bg-[#f5f5f5]">
       <RouterLink :to="`/urun/${product.slug}`" class="block size-full">
-        <img :src="product.images[0]?.url" :alt="`${product.brand} ${product.name}`" class="size-full object-contain p-3" />
+        <img :src="product.images[0]?.url" :alt="`${product.brand} ${product.name}`" class="size-full object-contain p-3 transition-transform duration-300 hover:scale-[1.03]" />
       </RouterLink>
-      <span v-if="product.discountRate" class="absolute left-2 top-2 bg-rose-600 px-2 py-1 text-[10px] font-bold text-white">%{{ product.discountRate }}</span>
-      <button type="button" class="absolute right-2 top-2 grid size-8 place-items-center rounded-full bg-white" :aria-label="favorite ? 'Favoriden çıkar' : 'Favoriye ekle'" :aria-pressed="favorite" @click="emit('toggle-favorite', product)"><Heart :size="17" :fill="favorite ? 'currentColor' : 'none'" /></button>
-      <span class="absolute bottom-2 left-2 rounded-full bg-white/90 px-2 py-1 text-[10px] font-semibold">{{ product.colors.length }} renk</span>
-      <button type="button" class="absolute bottom-2 right-2 grid size-9 place-items-center rounded-full bg-black text-white hover:bg-neutral-700" :aria-label="`${product.name} sepete ekle`" @click="emit('add-to-cart', product)"><Plus :size="19" /></button>
+
+      <button
+        type="button"
+        class="absolute right-2.5 top-2.5 grid size-8 cursor-pointer place-items-center text-neutral-900 transition-transform hover:scale-110"
+        :aria-label="favorite ? 'Favoriden çıkar' : 'Favoriye ekle'"
+        :aria-pressed="favorite"
+        @click="emit('toggle-favorite', product)"
+      >
+        <Heart :size="19" :stroke-width="1.6" :fill="favorite ? 'currentColor' : 'none'" />
+      </button>
+
+      <span
+        v-if="product.colors.length > 1"
+        class="absolute bottom-2.5 left-2.5 inline-flex items-center gap-1.5 rounded-full bg-white px-2 py-0.5 text-[10px] font-semibold text-neutral-700 shadow-xs"
+      >
+        <span class="size-3 rounded-full bg-gradient-to-tr from-rose-500 via-amber-400 to-sky-500" />
+        {{ product.colors.length }}
+      </span>
+
+      <button
+        type="button"
+        class="absolute bottom-2.5 right-2.5 grid size-8 cursor-pointer place-items-center rounded-full bg-neutral-900 text-white transition-colors hover:bg-neutral-700"
+        :aria-label="`${product.name} sepete ekle`"
+        @click="emit('add-to-cart', product)"
+      >
+        <Plus :size="17" />
+      </button>
     </div>
+
     <div class="pt-3">
-      <p class="text-[10px] font-bold uppercase tracking-wide text-neutral-500">{{ product.brand }}</p>
-      <RouterLink :to="`/urun/${product.slug}`" class="mt-1 block min-h-10 text-xs leading-5 text-neutral-800">{{ product.name }}</RouterLink>
-      <div class="mt-1 flex flex-wrap items-baseline gap-x-2 gap-y-1">
-        <span class="text-sm font-bold" :class="product.discountRate ? 'text-rose-600' : 'text-black'">{{ currency.format(product.price) }}</span>
-        <span v-if="product.originalPrice > product.price" class="text-xs text-neutral-400 line-through">{{ currency.format(product.originalPrice) }}</span>
+      <p class="text-xs font-bold text-neutral-950">{{ product.brand }}</p>
+      <RouterLink :to="`/urun/${product.slug}`" class="mt-0.5 line-clamp-2 min-h-9 text-xs leading-4 text-neutral-600 hover:text-black">
+        {{ product.name }}
+      </RouterLink>
+
+      <div class="mt-2 flex flex-wrap items-baseline gap-x-2 gap-y-0.5">
+        <span v-if="product.discountRate" class="text-[11px] font-bold text-rose-600">
+          ▾ %{{ product.discountRate }}
+        </span>
+        <span v-if="product.originalPrice > product.price" class="text-xs text-neutral-400 line-through">
+          {{ formatPrice(product.originalPrice) }}
+        </span>
+        <span class="text-sm font-bold" :class="product.discountRate && !showCartDiscount ? 'text-rose-600' : 'text-neutral-950'">
+          {{ formatPrice(product.price) }}
+        </span>
       </div>
-      <p v-if="product.lowestPrice10Days" class="mt-1 text-[10px] font-semibold leading-4 text-rose-600">Son 10 Günün En Düşük Fiyatı</p>
+
+      <p v-if="product.lowestPrice10Days" class="mt-1 flex items-center gap-1 text-[10px] font-medium leading-4 text-rose-600">
+        <svg class="size-3 shrink-0" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M2 5l4 4 3-3 5 5" />
+          <path d="M10.5 11H14V7.5" />
+        </svg>
+        <span>Son 10 Günün En Düşük Fiyatı</span>
+      </p>
+
+      <p v-if="showCartDiscount && product.discountRate" class="mt-1 text-[11px] font-semibold leading-4 text-neutral-900">
+        SEPETTE EK %15 İNDİRİM : <span class="font-bold text-rose-600">{{ formatPrice(cartDiscountPrice) }}</span>
+      </p>
     </div>
   </article>
 </template>
