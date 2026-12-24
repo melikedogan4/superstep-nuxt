@@ -83,7 +83,7 @@ function nextItems(): void {
 </script>
 
 <template>
-  <section class="mx-auto max-w-[1440px] px-5 py-10 sm:px-8 lg:py-14">
+  <section class="mx-auto max-w-[1440px] px-6 py-10 sm:px-9 lg:px-8 lg:py-14">
     <div class="mb-6 flex items-center justify-between gap-4">
       <h2 class="text-2xl font-black sm:text-3xl">Sezonun Trend Koleksiyonları</h2>
       <div class="flex items-center gap-6 text-sm font-bold">
@@ -123,7 +123,7 @@ function nextItems(): void {
     </RouterLink>
 
     <!-- Alt satir: Solda baslik/CTA, sagda kaydirmali 4'lu (toplam 6) gercek urun kartlari -->
-    <div class="mt-8 grid grid-cols-1 items-center gap-6 lg:grid-cols-[260px_minmax(0,1fr)]">
+    <div class="mt-6 grid grid-cols-1 items-center gap-6 sm:mt-8 sm:grid-cols-[195px_minmax(0,1fr)] md:grid-cols-[225px_minmax(0,1fr)] lg:grid-cols-[260px_minmax(0,1fr)]">
       <div>
         <p class="text-xs font-bold uppercase tracking-wider text-neutral-500">{{ currentConfig.eyebrow }}</p>
         <h3 class="mt-2 text-2xl font-black text-neutral-950 sm:text-[28px]">{{ currentConfig.title }}</h3>
@@ -137,12 +137,12 @@ function nextItems(): void {
       </div>
 
       <div class="relative">
-        <div class="grid grid-cols-2 gap-4 sm:grid-cols-4">
+        <div class="no-scrollbar flex gap-3.5 overflow-x-auto scroll-smooth pb-1 lg:grid lg:grid-cols-4 lg:gap-4 lg:overflow-visible lg:pb-0">
           <RouterLink
             v-for="item in visibleItems"
             :key="item.id"
             :to="item.to"
-            class="group block"
+            class="group block w-[56vw] shrink-0 sm:w-[calc((100%-14px)/2)] lg:w-auto"
           >
             <div class="aspect-square overflow-hidden rounded-xl bg-[#f5f5f5] p-3">
               <img
@@ -159,7 +159,7 @@ function nextItems(): void {
         <button
           type="button"
           aria-label="Sonraki modeller"
-          class="absolute right-2 top-[38%] hidden size-9 cursor-pointer items-center justify-center rounded-full bg-neutral-900/90 text-white shadow-md transition-transform hover:scale-105 sm:flex"
+          class="absolute right-2 top-[38%] flex size-9 cursor-pointer items-center justify-center rounded-md bg-[#1a1a1a]/90 text-white shadow-md transition-transform hover:scale-105 lg:rounded-full"
           @click="nextItems"
         >
           →
@@ -168,3 +168,8 @@ function nextItems(): void {
     </div>
   </section>
 </template>
+
+<style scoped>
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>

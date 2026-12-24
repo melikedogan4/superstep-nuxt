@@ -65,7 +65,7 @@ function toggleFavorite(product: Product): void {
     <HeroSlider />
 
     <!-- 2. Lacoste %25 + Ceket & Mont Koleksiyonu + Yilbasi Hediye Rehberi -->
-    <section class="mx-auto max-w-[1440px] space-y-5 px-5 pt-1 sm:px-8">
+    <section class="mx-auto max-w-[1440px] space-y-9 px-6 pt-16 sm:space-y-11 sm:px-9 sm:pt-20 lg:space-y-5 lg:px-8 lg:pt-1">
       <RouterLink to="/marka/lacoste" class="block overflow-hidden rounded-2xl">
         <img src="/images/catalog/banner-lacoste.jpg" alt="Lacoste Seçili Ürünlerde %25 İndirim" class="block h-auto w-full" />
       </RouterLink>
@@ -88,7 +88,7 @@ function toggleFavorite(product: Product): void {
     </div>
 
     <!-- 4. Mobil Uygulama %15 + SuperKids Bannerlari -->
-    <section class="mx-auto max-w-[1440px] space-y-5 px-5 pt-8 sm:px-8">
+    <section class="mx-auto max-w-[1440px] space-y-9 px-6 pt-12 sm:space-y-10 sm:px-9 sm:pt-14 lg:space-y-5 lg:px-8 lg:pt-8">
       <RouterLink to="/kampanyalar" class="block overflow-hidden rounded-2xl">
         <img src="/images/catalog/home-banner-app15.jpg" alt="Mobil Uygulamaya Özel Seçili Ürünlerde %15 İndirim" class="block h-auto w-full" />
       </RouterLink>
@@ -101,7 +101,7 @@ function toggleFavorite(product: Product): void {
     <BrandShowcase />
 
     <!-- 6. NEW DROP Banner -->
-    <section class="mx-auto max-w-[1440px] px-5 pb-4 sm:px-8">
+    <section class="mx-auto max-w-[1440px] px-6 pb-8 pt-4 sm:px-9 sm:pb-10 lg:px-8 lg:pb-4 lg:pt-0">
       <RouterLink to="/arama?q=yeni" class="block overflow-hidden rounded-2xl">
         <img src="/images/catalog/banner-newdrop.jpg" alt="New Drop Yeni Gelen Modelleri Keşfet" class="block h-auto w-full" />
       </RouterLink>
@@ -114,8 +114,8 @@ function toggleFavorite(product: Product): void {
     <CategoryStrip />
 
     <!-- 9. Markalar / Kampanyalar / SuperKids 3'lu Kartlar (hemen Kategorilere Goz At altinda) -->
-    <section class="mx-auto max-w-[1440px] px-5 pt-2 sm:px-8">
-      <div class="grid grid-cols-1 gap-4 md:grid-cols-3">
+    <section class="mx-auto max-w-[1440px] px-6 pt-6 sm:px-9 sm:pt-8 lg:px-8 lg:pt-2">
+      <div class="grid grid-cols-1 gap-3.5 min-[480px]:grid-cols-3 sm:gap-4 lg:gap-4">
         <RouterLink
           v-for="item in bottomHighlights"
           :key="item.title"
@@ -127,14 +127,14 @@ function toggleFavorite(product: Product): void {
             :alt="item.title"
             class="block h-auto w-full transition-transform duration-500 group-hover:scale-[1.02]"
           />
-          <span class="pointer-events-none absolute inset-x-0 bottom-5 text-center text-2xl font-bold text-white drop-shadow-sm lg:bottom-7 lg:text-[26px]">{{ item.title }}</span>
+          <span class="pointer-events-none absolute inset-x-0 bottom-3.5 text-center text-lg font-bold text-white drop-shadow-sm min-[480px]:text-base sm:bottom-4 sm:text-xl md:text-2xl lg:bottom-7 lg:text-[26px]">{{ item.title }}</span>
         </RouterLink>
       </div>
     </section>
 
     <!-- 10. Kolay Iade / Teslimat / Guvenli Odeme + 4'lu Marka Seridi -->
     <section class="mt-14 bg-white">
-      <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-8 px-5 py-10 text-center sm:grid-cols-3 sm:px-8">
+      <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-6 px-4 py-8 text-center sm:grid-cols-3 sm:gap-4 sm:px-6 lg:gap-8 lg:px-8 lg:py-10">
         <div v-for="trust in trustItems" :key="trust.key" class="flex flex-col items-center px-4">
           <div class="flex items-center justify-center gap-2">
             <svg
@@ -181,17 +181,17 @@ function toggleFavorite(product: Product): void {
               <path d="M12 3 5 6v6c0 4.5 3 7.8 7 9 4-1.2 7-4.5 7-9V6l-7-3Z" />
               <path d="m9.5 12 1.8 1.8 3.5-3.6" />
             </svg>
-            <h3 class="text-lg font-bold text-neutral-950">{{ trust.title }}</h3>
+            <h3 class="text-[15px] font-bold text-neutral-950 sm:text-base lg:text-lg">{{ trust.title }}</h3>
           </div>
-          <p class="mt-2 max-w-[245px] text-[13px] leading-5 text-neutral-700">{{ trust.detail }}</p>
+          <p class="mt-2 max-w-[245px] text-[12px] leading-5 text-neutral-700 lg:text-[13px]">{{ trust.detail }}</p>
         </div>
       </div>
 
       <div class="bg-[#f8f8f8] py-10">
-        <div class="mx-auto grid max-w-[1440px] grid-cols-1 gap-y-8 px-5 sm:grid-cols-2 sm:px-8 lg:grid-cols-4 lg:divide-x lg:divide-neutral-200">
+        <div class="mx-auto grid max-w-[1440px] grid-cols-1 divide-y divide-neutral-200 px-5 sm:px-8 lg:grid-cols-4 lg:divide-x lg:divide-y-0">
           <RouterLink
             to="/"
-            class="flex flex-col items-center justify-center px-6 py-2 text-center transition-opacity hover:opacity-80"
+            class="flex flex-col items-center justify-center px-6 py-7 text-center transition-opacity hover:opacity-80 first:pt-2 last:pb-2 lg:py-2"
           >
             <span class="text-[24px] font-extrabold tracking-tight text-[#d71920]">SuperStep</span>
             <p class="mt-4 max-w-[255px] text-[13px] leading-5 text-neutral-700">
@@ -201,7 +201,7 @@ function toggleFavorite(product: Product): void {
 
           <RouterLink
             to="/superkids"
-            class="flex flex-col items-center justify-center px-6 py-2 text-center transition-opacity hover:opacity-80"
+            class="flex flex-col items-center justify-center px-6 py-7 text-center transition-opacity hover:opacity-80 first:pt-2 last:pb-2 lg:py-2"
           >
             <span class="inline-flex items-center gap-1">
               <span class="text-[24px] font-extrabold tracking-tight text-[#d71920]">Super</span>
@@ -219,7 +219,7 @@ function toggleFavorite(product: Product): void {
 
           <RouterLink
             to="/kategori/giyim"
-            class="flex flex-col items-center justify-center px-6 py-2 text-center transition-opacity hover:opacity-80"
+            class="flex flex-col items-center justify-center px-6 py-7 text-center transition-opacity hover:opacity-80 first:pt-2 last:pb-2 lg:py-2"
           >
             <span class="inline-flex items-baseline gap-1.5">
               <span class="text-[15px] font-extrabold tracking-tight text-neutral-950">House of</span>
@@ -232,7 +232,7 @@ function toggleFavorite(product: Product): void {
 
           <RouterLink
             to="/kategori/sneaker"
-            class="flex flex-col items-center justify-center px-6 py-2 text-center transition-opacity hover:opacity-80"
+            class="flex flex-col items-center justify-center px-6 py-7 text-center transition-opacity hover:opacity-80 first:pt-2 last:pb-2 lg:py-2"
           >
             <span class="inline-flex items-center gap-1.5">
               <span class="text-[24px] font-extrabold tracking-tight text-neutral-950">HeartBeat</span>

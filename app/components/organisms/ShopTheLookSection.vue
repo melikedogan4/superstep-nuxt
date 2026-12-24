@@ -41,7 +41,7 @@ onMounted(() => {
 
 <template>
   <section class="bg-white py-4 sm:py-6">
-    <div class="mx-auto max-w-[1440px] px-5 sm:px-8">
+    <div class="mx-auto max-w-[1440px] px-6 sm:px-9 lg:px-8">
       <h2 class="text-[24px] font-semibold tracking-tight text-neutral-950 sm:text-[28px]">
         Kombinlerle Tarzını Yarat
       </h2>
@@ -56,7 +56,7 @@ onMounted(() => {
             v-for="look in CART_LOOK_CARDS"
             :key="look.id"
             :to="look.to"
-            class="group relative block aspect-[3840/4660] w-[78vw] shrink-0 overflow-hidden rounded-xl bg-neutral-100 sm:w-[calc((100%-16px)/2.15)] lg:w-[calc((100%-32px)/2.45)]"
+            class="group relative block aspect-[3840/4660] w-[72vw] shrink-0 overflow-hidden rounded-xl bg-neutral-100 sm:w-[calc((100%-24px)/2.25)] lg:w-[calc((100%-32px)/2.45)]"
           >
             <img
               :src="look.image"
@@ -88,7 +88,7 @@ onMounted(() => {
           v-if="canScrollLeft"
           type="button"
           aria-label="Önceki kombinler"
-          class="absolute left-3 top-1/2 z-10 hidden size-9 -translate-y-1/2 cursor-pointer place-items-center rounded-lg bg-[#1a1a1a]/90 text-white shadow-md transition-colors hover:bg-black md:grid"
+          class="absolute left-3 top-1/2 z-10 hidden size-9 -translate-y-1/2 cursor-pointer place-items-center rounded-lg bg-[#1a1a1a]/90 text-white shadow-md transition-colors hover:bg-black sm:grid"
           @click="scrollByDir(-1)"
         >
           <ArrowLeft :size="16" :stroke-width="1.8" />
@@ -98,7 +98,7 @@ onMounted(() => {
           v-if="canScrollRight"
           type="button"
           aria-label="Sonraki kombinler"
-          class="absolute right-3 top-1/2 z-10 hidden size-9 -translate-y-1/2 cursor-pointer place-items-center rounded-lg bg-[#1a1a1a]/90 text-white shadow-md transition-colors hover:bg-black md:grid"
+          class="absolute right-3 top-1/2 z-10 hidden size-9 -translate-y-1/2 cursor-pointer place-items-center rounded-lg bg-[#1a1a1a]/90 text-white shadow-md transition-colors hover:bg-black sm:grid"
           @click="scrollByDir(1)"
         >
           <ArrowRight :size="16" :stroke-width="1.8" />

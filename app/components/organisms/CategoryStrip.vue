@@ -1,4 +1,11 @@
 <script setup lang="ts">
+import { ref as vueRef } from 'vue'
+const catTrackRef = vueRef<HTMLElement | null>(null)
+function scrollCategoriesRight(): void {
+  const el = catTrackRef.value
+  if (!el) return
+  el.scrollBy({ left: Math.max(240, Math.floor(el.clientWidth * 0.7)), behavior: 'smooth' })
+}
 import { computed, ref } from 'vue'
 
 interface CategoryCard {
@@ -33,7 +40,7 @@ const visibleCategories = computed<CategoryCard[]>((): CategoryCard[] => categor
 </script>
 
 <template>
-  <section class="mx-auto max-w-[1440px] px-5 py-10 sm:px-8 lg:py-14">
+  <section class="mx-auto max-w-[1440px] px-6 py-10 sm:px-9 lg:px-8 lg:py-14">
     <div class="mb-6 flex items-center justify-between gap-4">
       <h2 class="text-2xl font-black sm:text-3xl">Kategorilere Göz At</h2>
       <div class="flex items-center gap-5 text-sm font-bold">
@@ -56,12 +63,16 @@ const visibleCategories = computed<CategoryCard[]>((): CategoryCard[] => categor
       </div>
     </div>
 
-    <div class="grid grid-cols-2 gap-4 sm:grid-cols-3 lg:grid-cols-6">
+    <div class="relative">
+      <div
+        ref="catTrackRef"
+        class="no-scrollbar flex gap-3.5 overflow-x-auto scroll-smooth pb-1 lg:grid lg:grid-cols-6 lg:gap-4 lg:overflow-visible lg:pb-0"
+      >
       <RouterLink
         v-for="category in visibleCategories"
         :key="category.id"
         :to="{ path: `/kategori/${category.slug}`, query: { gender } }"
-        class="group block"
+        class="group block w-[42vw] shrink-0 sm:w-[calc((100%-36px)/3.35)] lg:w-auto"
       >
         <div class="aspect-square overflow-hidden rounded-xl bg-[#f5f5f5] p-2">
           <img
@@ -72,6 +83,20 @@ const visibleCategories = computed<CategoryCard[]>((): CategoryCard[] => categor
         </div>
         <p class="mt-3 text-center text-sm font-bold text-neutral-900">{{ category.name }}</p>
       </RouterLink>
+      </div>
+      <button
+        type="button"
+        aria-label="Sonraki kategoriler"
+        class="absolute right-2 top-[38%] grid size-9 cursor-pointer place-items-center rounded-md bg-[#1a1a1a]/90 text-white shadow-md transition-colors hover:bg-black lg:hidden"
+        @click="scrollCategoriesRight"
+      >
+        →
+      </button>
     </div>
   </section>
 </template>
+
+<style scoped>
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+</style>

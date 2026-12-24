@@ -12,6 +12,11 @@ interface FooterGroup {
 }
 
 const selectedCountry = ref<string>('TR')
+const openGroups = ref<Record<string, boolean>>({})
+
+function toggleGroup(title: string): void {
+  openGroups.value[title] = !openGroups.value[title]
+}
 
 const groups: FooterGroup[] = [
   {
@@ -85,10 +90,22 @@ const groups: FooterGroup[] = [
 <template>
   <footer class="bg-[#191919] text-white">
     <div class="mx-auto max-w-[1440px] px-5 pt-12 pb-10 sm:px-8">
-      <!-- Ust 5 Sutun -->
-      <div class="grid grid-cols-1 gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-5">
+      <!-- Ust 5 Sutun (mobil/tablette akordeon, masaustunde 5 sutun) -->
+      <div class="grid grid-cols-1 divide-y divide-white/10 lg:grid-cols-5 lg:gap-x-8 lg:gap-y-10 lg:divide-y-0">
         <div v-for="group in groups" :key="group.title">
-          <h2 class="mb-5 text-[15px] font-bold text-white">{{ group.title }}</h2>
+          <button
+            type="button"
+            class="flex w-full cursor-pointer items-center justify-between py-4 text-left text-[15px] font-medium text-white lg:hidden"
+            :aria-expanded="Boolean(openGroups[group.title])"
+            @click="toggleGroup(group.title)"
+          >
+            <span>{{ group.title }}</span>
+            <span class="text-xl font-light leading-none text-white/90">{{ openGroups[group.title] ? '−' : '+' }}</span>
+          </button>
+
+          <h2 class="mb-5 hidden text-[15px] font-bold text-white lg:block">{{ group.title }}</h2>
+
+          <div :class="openGroups[group.title] ? 'block pb-5' : 'hidden lg:block'">
           <ul class="space-y-2.5">
             <li v-for="link in group.links" :key="link.label">
               <RouterLink
@@ -126,6 +143,7 @@ const groups: FooterGroup[] = [
                 ETBİS'e Kayıtlıdır.
               </span>
             </div>
+          </div>
           </div>
         </div>
       </div>

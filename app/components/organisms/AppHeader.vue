@@ -924,6 +924,58 @@ function closeCartMenuNow(): void {
 }
 
 watch(() => route.fullPath, closeCartMenuNow)
+
+const mobileOpenSections = ref<Record<string, boolean>>({})
+const mobileOpenSubSections = ref<Record<string, boolean>>({})
+
+function getMobileMegaData(label: string): MegaMenuData | null {
+  const upper = label.toLocaleUpperCase('tr-TR')
+  if (upper === 'TREND MODELLER') return null
+  const source = channel.value === 'kids' ? kidsMegaMenus : megaMenus
+  if (source[label]) return source[label]
+  if (source[upper]) return source[upper]
+  const foundKey = Object.keys(source).find(
+    (k) => k.toLocaleUpperCase('tr-TR') === upper
+  )
+  return foundKey ? (source[foundKey] ?? null) : null
+}
+
+function isMobileBrandMenu(label: string): boolean {
+  const data = getMobileMegaData(label)
+  return data?.layout === 'superstep-brands' || data?.layout === 'brands'
+}
+
+function getMobileColumns(label: string): MegaColumn[] {
+  return getMobileMegaData(label)?.columns || []
+}
+
+function getMobileBrandItems(label: string): MegaLink[] {
+  const data = getMobileMegaData(label)
+  if (!data) return []
+  const list =
+    data.layout === 'superstep-brands'
+      ? superstepBrandColumns.flatMap((col) => col.items)
+      : data.layout === 'brands'
+        ? kidsBrandColumns.flat()
+        : []
+  const hasAll = list.some((item) => item.label.toLocaleLowerCase('tr-TR') === 'tüm markalar')
+  return hasAll ? list : [...list, { label: 'Tüm Markalar', to: '/markalar' }]
+}
+
+function toggleMobileSection(label: string): void {
+  mobileOpenSections.value[label] = !mobileOpenSections.value[label]
+}
+
+function toggleMobileSubSection(key: string): void {
+  mobileOpenSubSections.value[key] = !mobileOpenSubSections.value[key]
+}
+
+watch(menuOpen, (isOpen) => {
+  if (!isOpen) {
+    mobileOpenSections.value = {}
+    mobileOpenSubSections.value = {}
+  }
+})
 </script>
 
 <template>
@@ -939,7 +991,7 @@ watch(() => route.fullPath, closeCartMenuNow)
       <div class="bg-black px-4 py-2 text-center text-[10px] font-bold text-white sm:text-xs">APP'e Özel Seçili Ürünlerde %15 İndirim! Kupon Kodu: APP15</div>
     </template>
 
-    <div class="mx-auto hidden max-w-[1440px] items-center justify-between bg-white px-4 pb-0.5 pt-2 text-[11px] font-medium text-neutral-800 sm:flex sm:px-8">
+    <div class="mx-auto hidden max-w-[1440px] items-center justify-between bg-white px-4 pb-0.5 pt-2 text-[11px] font-medium text-neutral-800 xl:flex xl:px-8">
       <nav class="inline-flex items-center gap-1 rounded-full bg-[#f5f5f5] p-1" aria-label="Grup markaları">
         <RouterLink to="/" class="flex h-7 items-center rounded-full px-3.5 transition-colors" :class="channel === 'superstep' ? 'bg-white shadow-[0_1px_3px_rgba(0,0,0,0.08)]' : 'hover:bg-white/60'"><img src="/images/brands/logo-superstep.svg" alt="SuperStep" class="h-[13px] w-auto object-contain" /></RouterLink>
         <RouterLink to="/superkids" class="flex h-7 items-center rounded-full px-3.5 transition-colors" :class="channel === 'kids' ? 'bg-white shadow-[0_1px_3px_rgba(0,0,0,0.08)]' : 'hover:bg-white/60'"><img src="/images/superkids/logo-superkids.png" alt="SuperKids" class="h-[16px] w-auto object-contain" /></RouterLink>
@@ -950,12 +1002,12 @@ watch(() => route.fullPath, closeCartMenuNow)
     </div>
 
     <div class="mx-auto flex min-h-[44px] pb-0.5 pt-0.5 max-w-[1440px] items-center gap-2 px-4 sm:px-8">
-      <button type="button" class="grid size-10 shrink-0 place-items-center md:hidden" aria-label="Menüyü aç" @click="menuOpen = true"><Menu :size="22" /></button>
+      <button type="button" class="grid size-10 shrink-0 place-items-center xl:hidden" aria-label="Menüyü aç" @click="menuOpen = true"><Menu :size="22" /></button>
       <RouterLink :to="logoTo" class="shrink-0 text-[23px] font-black uppercase tracking-[0.08em]" :class="channel === 'kids' ? 'text-sky-600' : ''" @click="closeMegaNow">
         <template v-if="channel === 'kids'"><img src="/images/superkids/logo-superkids.png" alt="Super KIDS" class="h-10 w-[155px] object-contain object-left" /></template>
         <template v-else-if="channel === 'house'"><img src="/images/brands/logo-house-of-superstep.svg" alt="House of SuperStep" class="block h-[21px] w-auto object-contain object-left" /></template>
         <template v-else-if="channel === 'heartbeat'"><img src="/images/heartbeat/logo-heartbeat.svg" alt="HeartBeat" class="block h-[25px] w-auto object-contain object-left" /></template>
-        <template v-else><img src="/images/brands/logo-superstep-main.svg" alt="SuperStep" class="block h-[27px] w-auto object-contain object-left" /></template>
+        <template v-else><img src="/images/brands/logo-superstep-main.svg" alt="SuperStep" class="block h-[21px] w-auto object-contain object-left sm:h-[23px] xl:h-[27px]" /></template>
       </RouterLink>
 
       <nav class="hidden flex-1 items-center justify-center gap-6 xl:flex" aria-label="Ana menü">
@@ -1020,7 +1072,7 @@ watch(() => route.fullPath, closeCartMenuNow)
               @mouseenter="openAccountMenu"
               @mouseleave="scheduleCloseAccountMenu"
             >
-              <div class="w-[310px] rounded-2xl border border-neutral-100 bg-white p-5 shadow-[0_10px_34px_rgba(0,0,0,0.12)]">
+              <div class="w-[280px] sm:w-[310px] rounded-2xl border border-neutral-100 bg-white p-5 shadow-[0_10px_34px_rgba(0,0,0,0.12)]">
                 <template v-if="!authStore.isAuthenticated">
                   <RouterLink
                     to="/giris"
@@ -1121,7 +1173,7 @@ watch(() => route.fullPath, closeCartMenuNow)
               @mouseenter="openCartMenu"
               @mouseleave="scheduleCloseCartMenu"
             >
-              <div class="w-[370px] rounded-2xl border border-neutral-100 bg-white p-6 shadow-[0_10px_34px_rgba(0,0,0,0.12)]">
+              <div class="w-[370px] max-w-[calc(100vw-24px)] rounded-2xl border border-neutral-100 bg-white p-6 shadow-[0_10px_34px_rgba(0,0,0,0.12)]">
                 <div class="flex items-center justify-between gap-4">
                   <p class="text-[20px] font-bold tracking-tight text-neutral-950">
                     Sepetim({{ cartStore.itemCount }} ürün)
@@ -1411,7 +1463,221 @@ watch(() => route.fullPath, closeCartMenuNow)
     </Transition>
 
     <SearchOverlay :open="searchOpen" :channel="channel" :products="productStore.products" @close="searchOpen = false" />
-    <div v-if="menuOpen" class="fixed inset-0 z-50 bg-black/40 md:hidden" @click.self="menuOpen = false"><nav class="h-full w-[min(84vw,360px)] bg-white p-5" aria-label="Mobil menü"><div class="mb-7 flex items-center justify-between"><RouterLink :to="logoTo" class="text-xl font-black " @click="menuOpen = false">{{ logoLabel }}</RouterLink><button type="button" class="grid size-10 place-items-center" aria-label="Menüyü kapat" @click="menuOpen = false"><X :size="22" /></button></div><RouterLink v-for="link in links" :key="link.label" :to="link.to" class="block border-b border-neutral-200 py-4 text-sm font-normal " :class="link.sale ? 'text-rose-600' : ''" @click="menuOpen = false">{{ link.label.toLocaleUpperCase('tr-TR') }}</RouterLink></nav></div>
+    <div v-if="menuOpen" class="fixed inset-0 z-50 bg-black/55 xl:hidden" @click.self="menuOpen = false">
+      <div class="relative flex h-full w-[min(82vw,375px)] flex-col bg-white shadow-2xl">
+        <!-- Sag Dis Kenara Yapisik X Kapatma Sekmesi -->
+        <button
+          type="button"
+          class="absolute left-full top-0 z-10 grid h-[54px] w-[50px] cursor-pointer place-items-center rounded-r-xl bg-white text-neutral-900 shadow-md transition-colors hover:bg-neutral-50"
+          aria-label="Menüyü kapat"
+          @click="menuOpen = false"
+        >
+          <X :size="18" :stroke-width="1.6" />
+        </button>
+
+        <!-- Ust Arama Kutusu + 2x2 Grup Markalari -->
+        <div class="shrink-0 px-5 pt-6">
+          <button
+            type="button"
+            class="flex h-[54px] w-full cursor-pointer items-center gap-3 rounded-[10px] border border-neutral-400 bg-white px-4 text-left transition-colors hover:border-neutral-700"
+            @click="menuOpen = false; searchOpen = true"
+          >
+            <Search :size="21" :stroke-width="1.5" class="shrink-0 text-neutral-900" />
+            <span class="truncate text-[13.5px] font-normal text-neutral-400">
+              Kategori, Ürün, Marka veya Sayfa Ara
+            </span>
+          </button>
+
+          <div class="mt-5 grid grid-cols-2 gap-3">
+            <RouterLink
+              to="/"
+              class="flex h-[40px] items-center justify-center rounded-full px-3 transition-colors"
+              :class="channel === 'superstep' ? 'border border-neutral-950 bg-white' : 'border border-transparent bg-[#f7f7f7] hover:bg-neutral-100'"
+              @click="menuOpen = false"
+            >
+              <img src="/images/brands/logo-superstep.svg" alt="SuperStep" class="h-[14px] w-auto object-contain" />
+            </RouterLink>
+            <RouterLink
+              to="/superkids"
+              class="flex h-[40px] items-center justify-center rounded-full px-3 transition-colors"
+              :class="channel === 'kids' ? 'border border-neutral-950 bg-white' : 'border border-transparent bg-[#f7f7f7] hover:bg-neutral-100'"
+              @click="menuOpen = false"
+            >
+              <img src="/images/superkids/logo-superkids.png" alt="SuperKids" class="h-[16px] w-auto object-contain" />
+            </RouterLink>
+            <RouterLink
+              to="/house-of-superstep"
+              class="flex h-[40px] items-center justify-center rounded-full px-3 transition-colors"
+              :class="channel === 'house' ? 'border border-neutral-950 bg-white' : 'border border-transparent bg-[#f7f7f7] hover:bg-neutral-100'"
+              @click="menuOpen = false"
+            >
+              <img src="/images/brands/logo-house-of-superstep.svg" alt="House of SuperStep" class="h-[13px] w-auto object-contain" />
+            </RouterLink>
+            <RouterLink
+              to="/heartbeat"
+              class="flex h-[40px] items-center justify-center rounded-full px-3 transition-colors"
+              :class="channel === 'heartbeat' ? 'border border-neutral-950 bg-white' : 'border border-transparent bg-[#f7f7f7] hover:bg-neutral-100'"
+              @click="menuOpen = false"
+            >
+              <img src="/images/heartbeat/logo-heartbeat.svg" alt="HeartBeat" class="h-[15px] w-auto object-contain" />
+            </RouterLink>
+          </div>
+        </div>
+
+        <!-- Cizgisiz Kategori Listesi (+ Acilir Alt Basliklar) -->
+        <nav class="mt-4 flex-1 overflow-y-auto px-5 pb-4" aria-label="Mobil menü">
+          <div v-for="link in links" :key="link.label">
+            <div class="flex items-center justify-between">
+              <RouterLink
+                :to="link.to"
+                class="flex-1 py-3.5 text-[15px] font-normal tracking-[0.01em] transition-colors"
+                :class="link.sale ? 'text-[#c8102e]' : 'text-neutral-950 hover:text-black'"
+                @click="menuOpen = false"
+              >
+                {{ link.label.toLocaleUpperCase('tr-TR') }}
+              </RouterLink>
+
+              <button
+                v-if="getMobileMegaData(link.label)"
+                type="button"
+                class="grid size-9 shrink-0 cursor-pointer place-items-center text-neutral-900 transition-opacity hover:opacity-60"
+                :aria-label="link.label + ' alt başlıklarını aç'"
+                :aria-expanded="Boolean(mobileOpenSections[link.label])"
+                @click="toggleMobileSection(link.label)"
+              >
+                <svg
+                  class="size-[15px]"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.6"
+                  stroke-linecap="round"
+                  aria-hidden="true"
+                >
+                  <path d="M12 5v14M5 12h14" />
+                </svg>
+              </button>
+            </div>
+
+            <!-- 1. Seviye Alt Basliklar -->
+            <div
+              v-if="mobileOpenSections[link.label] && getMobileMegaData(link.label)"
+              class="pb-2 pl-4"
+            >
+              <!-- MARKALAR listesi -->
+              <template v-if="isMobileBrandMenu(link.label)">
+                <RouterLink
+                  v-for="brandItem in getMobileBrandItems(link.label)"
+                  :key="brandItem.label"
+                  :to="brandItem.to"
+                  class="block py-3 text-[15px] font-normal text-neutral-950 transition-colors hover:text-black"
+                  @click="menuOpen = false"
+                >
+                  {{ brandItem.label }}
+                </RouterLink>
+              </template>
+
+              <!-- KADIN / ERKEK / COCUK / GIYIM / INDIRIM alt basliklari -->
+              <template v-else>
+                <div
+                  v-for="col in getMobileColumns(link.label)"
+                  :key="col.title"
+                >
+                  <button
+                    type="button"
+                    class="flex w-full cursor-pointer items-center justify-between py-3 pr-3 text-left text-[15px] font-normal text-neutral-950 transition-colors hover:text-black"
+                    :aria-expanded="Boolean(mobileOpenSubSections[link.label + ':' + col.title])"
+                    @click="toggleMobileSubSection(link.label + ':' + col.title)"
+                  >
+                    <span>{{ col.title }}</span>
+                    <svg
+                      class="size-[15px] shrink-0 text-neutral-900"
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                      stroke-linecap="round"
+                      aria-hidden="true"
+                    >
+                      <path d="M12 5v14M5 12h14" />
+                    </svg>
+                  </button>
+
+                  <!-- 2. Seviye Alt Linkler -->
+                  <div
+                    v-if="mobileOpenSubSections[link.label + ':' + col.title]"
+                    class="pb-2 pl-4"
+                  >
+                    <RouterLink
+                      v-for="subLink in col.links"
+                      :key="subLink.label"
+                      :to="subLink.to"
+                      class="block py-2 text-[13.5px] font-normal text-neutral-700 transition-colors hover:text-black"
+                      :class="subLink.underline ? 'font-medium text-neutral-950 underline underline-offset-4' : ''"
+                      @click="menuOpen = false"
+                    >
+                      {{ subLink.label }}
+                    </RouterLink>
+                  </div>
+                </div>
+              </template>
+            </div>
+          </div>
+        </nav>
+
+        <!-- Alt Sabit SuperMembers + Siparislerim / Favorilerim -->
+        <div class="mt-auto shrink-0 bg-white">
+          <RouterLink
+            :to="authStore.isAuthenticated ? '/hesabim' : '/giris'"
+            class="flex h-[74px] items-center justify-center bg-[#fafafa] transition-opacity hover:opacity-80"
+            aria-label="Super Members"
+            @click="menuOpen = false"
+          >
+            <img
+              src="/images/superkids/logo-supermember.svg"
+              alt="super members"
+              class="h-[36px] w-auto object-contain"
+            />
+          </RouterLink>
+
+          <div class="relative grid h-[56px] grid-cols-2 items-center border-t border-neutral-200 bg-white">
+            <span
+              class="pointer-events-none absolute left-1/2 top-1/2 h-6 w-px -translate-x-1/2 -translate-y-1/2 bg-neutral-200"
+              aria-hidden="true"
+            />
+            <RouterLink
+              :to="authStore.isAuthenticated ? '/hesabim/siparislerim' : '/giris'"
+              class="flex h-full items-center justify-center gap-2 text-[14px] font-semibold text-neutral-950 transition-colors hover:bg-neutral-50"
+              @click="menuOpen = false"
+            >
+              <svg
+                class="size-[19px] shrink-0 text-neutral-950"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                aria-hidden="true"
+              >
+                <rect x="4" y="3" width="16" height="18" rx="2" />
+                <path d="M8 8h8M8 12h8M8 16h5" />
+              </svg>
+              <span>Siparişlerim</span>
+            </RouterLink>
+
+            <RouterLink
+              :to="authStore.isAuthenticated ? '/hesabim/favorilerim' : '/giris'"
+              class="flex h-full items-center justify-center gap-2 text-[14px] font-semibold text-neutral-950 transition-colors hover:bg-neutral-50"
+              @click="menuOpen = false"
+            >
+              <Heart :size="19" :stroke-width="1.6" class="shrink-0 text-neutral-950" />
+              <span>Favorilerim</span>
+            </RouterLink>
+          </div>
+        </div>
+      </div>
+    </div>
   
     <Transition name="mega-panel">
       <HeartbeatMegaMenu
