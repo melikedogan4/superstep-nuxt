@@ -1,9 +1,10 @@
 <script setup lang="ts">
-import { computed } from 'vue'
+import { onMounted, ref } from 'vue'
+import { ArrowLeft, ArrowRight, Plus, Sparkles } from 'lucide-vue-next'
 import type { Product } from '~/types'
-import ProductCard from '../molecules/ProductCard.vue'
+import { CART_LOOK_CARDS } from '../../data/cartShowcase'
 
-const props = withDefaults(defineProps<{
+withDefaults(defineProps<{
   favoriteIds?: string[]
   products?: Product[]
 }>(), {
@@ -11,65 +12,107 @@ const props = withDefaults(defineProps<{
   products: () => [],
 })
 
-const lookProducts = computed<Product[]>((): Product[] =>
-  props.products.filter((product: Product): boolean =>
-    ['nike-air-force-1-07', 'nike-club-fleece-hoodie', 'new-balance-logo-cap'].includes(product.slug)
-  )
-)
-
-const emit = defineEmits<{
+defineEmits<{
   'add-to-cart': [product: Product]
   'toggle-favorite': [product: Product]
 }>()
 
-const fallbackImage = 'data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 800 1000%22%3E%3Crect width=%22800%22 height=%221000%22 fill=%22%23dddddd%22/%3E%3C/svg%3E'
+const trackRef = ref<HTMLElement | null>(null)
+const canScrollLeft = ref<boolean>(false)
+const canScrollRight = ref<boolean>(true)
 
-function handleImageError(event: Event): void {
-  const target = event.currentTarget
-  if (target instanceof HTMLImageElement) target.src = fallbackImage
+function updateArrows(): void {
+  const el = trackRef.value
+  if (!el) return
+  canScrollLeft.value = el.scrollLeft > 8
+  canScrollRight.value = el.scrollLeft + el.clientWidth < el.scrollWidth - 8
 }
+
+function scrollByDir(dir: 1 | -1): void {
+  const el = trackRef.value
+  if (!el) return
+  el.scrollBy({ left: Math.round(el.clientWidth * 0.78) * dir, behavior: 'smooth' })
+}
+
+onMounted(() => {
+  updateArrows()
+})
 </script>
 
 <template>
-  <section class="bg-neutral-50 py-10 sm:py-14">
+  <section class="bg-white py-4 sm:py-6">
     <div class="mx-auto max-w-[1440px] px-5 sm:px-8">
-      <header class="mb-6 flex items-end justify-between gap-4">
-        <div>
-          <p class="text-xs font-bold uppercase text-rose-600">Superlife stil seçkisi</p>
-          <h2 class="mt-1 text-2xl font-black sm:text-3xl">Kombinlerle Tarzını Yarat</h2>
-        </div>
-        <RouterLink to="/arama?q=trend" class="hidden text-xs font-bold uppercase underline underline-offset-4 sm:block">
-          Stili Keşfet
-        </RouterLink>
-      </header>
+      <h2 class="text-[24px] font-semibold tracking-tight text-neutral-950 sm:text-[28px]">
+        Kombinlerle Tarzını Yarat
+      </h2>
 
-      <div class="grid items-start gap-5 lg:grid-cols-[340px_minmax(0,1fr)]">
-        <RouterLink
-          to="/arama?q=trend"
-          class="group relative block aspect-[1080/1310] w-full overflow-hidden rounded-2xl bg-neutral-200"
+      <div class="relative mt-5">
+        <div
+          ref="trackRef"
+          class="no-scrollbar flex gap-4 overflow-x-auto scroll-smooth pb-1"
+          @scroll="updateArrows"
         >
-          <img
-            src="/images/catalog/look-kombin.jpg"
-            alt="Şehir stilinde günlük kombin"
-            class="size-full object-cover object-top transition-transform duration-700 group-hover:scale-[1.02]"
-            @error="handleImageError"
-          />
-          <span class="absolute bottom-4 left-4 rounded-md bg-white px-3.5 py-2 text-xs font-black uppercase shadow-sm">
-            Günlük sokak stili
-          </span>
-        </RouterLink>
+          <RouterLink
+            v-for="look in CART_LOOK_CARDS"
+            :key="look.id"
+            :to="look.to"
+            class="group relative block aspect-[3840/4660] w-[78vw] shrink-0 overflow-hidden rounded-xl bg-neutral-100 sm:w-[calc((100%-16px)/2.15)] lg:w-[calc((100%-32px)/2.45)]"
+          >
+            <img
+              :src="look.image"
+              :alt="look.alt"
+              loading="lazy"
+              class="size-full object-cover transition-transform duration-500 group-hover:scale-[1.02]"
+            />
 
-        <div class="grid grid-cols-2 gap-3 sm:grid-cols-3 lg:gap-4">
-          <ProductCard
-            v-for="product in lookProducts"
-            :key="product.id"
-            :product="product"
-            :favorite="favoriteIds.includes(product.id)"
-            @toggle-favorite="emit('toggle-favorite', $event)"
-            @add-to-cart="emit('add-to-cart', $event)"
-          />
+            <span
+              class="absolute right-3.5 top-3.5 grid size-7 place-items-center text-neutral-600/80"
+              aria-hidden="true"
+            >
+              <Sparkles :size="15" :stroke-width="1.6" />
+            </span>
+
+            <span
+              v-for="(dot, dIdx) in look.hotspots"
+              :key="dIdx"
+              class="absolute grid size-7 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full border border-white/80 bg-black/55 text-white shadow-md backdrop-blur-[1px] transition-transform group-hover:scale-110"
+              :style="{ left: dot.x + '%', top: dot.y + '%' }"
+              aria-hidden="true"
+            >
+              <Plus :size="12" :stroke-width="2.2" />
+            </span>
+          </RouterLink>
         </div>
+
+        <button
+          v-if="canScrollLeft"
+          type="button"
+          aria-label="Önceki kombinler"
+          class="absolute left-3 top-1/2 z-10 hidden size-9 -translate-y-1/2 cursor-pointer place-items-center rounded-lg bg-[#1a1a1a]/90 text-white shadow-md transition-colors hover:bg-black md:grid"
+          @click="scrollByDir(-1)"
+        >
+          <ArrowLeft :size="16" :stroke-width="1.8" />
+        </button>
+
+        <button
+          v-if="canScrollRight"
+          type="button"
+          aria-label="Sonraki kombinler"
+          class="absolute right-3 top-1/2 z-10 hidden size-9 -translate-y-1/2 cursor-pointer place-items-center rounded-lg bg-[#1a1a1a]/90 text-white shadow-md transition-colors hover:bg-black md:grid"
+          @click="scrollByDir(1)"
+        >
+          <ArrowRight :size="16" :stroke-width="1.8" />
+        </button>
       </div>
     </div>
   </section>
 </template>
+
+<style scoped>
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+</style>

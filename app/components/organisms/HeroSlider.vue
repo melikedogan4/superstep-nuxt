@@ -37,7 +37,7 @@ const promoCards: PromoCard[] = [
 </script>
 
 <template>
-  <section class="mx-auto max-w-[1440px] space-y-4 px-5 pt-4 sm:px-8 sm:pt-6">
+  <section class="mx-auto max-w-[1440px] space-y-4 px-5 pt-1 sm:px-8 sm:pt-1">
     <RouterLink
       to="/kampanyalar"
       class="block overflow-hidden rounded-2xl bg-[#d6001c]"

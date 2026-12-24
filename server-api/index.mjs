@@ -326,7 +326,7 @@ app.get('/api/products', (req, res) => {
   }
 
   const pageNum = Math.max(1, parseInt(String(page), 10) || 1)
-  const limitNum = Math.min(100, Math.max(1, parseInt(String(limit), 10) || 12))
+  const limitNum = Math.min(500, Math.max(1, parseInt(String(limit), 10) || 12))
   const total = filtered.length
   const totalPages = Math.max(1, Math.ceil(total / limitNum))
   const safePage = Math.min(pageNum, totalPages)
@@ -570,7 +570,7 @@ app.get('/api/stores', (req, res) => {
   }
 
   const pageNum = Math.max(1, parseInt(String(page), 10) || 1)
-  const limitNum = Math.min(100, Math.max(1, parseInt(String(limit), 10) || 50))
+  const limitNum = Math.min(500, Math.max(1, parseInt(String(limit), 10) || 50))
   const total = list.length
   const totalPages = Math.max(1, Math.ceil(total / limitNum))
   const safePage = Math.min(pageNum, totalPages)

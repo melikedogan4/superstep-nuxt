@@ -65,7 +65,7 @@ function toggleFavorite(product: Product): void {
     <HeroSlider />
 
     <!-- 2. Lacoste %25 + Ceket & Mont Koleksiyonu + Yilbasi Hediye Rehberi -->
-    <section class="mx-auto max-w-[1440px] space-y-5 px-5 pt-6 sm:px-8">
+    <section class="mx-auto max-w-[1440px] space-y-5 px-5 pt-1 sm:px-8">
       <RouterLink to="/marka/lacoste" class="block overflow-hidden rounded-2xl">
         <img src="/images/catalog/banner-lacoste.jpg" alt="Lacoste Seçili Ürünlerde %25 İndirim" class="block h-auto w-full" />
       </RouterLink>
