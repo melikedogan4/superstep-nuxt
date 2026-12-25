@@ -45,6 +45,9 @@ const promoCards: PromoCard[] = [
     >
       <img
         src="/images/catalog/home-hero-yilsonu.gif"
+        width="2204"
+        height="728"
+        fetchpriority="high"
         alt="Yıl Sonu İndirimleri Sepette %50'ye Varan İndirim"
         class="block h-auto w-full"
       />

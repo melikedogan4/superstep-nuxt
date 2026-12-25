@@ -67,13 +67,13 @@ function toggleFavorite(product: Product): void {
     <!-- 2. Lacoste %25 + Ceket & Mont Koleksiyonu + Yilbasi Hediye Rehberi -->
     <section class="mx-auto max-w-[1440px] space-y-9 px-6 pt-16 sm:space-y-11 sm:px-9 sm:pt-20 lg:space-y-5 lg:px-8 lg:pt-1">
       <RouterLink to="/marka/lacoste" class="block overflow-hidden rounded-2xl">
-        <img src="/images/catalog/banner-lacoste.jpg" alt="Lacoste Seçili Ürünlerde %25 İndirim" class="block h-auto w-full" />
+        <img loading="lazy" decoding="async" src="/images/catalog/banner-lacoste.jpg" alt="Lacoste Seçili Ürünlerde %25 İndirim" class="block h-auto w-full" />
       </RouterLink>
       <RouterLink to="/kategori/mont" class="block overflow-hidden rounded-2xl">
-        <img src="/images/catalog/banner-mont.jpg" alt="Ceket ve Mont Koleksiyonu %50'ye Varan İndirim" class="block h-auto w-full" />
+        <img loading="lazy" decoding="async" src="/images/catalog/banner-mont.jpg" alt="Ceket ve Mont Koleksiyonu %50'ye Varan İndirim" class="block h-auto w-full" />
       </RouterLink>
       <RouterLink to="/kampanyalar" class="block overflow-hidden rounded-2xl">
-        <img src="/images/catalog/banner-yilbasi.jpg" alt="Yılbaşı Hediye Rehberi" class="block h-auto w-full" />
+        <img loading="lazy" decoding="async" src="/images/catalog/banner-yilbasi.jpg" alt="Yılbaşı Hediye Rehberi" class="block h-auto w-full" />
       </RouterLink>
     </section>
 
@@ -90,10 +90,10 @@ function toggleFavorite(product: Product): void {
     <!-- 4. Mobil Uygulama %15 + SuperKids Bannerlari -->
     <section class="mx-auto max-w-[1440px] space-y-9 px-6 pt-12 sm:space-y-10 sm:px-9 sm:pt-14 lg:space-y-5 lg:px-8 lg:pt-8">
       <RouterLink to="/kampanyalar" class="block overflow-hidden rounded-2xl">
-        <img src="/images/catalog/home-banner-app15.jpg" alt="Mobil Uygulamaya Özel Seçili Ürünlerde %15 İndirim" class="block h-auto w-full" />
+        <img loading="lazy" decoding="async" src="/images/catalog/home-banner-app15.jpg" alt="Mobil Uygulamaya Özel Seçili Ürünlerde %15 İndirim" class="block h-auto w-full" />
       </RouterLink>
       <RouterLink to="/superkids" class="block overflow-hidden rounded-2xl">
-        <img src="/images/catalog/home-banner-superkids.jpg" alt="SuperKids Tarz Dolu Minik Adımlar" class="block h-auto w-full" />
+        <img loading="lazy" decoding="async" src="/images/catalog/home-banner-superkids.jpg" alt="SuperKids Tarz Dolu Minik Adımlar" class="block h-auto w-full" />
       </RouterLink>
     </section>
 
@@ -103,7 +103,7 @@ function toggleFavorite(product: Product): void {
     <!-- 6. NEW DROP Banner -->
     <section class="mx-auto max-w-[1440px] px-6 pb-8 pt-4 sm:px-9 sm:pb-10 lg:px-8 lg:pb-4 lg:pt-0">
       <RouterLink to="/arama?q=yeni" class="block overflow-hidden rounded-2xl">
-        <img src="/images/catalog/banner-newdrop.jpg" alt="New Drop Yeni Gelen Modelleri Keşfet" class="block h-auto w-full" />
+        <img loading="lazy" decoding="async" src="/images/catalog/banner-newdrop.jpg" alt="New Drop Yeni Gelen Modelleri Keşfet" class="block h-auto w-full" />
       </RouterLink>
     </section>
 
