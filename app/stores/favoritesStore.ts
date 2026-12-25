@@ -1,6 +1,6 @@
-import { computed, ref, watch } from 'vue'
+import { computed, nextTick, ref, watch } from 'vue'
 import { defineStore } from 'pinia'
-import { doc, serverTimestamp, setDoc } from 'firebase/firestore'
+import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore'
 import { firebaseAuth, firestore } from '../utils/firebase'
 import type { Product } from '~/types'
 
@@ -22,8 +22,13 @@ function readFavorites(): FavoriteEntry[] {
   }
 }
 
+function sanitizeForFirestore<T>(value: T): T {
+  return JSON.parse(JSON.stringify(value)) as T
+}
+
 export const useFavoritesStore = defineStore('favorites', () => {
   const favorites = ref<FavoriteEntry[]>(readFavorites())
+  let isHydrating = false
 
   const favoriteIds = computed<string[]>(() => favorites.value.map(getEntryId))
   const favoriteCount = computed<number>(() => favorites.value.length)
@@ -56,18 +61,55 @@ export const useFavoritesStore = defineStore('favorites', () => {
     favorites.value = []
   }
 
+  async function syncFavoritesToFirestore(targetUid?: string): Promise<void> {
+    const uid = targetUid ?? firebaseAuth?.currentUser?.uid
+    if (!import.meta.client || !firestore || !uid) return
+    try {
+      await setDoc(
+        doc(firestore, 'favorites', uid),
+        {
+          userId: uid,
+          items: sanitizeForFirestore(favorites.value),
+          updatedAt: serverTimestamp(),
+        },
+        { merge: true }
+      )
+    } catch {
+      // Yerel localStorage yedegi calismaya devam eder
+    }
+  }
+
+  async function loadFromFirestore(uid: string): Promise<void> {
+    if (!import.meta.client || !firestore || !uid) return
+    try {
+      const snap = await getDoc(doc(firestore, 'favorites', uid))
+      if (snap.exists()) {
+        const data = snap.data() as { items?: unknown }
+        const remoteItems = Array.isArray(data.items) ? (data.items as FavoriteEntry[]) : []
+        if (remoteItems.length > 0) {
+          isHydrating = true
+          favorites.value = remoteItems
+          localStorage.setItem(storageKey, JSON.stringify(remoteItems))
+          await nextTick()
+          isHydrating = false
+          return
+        }
+      }
+      if (favorites.value.length > 0) {
+        await syncFavoritesToFirestore(uid)
+      }
+    } catch {
+      isHydrating = false
+    }
+  }
+
   watch(
     favorites,
     (value) => {
       if (import.meta.client) {
         localStorage.setItem(storageKey, JSON.stringify(value))
-        if (firestore && firebaseAuth?.currentUser) {
-          const uid = firebaseAuth.currentUser.uid
-          void setDoc(
-            doc(firestore, 'favorites', uid),
-            { userId: uid, items: favorites.value, updatedAt: serverTimestamp() },
-            { merge: true }
-          ).catch(() => {})
+        if (!isHydrating && firebaseAuth?.currentUser) {
+          void syncFavoritesToFirestore(firebaseAuth.currentUser.uid)
         }
       }
     },
@@ -83,5 +125,6 @@ export const useFavoritesStore = defineStore('favorites', () => {
     removeFavorite,
     clearFavorites,
     isFavorite,
+    loadFromFirestore,
   }
 })

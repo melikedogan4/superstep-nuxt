@@ -1,6 +1,6 @@
-import { computed, ref, watch } from 'vue'
+import { computed, nextTick, ref, watch } from 'vue'
 import { defineStore } from 'pinia'
-import { doc, serverTimestamp, setDoc } from 'firebase/firestore'
+import { doc, getDoc, serverTimestamp, setDoc } from 'firebase/firestore'
 import { firebaseAuth, firestore } from '../utils/firebase'
 import { useCatalogApi } from '../composables/useCatalogApi'
 import type { Coupon, Product, ProductImage } from '~/types'
@@ -30,7 +30,7 @@ interface FetchErrorLike {
 
 const storageKey = 'superstep-cart'
 const shippingThreshold = 2500
-const shippingEstimate = '2-5 iş günü içerisinde kargoya verilir'
+const shippingEstimate = '2-5 i? g?n? i?erisinde kargoya verilir'
 
 function extractApiError(cause: unknown, fallback: string): string {
   if (typeof cause === 'object' && cause !== null) {
@@ -41,33 +41,37 @@ function extractApiError(cause: unknown, fallback: string): string {
   return fallback
 }
 
+function normalizeCartItems(parsed: unknown): StoreCartItem[] {
+  if (!Array.isArray(parsed)) return []
+  return parsed
+    .filter((entry): entry is Partial<StoreCartItem> => typeof entry === 'object' && entry !== null)
+    .map((entry) => {
+      const productId = String(entry.productId ?? '')
+      const size = entry.size ?? ''
+      return {
+        key: entry.key || `${productId}__${String(size)}`,
+        productId,
+        slug: String(entry.slug ?? ''),
+        brand: String(entry.brand ?? ''),
+        name: String(entry.name ?? ''),
+        price: Number(entry.price ?? 0),
+        originalPrice: Number(entry.originalPrice ?? entry.price ?? 0),
+        image: entry.image,
+        color: entry.color,
+        app15Eligible: Boolean(entry.app15Eligible),
+        size,
+        quantity: Math.max(1, Number(entry.quantity ?? 1)),
+        maxStock: Math.max(1, Number(entry.maxStock ?? 10)),
+      }
+    })
+    .filter((entry) => Boolean(entry.productId))
+}
+
 function readCart(): StoreCartItem[] {
   if (!import.meta.client) return []
   try {
     const parsed: unknown = JSON.parse(localStorage.getItem(storageKey) || '[]')
-    if (!Array.isArray(parsed)) return []
-    return parsed
-      .filter((entry): entry is Partial<StoreCartItem> => typeof entry === 'object' && entry !== null)
-      .map((entry) => {
-        const productId = String(entry.productId ?? '')
-        const size = entry.size ?? ''
-        return {
-          key: entry.key || `${productId}__${String(size)}`,
-          productId,
-          slug: String(entry.slug ?? ''),
-          brand: String(entry.brand ?? ''),
-          name: String(entry.name ?? ''),
-          price: Number(entry.price ?? 0),
-          originalPrice: Number(entry.originalPrice ?? entry.price ?? 0),
-          image: entry.image,
-          color: entry.color,
-          app15Eligible: Boolean(entry.app15Eligible),
-          size,
-          quantity: Math.max(1, Number(entry.quantity ?? 1)),
-          maxStock: Math.max(1, Number(entry.maxStock ?? 10)),
-        }
-      })
-      .filter((entry) => Boolean(entry.productId))
+    return normalizeCartItems(parsed)
   } catch {
     return []
   }
@@ -80,6 +84,7 @@ export const useCartStore = defineStore('cart', () => {
   const couponLoading = ref(false)
   const couponError = ref('')
   const couponSuccess = ref('')
+  let isHydrating = false
 
   const subtotal = computed<number>(() =>
     items.value.reduce((sum, item) => sum + item.price * item.quantity, 0)
@@ -137,19 +142,16 @@ export const useCartStore = defineStore('cart', () => {
     Math.min(100, (Math.max(0, subtotal.value - discount.value) / shippingThreshold) * 100)
   )
 
-  async function syncCartToFirestore(): Promise<void> {
-    if (!import.meta.client || !firestore || !firebaseAuth?.currentUser) return
-    const uid = firebaseAuth.currentUser.uid
+  async function syncCartToFirestore(targetUid?: string): Promise<void> {
+    const uid = targetUid ?? firebaseAuth?.currentUser?.uid
+    if (!import.meta.client || !firestore || !uid) return
     try {
+      const safeItems = JSON.parse(JSON.stringify(items.value)) as StoreCartItem[]
       await setDoc(
         doc(firestore, 'carts', uid),
         {
           userId: uid,
-          items: items.value.map((item) => ({
-            ...item,
-            image: item.image ?? null,
-            color: item.color ?? '',
-          })),
+          items: safeItems,
           updatedAt: serverTimestamp(),
         },
         { merge: true }
@@ -159,10 +161,36 @@ export const useCartStore = defineStore('cart', () => {
     }
   }
 
+  async function loadFromFirestore(uid: string): Promise<void> {
+    if (!import.meta.client || !firestore || !uid) return
+    try {
+      const snap = await getDoc(doc(firestore, 'carts', uid))
+      if (snap.exists()) {
+        const data = snap.data() as { items?: unknown }
+        const remoteItems = normalizeCartItems(data.items)
+        if (remoteItems.length > 0) {
+          isHydrating = true
+          items.value = remoteItems
+          localStorage.setItem(storageKey, JSON.stringify(remoteItems))
+          await nextTick()
+          isHydrating = false
+          return
+        }
+      }
+      if (items.value.length > 0) {
+        await syncCartToFirestore(uid)
+      }
+    } catch {
+      isHydrating = false
+    }
+  }
+
   function persist(): void {
     if (import.meta.client) {
       localStorage.setItem(storageKey, JSON.stringify(items.value))
-      void syncCartToFirestore()
+      if (!isHydrating && firebaseAuth?.currentUser) {
+        void syncCartToFirestore(firebaseAuth.currentUser.uid)
+      }
     }
   }
 
@@ -231,24 +259,24 @@ export const useCartStore = defineStore('cart', () => {
     couponSuccess.value = ''
 
     if (!normalizedCode) {
-      couponError.value = 'Lütfen bir kupon kodu girin.'
+      couponError.value = 'L?tfen bir kupon kodu girin.'
       return false
     }
 
     if (normalizedCode === 'APP15') {
       if (!items.value.some((item) => item.app15Eligible)) {
-        couponError.value = 'APP15 yalnızca seçili yeni sezon ürünlerinde geçerlidir.'
+        couponError.value = 'APP15 yaln?zca se?ili yeni sezon ?r?nlerinde ge?erlidir.'
         return false
       }
       couponCode.value = 'APP15'
       appliedCoupon.value = {
         code: 'APP15',
-        description: 'Seçili yeni sezon ürünlerinde %15 indirim',
+        description: 'Se?ili yeni sezon ?r?nlerinde %15 indirim',
         discountType: 'percent',
         value: 15,
         minOrderAmount: 0,
       }
-      couponSuccess.value = 'APP15 kuponu uygulandı.'
+      couponSuccess.value = 'APP15 kuponu uyguland?.'
       return true
     }
 
@@ -258,14 +286,14 @@ export const useCartStore = defineStore('cart', () => {
       const result = await api.validateCoupon(normalizedCode, subtotal.value)
       couponCode.value = result.coupon.code
       appliedCoupon.value = result.coupon
-      couponSuccess.value = `${result.coupon.code} kuponu uygulandı (${result.discountAmount.toLocaleString('tr-TR')} TL indirim).`
+      couponSuccess.value = `${result.coupon.code} kuponu uyguland? (${result.discountAmount.toLocaleString('tr-TR')} TL indirim).`
       return true
     } catch (cause) {
       couponCode.value = ''
       appliedCoupon.value = null
       couponError.value = extractApiError(
         cause,
-        'Kupon kodu geçersiz. SUPER10, HOSGELDIN250, KIS15 veya APP15 kodlarını deneyebilirsin.'
+        'Kupon kodu ge?ersiz. SUPER10, HOSGELDIN250, KIS15 veya APP15 kodlar?n? deneyebilirsin.'
       )
       return false
     } finally {
@@ -311,5 +339,6 @@ export const useCartStore = defineStore('cart', () => {
     applyCoupon,
     clearCoupon,
     clearCart,
+    loadFromFirestore,
   }
 })

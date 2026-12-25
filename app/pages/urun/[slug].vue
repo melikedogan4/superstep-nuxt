@@ -595,15 +595,28 @@ function scrollToSection(id: string): void {
   if (el) el.scrollIntoView({ behavior: 'smooth', block: 'start' })
 }
 
-function submitQuickReview(): void {
+async function submitQuickReview(): Promise<void> {
   const txt = newReviewText.value.trim()
   if (txt.length < 5) {
-    toast.error('Lütfen en az 5 karakterlik bir yorum yazın.')
+    toast.error('L\u00FCtfen en az 5 karakterlik bir yorum yaz\u0131n.')
     return
   }
-  const author = authStore.user?.name || 'Müşteri Üye'
+  const author = authStore.user?.name || 'M\u00FC\u015Fteri \u00DCye'
+  let reviewId = 'local-' + Date.now()
+  if (product.value && authStore.user?.id) {
+    const saved = await productReviews.addProductReview({
+      productId: product.value.id,
+      userId: authStore.user.id,
+      userName: author,
+      rating: newReviewRating.value,
+      title: product.value.name,
+      comment: txt,
+      verifiedPurchase: true,
+    })
+    reviewId = saved.id
+  }
   localReviews.value.unshift({
-    id: 'local-' + Date.now(),
+    id: reviewId,
     username: maskUsername(author),
     date: new Date().toLocaleDateString('tr-TR'),
     rating: newReviewRating.value,
@@ -613,7 +626,7 @@ function submitQuickReview(): void {
   newReviewText.value = ''
   newReviewRating.value = 5
   reviewFormOpen.value = false
-  toast.success('Değerlendirmen eklendi.')
+  toast.success('De\u011Ferlendirmen eklendi.')
 }
 </script>
 

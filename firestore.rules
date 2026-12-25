@@ -41,14 +41,14 @@ service cloud.firestore {
     }
 
     match /favorites/{favoriteId} {
-      allow read: if ownsExistingDocument();
+      allow read: if isOwner(favoriteId) || ownsExistingDocument();
       allow create: if ownsIncomingDocument();
       allow update: if ownsExistingDocument() && ownsIncomingDocument();
       allow delete: if ownsExistingDocument();
     }
 
     match /carts/{cartId} {
-      allow read: if ownsExistingDocument();
+      allow read: if isOwner(cartId) || ownsExistingDocument();
       allow create: if ownsIncomingDocument();
       allow update: if ownsExistingDocument() && ownsIncomingDocument();
       allow delete: if ownsExistingDocument();

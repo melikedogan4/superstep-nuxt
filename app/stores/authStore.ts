@@ -1,5 +1,7 @@
 import { computed, ref, watch } from 'vue'
 import { defineStore } from 'pinia'
+import { useCartStore } from './cartStore'
+import { useFavoritesStore } from './favoritesStore'
 import {
   createUserWithEmailAndPassword,
   onAuthStateChanged,
@@ -306,7 +308,11 @@ export const useAuthStore = defineStore('auth', () => {
 
     authUnsubscribe = onAuthStateChanged(firebaseAuth, async (fbUser) => {
       if (fbUser) {
-        await syncUserDataFromFirestore(fbUser)
+        await Promise.all([
+          syncUserDataFromFirestore(fbUser),
+          useCartStore().loadFromFirestore(fbUser.uid),
+          useFavoritesStore().loadFromFirestore(fbUser.uid),
+        ])
       } else if (user.value && !user.value.isDemo) {
         user.value = null
         addresses.value = []
