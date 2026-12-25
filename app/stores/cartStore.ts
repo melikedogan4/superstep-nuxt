@@ -1,5 +1,7 @@
 import { computed, ref, watch } from 'vue'
 import { defineStore } from 'pinia'
+import { doc, serverTimestamp, setDoc } from 'firebase/firestore'
+import { firebaseAuth, firestore } from '../utils/firebase'
 import { useCatalogApi } from '../composables/useCatalogApi'
 import type { Coupon, Product, ProductImage } from '~/types'
 
@@ -135,9 +137,32 @@ export const useCartStore = defineStore('cart', () => {
     Math.min(100, (Math.max(0, subtotal.value - discount.value) / shippingThreshold) * 100)
   )
 
+  async function syncCartToFirestore(): Promise<void> {
+    if (!import.meta.client || !firestore || !firebaseAuth?.currentUser) return
+    const uid = firebaseAuth.currentUser.uid
+    try {
+      await setDoc(
+        doc(firestore, 'carts', uid),
+        {
+          userId: uid,
+          items: items.value.map((item) => ({
+            ...item,
+            image: item.image ?? null,
+            color: item.color ?? '',
+          })),
+          updatedAt: serverTimestamp(),
+        },
+        { merge: true }
+      )
+    } catch {
+      // Yerel localStorage yedegi calismaya devam eder
+    }
+  }
+
   function persist(): void {
     if (import.meta.client) {
       localStorage.setItem(storageKey, JSON.stringify(items.value))
+      void syncCartToFirestore()
     }
   }
 

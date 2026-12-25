@@ -1138,7 +1138,7 @@ function submitQuickReview(): void {
                   Erkek Spor Ayakkabı &amp; Sneaker
                 </RouterLink>
                 <RouterLink
-                  to="/indirim"
+                  to="/kampanyalar"
                   class="rounded-full border border-neutral-200 bg-white px-4 py-2 text-[13px] text-neutral-800 transition-colors hover:border-neutral-900 hover:text-black"
                 >
                   İndirimli Sneakerlar

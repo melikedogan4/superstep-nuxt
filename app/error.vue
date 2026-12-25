@@ -22,7 +22,7 @@ function returnHome(): void {
       <template v-else>
         <p class="mt-8 text-6xl font-black">{{ error.statusCode || '!' }}</p>
         <h1 class="mt-3 text-2xl font-black uppercase">Bir Sorun Oluştu</h1>
-        <p class="mx-auto mt-4 max-w-md text-sm leading-6 text-neutral-600">İsteğiniz şu anda tamamlanamadı. Biraz sonra tekrar deneyebilir veya alışverişe dönebilirsiniz.</p>
+        <p class="mx-auto mt-4 max-w-md text-sm leading-6 text-neutral-600">{{ error.statusMessage || 'İsteğiniz şu anda tamamlanamadı. Biraz sonra tekrar deneyebilir veya alışverişe dönebilirsiniz.' }}</p>
       </template>
       <div class="mt-8 flex flex-wrap justify-center gap-3">
         <button type="button" class="min-h-11 bg-black px-5 text-xs font-bold uppercase text-white hover:bg-neutral-800" @click="returnHome">Ana Sayfaya Dön</button>

@@ -35,7 +35,7 @@ Nuxt (Vue 3, `<script setup lang="ts">`), Strict TypeScript, Tailwind CSS, Pinia
 | **SSG (`prerender: true`)** | `/hakkimizda`, `/sss`, `/iletisim`, `/gizlilik-politikasi`, `/iade-kosullari`, `/kullanim-kosullari` | Kurumsal ve bilgilendirme içerikleri nadiren değişir; derleme aşamasında statik HTML olarak üretilerek sunucu yükü sıfırlanır ve en yüksek açılış hızı sağlanır. |
 | **CSR (`ssr: false`)** | `/sepet`, `/odeme`, `/siparis-onayi`, `/siparis-takip`, `/giris`, `/kayit`, `/sifre-sifirla`, `/hesabim`, `/hesabim/**` | Kullanıcı oturumuna ve istemci durumuna bağlı kişisel ekranlardır; SEO gerektirmez, Firebase istemci oturumu ve yerel durumla doğrudan tarayıcıda çalışması daha tutarlıdır. |
 
-## Kullanılan Tüm Sayfaların Listesi (28 Sayfa)
+## Kullanılan Tüm Sayfaların Listesi (37 Sayfa)
 
 | # | Rota | Dosya Yolu | Render Modu | Açıklama |
 | --- | --- | --- | --- | --- |
