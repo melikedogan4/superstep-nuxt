@@ -80,3 +80,10 @@ Bu dosya, proje geliştirme sürecinde yapay zeka araçlarıyla yapılan mimari 
 - **Araç:** Gemini / Yapay Zeka Kodlama Ajanı
 - **İstem ve Kapsam:** Hesabım sayfasının SuperMember Silver kartı ve Favorilerim sayfasının beden seçici + benzer ürünler vitriniyle hedef siteye eşitlenmesi; mobil ve tablet kırılımlarında üst menü, 3'lü kampanya kartları, yatay vitrinler, footer akordeonları ve sol açılır menü (`+` alt başlık akordeonları) düzenlemeleri; `cartStore` ve `favoritesStore` için Firestore `carts` ve `favorites` koleksiyon senkronizasyonu.
 - **Doğrulama:** `npx vue-tsc --noEmit`, `npm run build` ve tarayıcıda mobil/tablet/masaüstü kırılım testleri ile doğrulandı.
+
+## Kayıt 13 — Firestore Yorum Senkronizasyonu, Vitest Birim Testleri ve Lighthouse Performans Optimizasyonu
+- **Tarih:** 2026-12-25
+- **Kullanılan Araç:** Gemini
+- **İstem / Amaç:** Ürün detay sayfasındaki `submitQuickReview` fonksiyonunu Firestore `reviews` koleksiyonuna bağlamak; mevcut sayfa ve bileşen tasarımını değiştirmeden bonus kriterleri kapsamında Vitest birim testlerini kurmak ve Lighthouse Performans skorunu ≥ 80 seviyesine ulaştırmak.
+- **Üretilen Çıktının Değerlendirilmesi:** `app/pages/urun/[slug].vue` içinde `productReviews.addProductReview` çağrısı ile yorumların Firestore `reviews` koleksiyonuna yazılması sağlandı. `vitest.config.ts` ve `tests/` altında 3 composable için toplam 16 birim testi eklendi. `HeroSlider.vue` ana görseline piksel boyutları ile `fetchpriority="high"`, `app/pages/index.vue` ekran altı banner'larına `loading="lazy" decoding="async"` eklenerek sayfa kayması (CLS) `0.787` değerinden `0` değerine düşürüldü.
+- **Elle Yapılan Doğrulama / Düzeltme:** `npm test` (3 dosya / 16 test başarılı), `npm run build`, `npm run generate` (557 rota) ve Firebase Console üzerinde `carts`, `favorites`, `reviews` koleksiyonları doğrulandı. `npx nuxt preview --port 3002` üzerinde Chrome Lighthouse (Desktop) testinde Performance `80`, Accessibility `87`, Best Practices `100` ve SEO `100` skorları elde edildi.

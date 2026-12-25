@@ -160,11 +160,16 @@ Yerel Express sunucusu `http://localhost:3001/api` altında aşağıdaki 15 ucu 
 - `GET /api/stores` — **Filtreleme (`city`, `concept`, `q`), sıralama (`sort`) ve sayfalama (`page`, `limit`) destekli** mağaza listesi
 - `POST /api/coupons/validate` — Kupon doğrulama ve indirim hesaplama
 
+## Birim Testleri ve Performans (Bonus)
+
+- **Vitest Birim Testleri (`npm test`):** `vitest.config.ts` ve `tests/` altında `useFormatters.test.ts` (6 test), `useFormValidation.test.ts` (7 test) ve `useDebounce.test.ts` (3 test) olmak üzere toplam **16 birim testi** tanımlanmıştır; tamamı sıfır hata ile geçmektedir.
+- **Lighthouse Performans Optimizasyonu (`npx nuxt preview`):** Ana sayfa hero görseline gerçek piksel `width`/`height` ve `fetchpriority="high"`, ekran altı banner görsellerine ise `loading="lazy" decoding="async"` eklenerek görsel tasarım değişmeden **CLS `0.787` → `0`**, **Performance `55` → `80`** seviyesine çıkarılmıştır.
+  - **Ölçüm Özeti (Desktop):** Performance **80**, Accessibility **87**, Best Practices **100**, SEO **100** (FCP `0.6 s`, TBT `0 ms`, Speed Index `0.6 s`, CLS `0`).
 ## Bilinen Eksikler ve Sınırlamalar
 
 - **Ödeme, kargo ve stok düşümü simülasyonu:** Proje kapsamı gereği gerçek sanal POS, kargo firması API'si veya canlı stok senkronizasyonu bağlanmamıştır; bu adımlar istemci ve Firestore üzerinde simüle edilir.
 - **Yerel katalog sunucusu bağımlılığı:** Katalog verileri port `3001` üzerinde çalışan yerel Express API'den (`server-api/data/*.json`) servis edilir; üretim ortamına alınması durumunda `NUXT_PUBLIC_API_BASE` değişkeninin canlı bir API adresine yönlendirilmesi gerekir.
-- **Test kapsamı ve ek özellikler:** Otomatik birim testleri (Vitest), çoklu dil (`i18n`) ve karanlık tema (dark mode) isteğe bağlı bonus kapsamında olup mevcut sürüme dahil edilmemiştir.
+- **Ek isteğe bağlı özellikler:** Çoklu dil (`i18n`), karanlık tema (dark mode) ve canlı sunucu yayını (deploy) isteğe bağlı bonus kapsamında olup mevcut sürüme dahil edilmemiştir; birim testleri (Vitest) ve Lighthouse performans optimizasyonu projeye eklenmiştir.
 - **Statik üretimde Windows eşzamanlılık ayarı:** Windows dosya sisteminde paralel prerender önbellek yazımı `EPERM` hatası üretebildiği için `nuxt.config.ts` içinde `nitro.prerender.concurrency: 1` olarak yapılandırılmıştır.
 
 ## Yapay Zeka Destekli Geliştirme
